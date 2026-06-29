@@ -1,0 +1,3599 @@
+Bank A,1,SysCtrlDeepEcho2,Hit
+Bank A,2,Horn Blast,Synth Brass
+Bank A,3,Step Arabesque,Phrase
+Bank A,4,X-MOD2 Bass1B,Synth Bass
+Bank A,5,Dark Sub,Synth Bass
+Bank A,6,Wub Bass,Synth Bass
+Bank A,7,Dist.808StyleBs2,Synth Bass
+Bank A,8,Arpg Up Min7,Synth FX
+Bank A,9,Sine Pluck,Synth PolyKey
+Bank A,10,AutoRepeatBrass,Synth Brass
+Bank A,11,Xylo Oct Seq,Mallet
+Bank A,12,Syn VoiceLead 1,Vox/Choir
+Bank A,13,Trap Synth,Synth FX
+Bank A,14,Wide Pluck,Synth PolyKey
+Bank A,15,RetroFutureBrass,Synth Brass
+Bank A,16,Talking S&H,Pulsating
+Bank A,17,SBF Autoarpeggio,Pulsating
+Bank A,18,Voice Lead5,Vox/Choir
+Bank A,19,Lilting Vo&Syn,Pulsating
+Bank A,20,Rave Stab,Hit
+Bank A,21,X-MOD Lead,Synth Lead
+Bank A,22,Razor BassLead1,Synth Bass
+Bank A,23,HiPitch Buzz Ld,Synth Lead
+Bank A,24,Rotary Syn Min7,Hit
+Bank A,25,1Note PhaserEP1,Hit
+Bank A,26,Grassland Pluck,Synth PolyKey
+Bank A,27,Electropop Keys,Synth PolyKey
+Bank A,28,Pop Synth Pluck,Synth PolyKey
+Bank A,29,Pop Synth Pluck2,Synth PolyKey
+Bank A,30,Pop SynthMallet,Mallet
+Bank A,31,Singing Mallet,Mallet
+Bank A,32,Swing set PB,Mallet
+Bank A,33,Dreaming Harp,Synth Bellpad
+Bank A,34,Open Water,Synth PolyKey
+Bank A,35,SynthTriangle EP,E.Piano2
+Bank A,36,Tape Keys PB,Synth PolyKey
+Bank A,37,Feedback Pluck,Synth Seq/Pop
+Bank A,38,Seq X-Mod Wave 1,Synth Seq/Pop
+Bank A,39,Seq X-Mod Wave 2,Synth Seq/Pop
+Bank A,40,Seq X-Mod Wave 3,Synth Seq/Pop
+Bank A,41,Seq X-Mod Wave 4,Synth Seq/Pop
+Bank A,42,Seq X-Mod Wave 5,Synth Seq/Pop
+Bank A,43,Squeeze Synth,Synth Seq/Pop
+Bank A,44,Sine Seq MC,Synth Seq/Pop
+Bank A,45,Simple Sine Seq,Synth Seq/Pop
+Bank A,46,Square Seq,Synth Seq/Pop
+Bank A,47,Detune Saws Seq,Synth Seq/Pop
+Bank A,48,X-MOD2 Bass1A,Synth Bass
+Bank A,49,X-MOD2 Bass2A,Synth Bass
+Bank A,50,X-MOD2 Bass2B,Synth Bass
+Bank A,51,X-Mod Wave Bs1,Synth Bass
+Bank A,52,X-Mod Wave Bs2,Synth Bass
+Bank A,53,X-Mod Wave Bs3,Synth Bass
+Bank A,54,X-Mod Wave Bs4,Synth Bass
+Bank A,55,X-Mod Wave Bs5,Synth Bass
+Bank A,56,X-Mod Wave Bs6,Synth Bass
+Bank A,57,X-Mod Wave Bs7,Synth Bass
+Bank A,58,Square&Ramp Bs,Synth Bass
+Bank A,59,Soft Bass,Synth Bass
+Bank A,60,Bit Subby,Synth Bass
+Bank A,61,Heavybass Decay,Synth Bass
+Bank A,62,Dist.808StyleBs1,Synth Bass
+Bank A,63,Dist.808StyleBs3,Synth Bass
+Bank A,64,Fall Bend Bass,Synth Bass
+Bank A,65,Step Growl Bass1,Phrase
+Bank A,66,SC1 Growl Bass1,Synth Bass
+Bank A,67,Step Growl Bass2,Phrase
+Bank A,68,SC1 Growl Bass2,Synth Bass
+Bank A,69,Step Growl Bass3,Phrase
+Bank A,70,SC1 Growl Bass3,Synth Bass
+Bank A,71,Step Growl Bass4,Phrase
+Bank A,72,SC1 Growl Bass4,Synth Bass
+Bank A,73,Step Growl Bass5,Phrase
+Bank A,74,SC1 Growl Bass5,Synth Bass
+Bank A,75,Step WobbleBS,Phrase
+Bank A,76,SC1Ctrl WobbleBS,Synth Bass
+Bank A,77,Step WobbleBS2,Phrase
+Bank A,78,SC1CtrlWobbleBS2,Synth Bass
+Bank A,79,LFO SqrBass MC,Synth Bass
+Bank A,80,Step RazorBsLd A,Phrase
+Bank A,81,Step RazorBsLd B,Phrase
+Bank A,82,Razor BassLead2,Synth Bass
+Bank A,83,Razor BassLead3,Synth Bass
+Bank A,84,Razor BassLead4,Synth Bass
+Bank A,85,Razor BassLead5,Synth Bass
+Bank A,86,Buzz Lead,Synth Lead
+Bank A,87,HiPitch Buzz Ld2,Synth Lead
+Bank A,88,SysCtrlDeepEcho1,Hit
+Bank A,89,Rave Stab2,Synth PolyKey
+Bank A,90,JUNO Stab,Hit
+Bank A,91,JUNO Stab 2,Hit
+Bank A,92,JUNO Stab 3,Hit
+Bank A,93,5th Rave MC,Synth Lead
+Bank A,94,ChordonBleu Reso,Synth Lead
+Bank A,95,Chomping,Synth PolyKey
+Bank A,96,Fat Synth Koto,Synth PolyKey
+Bank A,97,Mirio Key,Synth PolyKey
+Bank A,98,Mild Saw Lead,Synth Lead
+Bank A,99,Bendy Mod PB,Synth Lead
+Bank A,100,Arabesque Lead,Synth Lead
+Bank A,101,Syn VoiceLead 2,Vox/Choir
+Bank A,102,Voice Lead1,Vox/Choir
+Bank A,103,Voice Lead2,Vox/Choir
+Bank A,104,Voice Lead3,Vox/Choir
+Bank A,105,Voice Lead4,Vox/Choir
+Bank A,106,Bass / Voice,Zone
+Bank A,107,Retro ChoirPad,Synth Pad/Str
+Bank A,108,Tremolo Soft Pad,Synth Pad/Str
+Bank A,109,SynthChord01 MC,Synth Pad/Str
+Bank A,110,Wafting Choir,Synth Pad/Str
+Bank A,111,Wafting Organ,Synth Pad/Str
+Bank A,112,Symphonic Stacc.,Orchestral
+Bank A,113,Sweep Trap Syn,Synth FX
+Bank A,114,Wires PB,Synth FX
+Bank A,115,Poison Bubble,Pulsating
+Bank A,116,Noise Groove,Synth FX
+Bank A,117,Slow Air Pad,Synth Pad/Str
+Bank A,118,Atmos. Flight,Synth FX
+Bank A,119,Flanging Atmos.,Synth FX
+Bank A,120,Dark Photon,Synth FX
+Bank A,121,Foreboding,Synth FX
+Bank A,122,Atmospheric Oohs,Synth FX
+Bank A,123,Breathy Bubbles,Synth FX
+Bank A,124,Breathy Synth FX,Synth FX
+Bank A,125,Squeal Saw,Synth FX
+Bank A,126,SynthFX+Pluck,Synth FX
+Bank A,127,5thIn4th Tri MC,Synth FX
+Bank A,128,KompaktVoice MC,Synth FX
+Bank A,129,Arpg SQR,Pulsating
+Bank A,130,Sweep Stab,Pulsating
+Bank A,131,Sweep Stab2,Pulsating
+Bank A,132,SweepStab&Noise,Pulsating
+Bank A,133,Synth Quartet 1,Phrase
+Bank A,134,Synth Quartet 2,Phrase
+Bank A,135,Pulsating Oohs,Pulsating
+Bank A,136,Unstable Space,Pulsating
+Bank A,137,JunoArpeggio MC,Pulsating
+Bank A,138,Sliced Saw,Pulsating
+Bank A,139,Sine Arpeggio,Pulsating
+Bank A,140,1Note Sin,Synth FX
+Bank A,141,Arpg Up Maj7,Synth FX
+Bank A,142,Arpg Down Maj7,Synth FX
+Bank A,143,Arpg Down Min7,Synth FX
+Bank A,144,Uprise Maj7th,Synth FX
+Bank A,145,Uprise Min7th,Synth FX
+Bank A,146,1Note Synth Maj7,Synth FX
+Bank A,147,1Note Synth Min7,Synth FX
+Bank A,148,1Note Squ Maj7,Hit
+Bank A,149,1Note Squ Min7,Hit
+Bank A,150,Chomping Maj7,Hit
+Bank A,151,Chomping Min7,Hit
+Bank A,152,Wafting Org Maj7,Pulsating
+Bank A,153,Wafting Org Min7,Pulsating
+Bank A,154,ChimeBlocks Maj7,Hit
+Bank A,155,ChimeBlocks Min7,Hit
+Bank A,156,Rotary Syn Maj7,Hit
+Bank A,157,Phaser Syn Maj7,Hit
+Bank A,158,Phaser Syn Min7,Hit
+Bank A,159,GarageChd MC,Hit
+Bank A,160,1Note Organ MC,Hit
+Bank A,161,1Note ShrOrg MC,Hit
+Bank A,162,1Note Piano MC,Hit
+Bank A,163,1Note GarageEP,Hit
+Bank A,164,1Note E.Piano1,Hit
+Bank A,165,1Note E.Piano2,Hit
+Bank A,166,1Note E.Piano3,Hit
+Bank A,167,1Note E.Piano4,Hit
+Bank A,168,1Note PhaserEP2,Hit
+Bank A,169,1Note PhaserEP3,Hit
+Bank A,170,1Note PhaserEP4,Hit
+Bank A,171,1Note Heaven1,Hit
+Bank A,172,1Note Heaven2,Hit
+Bank A,173,1Note Heaven3,Hit
+Bank A,174,1Note Heaven4,Hit
+Bank A,175,1Note Strings1,Hit
+Bank A,176,1Note Strings2,Hit
+Bank A,177,1Note Strings3,Hit
+Bank A,178,1Note Strings4,Hit
+Bank B,1,AX Classic Lead,Synth Lead
+Bank B,2,AX Jupiter Ld 1,Synth Lead
+Bank B,3,Alpha Split,Synth Lead
+Bank B,4,AX Warm Lead,Synth Lead
+Bank B,5,AX Saw Lead 1,Synth Lead
+Bank B,6,AX Saw Lead 2,Synth Lead
+Bank B,7,Edge Boost,Synth Lead
+Bank B,8,AX Delayed Lead,Synth Lead
+Bank B,9,Follow Me,Synth Lead
+Bank B,10,HPF Mod Lead,Synth Lead
+Bank B,11,Hot Coffee,Synth Lead
+Bank B,12,Phase Lead,Synth Lead
+Bank B,13,Porta Saw Lead,Synth Lead
+Bank B,14,Windy Lead,Synth Lead
+Bank B,15,Pulstar Lead,Synth Lead
+Bank B,16,Dist TB Lead,Synth Lead
+Bank B,17,GR-300 Lead 1,Synth Lead
+Bank B,18,GR-300 Lead 2,Synth Lead
+Bank B,19,AX Saw Lead 3,Synth Lead
+Bank B,20,AX Saw Lead 4,Synth Lead
+Bank B,21,Bright Pulse,Synth Lead
+Bank B,22,AX Waspy Lead,Synth Lead
+Bank B,23,Bright Square,Synth Lead
+Bank B,24,Simple Square,Synth Lead
+Bank B,25,Square Edge,Synth Lead
+Bank B,26,X-Mod Lead,Synth Lead
+Bank B,27,AX 5th Saw Lead,Synth Lead
+Bank B,28,Oct Solid Saw,Synth Lead
+Bank B,29,Oct Saw Lead,Synth Lead
+Bank B,30,AX Fat GR Lead,Synth Lead
+Bank B,31,Oct Juice,Synth Lead
+Bank B,32,AX Juicy Lead,Synth Lead
+Bank B,33,Square Stack,Synth Lead
+Bank B,34,7th Stack Lead,Synth Lead
+Bank B,35,Oct Square,Synth Lead
+Bank B,36,Tri Stack,Synth Lead
+Bank B,37,Digi Lead,Synth Lead
+Bank B,38,Fireball Lead,Synth Lead
+Bank B,39,AX Jupiter Ld 2,Synth Lead
+Bank B,40,AX Saw Lead 5,Synth Lead
+Bank B,41,Pro Fat Lead,Synth Lead
+Bank B,42,Mid Saw Lead,Synth Lead
+Bank B,43,Reso Saw Lead,Synth Lead
+Bank B,44,AX Square Lead,Synth Lead
+Bank B,45,Simple Tri Lead,Synth Lead
+Bank B,46,2 krazy Soft,Synth Lead
+Bank B,47,AX Ramp Lead,Synth Lead
+Bank B,48,Pulse Lead 1,Synth Lead
+Bank B,49,Pulse Lead 2,Synth Lead
+Bank B,50,Digi-Rip Lead,Synth Lead
+Bank B,51,Theramax,Synth Lead
+Bank B,52,On Air Lead,Synth Lead
+Bank B,53,Air Lead,Synth Lead
+Bank B,54,AX Soft Lead,Synth Lead
+Bank B,55,Soft Sqr Lead,Synth Lead
+Bank B,56,Tri Lead 1,Synth Lead
+Bank B,57,Tri Lead 2,Synth Lead
+Bank B,58,Solo Nz Peaker,Synth Lead
+Bank B,59,Whistle Lead,Synth Lead
+Bank B,60,AX Spooky Lead,Synth Lead
+Bank B,61,Sine Lead 1,Synth Lead
+Bank B,62,Sine Lead 2,Synth Lead
+Bank B,63,Simple Sine,Synth Lead
+Bank B,64,Sine Atk Lead,Synth Lead
+Bank B,65,Dist Stack,Synth Lead
+Bank B,66,Buzz Saw,Synth Lead
+Bank B,67,Buzz Nation,Synth Lead
+Bank B,68,OSC Sync 1,Synth Lead
+Bank B,69,OSC Sync 2,Synth Lead
+Bank B,70,OSC Sync 3,Synth Lead
+Bank B,71,OSC Sync 4,Synth Lead
+Bank B,72,AX Sync Lead,Synth Lead
+Bank B,73,Sync Lead,Synth Lead
+Bank B,74,Sync Tank,Synth Lead
+Bank B,75,2 krazy Bright,Synth Lead
+Bank B,76,Dist Sync Lead,Synth Lead
+Bank B,77,Oct Sync,Synth Lead
+Bank B,78,Sync Mod,Synth Lead
+Bank B,79,Metal Sync Lead,Synth Lead
+Bank B,80,Saw Cross,Synth Lead
+Bank B,81,Unison Lead,Synth Lead
+Bank B,82,Unison Fat Mod,Synth Lead
+Bank B,83,Oct Stack,Synth Lead
+Bank B,84,Unison Soft,Synth Lead
+Bank B,85,Growl Lead,Synth Lead
+Bank B,86,Super Saw Lead,Synth Lead
+Bank B,87,Unison Reso,Synth Lead
+Bank B,88,Hoover Lead,Synth Lead
+Bank B,89,Vintage Lead,Synth Lead
+Bank B,90,Hardstyle,Synth Lead
+Bank B,91,Vowel /Mod,Synth Lead
+Bank B,92,Saw Boost Bs,Synth Bass
+Bank B,93,Hard House Bs,Synth Bass
+Bank B,94,Rubber Bs 1,Synth Bass
+Bank B,95,Punch MG Bs,Synth Bass
+Bank B,96,Rubber Bs 2,Synth Bass
+Bank B,97,Spike Bass,Synth Bass
+Bank B,98,Fat MG Bass,Synth Bass
+Bank B,99,AX Reso Bass 1,Synth Bass
+Bank B,100,TB Dist Bass,Synth Bass
+Bank B,101,MKS-50 SBs,Synth Bass
+Bank B,102,AX Alpha Bass,Synth Bass
+Bank B,103,AX MG Bass 1,Synth Bass
+Bank B,104,AX Modular Bs 1,Synth Bass
+Bank B,105,Acdg Bass,Synth Bass
+Bank B,106,7th Stack Bass,Synth Bass
+Bank B,107,101 Bass,Synth Bass
+Bank B,108,Compu Bs,Synth Bass
+Bank B,109,Fat Analog Bs,Synth Bass
+Bank B,110,Rubber Bs 3,Synth Bass
+Bank B,111,Long Sweep Bs,Synth Bass
+Bank B,112,MG Deep Bass,Synth Bass
+Bank B,113,Round Bass,Synth Bass
+Bank B,114,AX Reso Bass 2,Synth Bass
+Bank B,115,AX MG Bass 2,Synth Bass
+Bank B,116,Juno Sqr Bs,Synth Bass
+Bank B,117,Reso Sqr Bass,Synth Bass
+Bank B,118,TB Sqr Sweep Bs,Synth Bass
+Bank B,119,AX Reso Bass 3,Synth Bass
+Bank B,120,Detune Tri Bs,Synth Bass
+Bank B,121,Triangle Bass,Synth Bass
+Bank B,122,Sine Bass,Synth Bass
+Bank B,123,AX Garage Bass,Synth Bass
+Bank B,124,Monster Bs,Synth Bass
+Bank B,125,AX Modular Bs 2,Synth Bass
+Bank B,126,Unison Bass 1,Synth Bass
+Bank B,127,Unison Bass 2,Synth Bass
+Bank B,128,Unison Atk Bs 1,Synth Bass
+Bank B,129,Unison Atk Bs 2,Synth Bass
+Bank B,130,Unison Atk Bs 3,Synth Bass
+Bank B,131,Lazor Bass,Synth Bass
+Bank B,132,Nz Sync Bass,Synth Bass
+Bank B,133,Dist Bass,Synth Bass
+Bank B,134,Delta Bass,Synth Bass
+Bank B,135,Sine Bend Dn Bs,Synth Bass
+Bank B,136,A-i-e-i Bs,Synth Bass
+Bank B,137,Dist Atk Bs,Synth Bass
+Bank B,138,Acoustic Bs 1,Ac.Bass
+Bank B,139,Acoustic Bs 2,Ac.Bass
+Bank B,140,Finger E Bs 1,E.Bass
+Bank B,141,Finger E Bs 2,E.Bass
+Bank B,142,Finger E Bs 3,E.Bass
+Bank B,143,Finger E Bs 4,E.Bass
+Bank B,144,Pick Bass 1,E.Bass
+Bank B,145,Pick Bass 2,E.Bass
+Bank B,146,AX Fretless Bs,E.Bass
+Bank B,147,AX Slap Bass,E.Bass
+Bank B,148,AX JP Strings,Synth Pad/Str
+Bank B,149,OB Strings,Synth Pad/Str
+Bank B,150,106 Strings,Synth Pad/Str
+Bank B,151,AX Syn Strings 1,Synth Pad/Str
+Bank B,152,PW Paradise,Synth Pad/Str
+Bank B,153,AX Syn Strings 2,Synth Pad/Str
+Bank B,154,Soft Saw Pad,Synth Pad/Str
+Bank B,155,Juno P13 Str,Synth Pad/Str
+Bank B,156,5th DLA Pad,Synth Pad/Str
+Bank B,157,Nu Epic Pad,Synth Pad/Str
+Bank B,158,PWM Basic Pad,Synth Pad/Str
+Bank B,159,PWM Hard Pad,Synth Pad/Str
+Bank B,160,Sawtooth Str,Synth Pad/Str
+Bank B,161,PWM Soft Pad 1,Synth Pad/Str
+Bank B,162,Soft Pad 1,Synth Pad/Str
+Bank B,163,PWM Soft Pad 2,Synth Pad/Str
+Bank B,164,PWM Soft Pad 3,Synth Pad/Str
+Bank B,165,Soft Pad 2,Synth Pad/Str
+Bank B,166,Chorus Pad,Synth Pad/Str
+Bank B,167,AX Hollow Pad,Synth Pad/Str
+Bank B,168,AX Heaven Pad,Synth Pad/Str
+Bank B,169,Shimmer Pad,Synth Pad/Str
+Bank B,170,Scape Pad,Synth Pad/Str
+Bank B,171,Str of Breath,Synth Pad/Str
+Bank B,172,Angels Pad,Synth Pad/Str
+Bank B,173,JX Strings,Synth Pad/Str
+Bank B,174,PWM Sweep Pad 1,Synth Pad/Str
+Bank B,175,PWM Sweep Pad 2,Synth Pad/Str
+Bank B,176,Trance Sweep Pad,Synth Pad/Str
+Bank B,177,Phase Pad,Synth Pad/Str
+Bank B,178,Cosmic Rays,Synth Pad/Str
+Bank B,179,Phase Super Saw,Synth Pad/Str
+Bank B,180,Phase PWM Pad,Synth Pad/Str
+Bank B,181,AX Voyager,Synth Pad/Str
+Bank B,182,Bend Pad,Synth Pad/Str
+Bank B,183,Tuned Nz 1,Synth Pad/Str
+Bank B,184,Tuned Nz 2,Synth Pad/Str
+Bank B,185,Tuned Nz 3,Synth Pad/Str
+Bank B,186,Strings 1,Ensemble Strings
+Bank B,187,Strings 2,Ensemble Strings
+Bank B,188,AX Mood Strings,Ensemble Strings
+Bank B,189,AX 60s Strings,Ensemble Strings
+Bank B,190,AX Small Strings,Ensemble Strings
+Bank B,191,Tape Strings,Ensemble Strings
+Bank B,192,AX Strings Stacc,Ensemble Strings
+Bank B,193,AX Pizzicato,Ensemble Strings
+Bank B,194,D-50 Pizz,Ensemble Strings
+Bank B,195,AX Violin,Solo Strings
+Bank B,196,AX Viola,Solo Strings
+Bank B,197,AX Cello,Solo Strings
+Bank B,198,AX Contrabass,Solo Strings
+Bank B,199,Square Saw,Synth PolyKey
+Bank B,200,Juno SAW,Synth PolyKey
+Bank B,201,Filter Env Key,Synth PolyKey
+Bank B,202,Mini Growl,Synth PolyKey
+Bank B,203,Round SQR,Synth PolyKey
+Bank B,204,SQR Atk Pop,Synth PolyKey
+Bank B,205,Touchy Key,Synth PolyKey
+Bank B,206,Poly Synth 1,Synth PolyKey
+Bank B,207,Poly Synth 2,Synth PolyKey
+Bank B,208,Poly Synth 3,Synth PolyKey
+Bank B,209,Ox Synth,Synth PolyKey
+Bank B,210,Trance Synth,Synth PolyKey
+Bank B,211,Super Saw Key 1,Synth PolyKey
+Bank B,212,Super Saw Key 2,Synth PolyKey
+Bank B,213,AX Digitaless,Synth PolyKey
+Bank B,214,S-Saw Stac Pluck,Synth PolyKey
+Bank B,215,Syn Vox Key,Synth PolyKey
+Bank B,216,Freeze Synth,Synth PolyKey
+Bank B,217,Mallet Pipes,Synth PolyKey
+Bank B,218,Saw Pluck,Synth PolyKey
+Bank B,219,PW Pluck,Synth PolyKey
+Bank B,220,Super Saw Pluck,Synth PolyKey
+Bank B,221,Echo Pluck,Synth PolyKey
+Bank B,222,AX Vintage Key,Synth PolyKey
+Bank B,223,Poly Synth 4,Synth PolyKey
+Bank B,224,AX Saws Key,Synth PolyKey
+Bank B,225,Sync staccato,Synth PolyKey
+Bank B,226,AX Analog Dream,Synth PolyKey
+Bank B,227,AX Dreaming Box,Synth Bellpad
+Bank B,228,D-50 Fantasia,Synth Bellpad
+Bank B,229,AX Fantasia,Synth Bellpad
+Bank B,230,AX Stacc Heaven,Synth Bellpad
+Bank B,231,AX Org Bell,Synth Bellpad
+Bank B,232,FM Sparkles,Bell
+Bank B,233,Snowflakes,Bell
+Bank B,234,X-Mod Bell 1,Bell
+Bank B,235,X-Mod Bell 2,Bell
+Bank B,236,AX Tubular Bells,Bell
+Bank B,237,Short Sqr Pluck,Synth Seq/Pop
+Bank B,238,7th Stack Seq,Synth Seq/Pop
+Bank B,239,8th Stack Seq,Synth Seq/Pop
+Bank B,240,MG Thumper,Synth Seq/Pop
+Bank B,241,PW-Echo Seq,Synth Seq/Pop
+Bank B,242,Syn Atk Pluck,Synth Seq/Pop
+Bank B,243,106 Brass,Synth Brass
+Bank B,244,AX Analog Brass,Synth Brass
+Bank B,245,80s Brass 1,Synth Brass
+Bank B,246,Wide Syn Brass,Synth Brass
+Bank B,247,Juno Brass,Synth Brass
+Bank B,248,Poly Brass 1,Synth Brass
+Bank B,249,Poly Brass 2,Synth Brass
+Bank B,250,Syn Brass 1,Synth Brass
+Bank B,251,Juno P18 Brass,Synth Brass
+Bank B,252,Apolis Brass,Synth Brass
+Bank B,253,AX JP Brass,Synth Brass
+Bank B,254,Oct Brass,Synth Brass
+Bank B,255,AX Soft Syn Brs,Synth Brass
+Bank B,256,Bright Syn Brass,Synth Brass
+Bank B,257,Filter Env Brass,Synth Brass
+Bank B,258,80s Brass 2,Synth Brass
+Bank B,259,80s Brass 3,Synth Brass
+Bank B,260,Syn Brass 2,Synth Brass
+Bank B,261,Soft Brass 1,Synth Brass
+Bank B,262,Soft Brass 2,Synth Brass
+Bank B,263,Reso Soft Brass,Synth Brass
+Bank B,264,AX Warm Syn Brs,Synth Brass
+Bank B,265,AX FM Brass,Synth Brass
+Bank B,266,Brass Sect,Ensemble Brass
+Bank B,267,Soft Ac Brass,Ensemble Brass
+Bank B,268,Sax Section 1,Ensemble Brass
+Bank B,269,Sax Section 2,Ensemble Brass
+Bank B,270,AX Brass Atk,Ensemble Brass
+Bank B,271,Trumpeter,Solo Brass
+Bank B,272,AX Romantic Tp,Solo Brass
+Bank B,273,AX Mute Trumpet,Solo Brass
+Bank B,274,AX Trombone,Solo Brass
+Bank B,275,AX Soprano Sax,Sax
+Bank B,276,AX Alto Sax,Sax
+Bank B,277,AX Tenor Sax,Sax
+Bank B,278,Breathy Sax,Sax
+Bank B,279,AX Baritone Sax,Sax
+Bank B,280,AX Piano,Ac.Piano
+Bank B,281,Mono Piano,Ac.Piano
+Bank B,282,JD-800 Piano,Pop Piano
+Bank B,283,AX Honky-tonk,Pop Piano
+Bank B,284,DNC Piano,Pop Piano
+Bank B,285,Blend Piano,Pop Piano
+Bank B,286,E-Grand,Pop Piano
+Bank B,287,Metal Key,Pop Piano
+Bank B,288,Dyno EP,E.Piano1
+Bank B,289,Stage EP,E.Piano1
+Bank B,290,AX Vintage EP,E.Piano1
+Bank B,291,Phase EP 1,E.Piano1
+Bank B,292,Phase EP 2,E.Piano1
+Bank B,293,Phase Stage,E.Piano1
+Bank B,294,AX Tremolo EP,E.Piano1
+Bank B,295,Psycho EP,E.Piano1
+Bank B,296,SA EP,E.Piano1
+Bank B,297,Wurly EP,E.Piano1
+Bank B,298,Dist Wurly,E.Piano1
+Bank B,299,FM EP 1,E.Piano2
+Bank B,300,FM EP 2,E.Piano2
+Bank B,301,AX Harpsichord,Harpsichord
+Bank B,302,AX Clav 1,Clav
+Bank B,303,AX Clav 2,Clav
+Bank B,304,Twah Clav,Clav
+Bank B,305,Phase Clav,Clav
+Bank B,306,AX Pulse Clav 1,Clav
+Bank B,307,AX Pulse Clav 2,Clav
+Bank B,308,Sweepin Clav,Clav
+Bank B,309,Lord Organ 1,E.Organ
+Bank B,310,Lord Organ 2,E.Organ
+Bank B,311,Perc Rotary Org,E.Organ
+Bank B,312,Rotary Org 1,E.Organ
+Bank B,313,Rotary Org 2,E.Organ
+Bank B,314,Rotary Org 3,E.Organ
+Bank B,315,Old Fashion,E.Organ
+Bank B,316,Vintage Organ 1,E.Organ
+Bank B,317,Vintage Organ 2,E.Organ
+Bank B,318,VK Organ 1,E.Organ
+Bank B,319,VK Organ 2,E.Organ
+Bank B,320,D-Bars 1,E.Organ
+Bank B,321,D-Bars 2,E.Organ
+Bank B,322,D-Bars 3,E.Organ
+Bank B,323,D-Bars 4,E.Organ
+Bank B,324,D-Bars 5,E.Organ
+Bank B,325,Dist Organ,E.Organ
+Bank B,326,Juno P14 Organ,E.Organ
+Bank B,327,D-50 Organ,E.Organ
+Bank B,328,PositiveOrg /Mod,Pipe Organ
+Bank B,329,Grand Pipes,Pipe Organ
+Bank B,330,AX Musette,Accordion
+Bank B,331,AX Harmonica,Harmonica
+Bank B,332,Pop Flute,Flute
+Bank B,333,Pan Pipes,Flute
+Bank B,334,Pan Pipes Breath,Flute
+Bank B,335,Bag Shaku Lead,Flute
+Bank B,336,AX Shakuhachi,Flute
+Bank B,337,AX Recorder,Recorder
+Bank B,338,AX Vibraphone,Mallet
+Bank B,339,AX Marimba,Mallet
+Bank B,340,AX Xylophone,Mallet
+Bank B,341,AX Steel Drums,Mallet
+Bank B,342,AX Ethno Keys,Mallet
+Bank B,343,AX Nylon Gtr 1,Ac.Guitar
+Bank B,344,AX Nylon Gtr 2,Ac.Guitar
+Bank B,345,AX Nylon Gtr 3,Ac.Guitar
+Bank B,346,Folk Gtr 1,Ac.Guitar
+Bank B,347,Folk Gtr 2,Ac.Guitar
+Bank B,348,Folk Gtr 3,Ac.Guitar
+Bank B,349,Steel Gtr Wide,Ac.Guitar
+Bank B,350,12-str Guitar,Ac.Guitar
+Bank B,351,Jazz Gtr,E.Guitar
+Bank B,352,AX Clean Guitar,E.Guitar
+Bank B,353,Pick Guitar,E.Guitar
+Bank B,354,ST Guitar,E.Guitar
+Bank B,355,Funk Gtr,E.Guitar
+Bank B,356,Wah E.Gtr /Mod,E.Guitar
+Bank B,357,Dist Gtr 1,Dist.Guitar
+Bank B,358,Searing Gtr 1,Dist.Guitar
+Bank B,359,Searing Gtr 2,Dist.Guitar
+Bank B,360,Searing Gtr 3,Dist.Guitar
+Bank B,361,Dist Fingerz,Dist.Guitar
+Bank B,362,Dist Gtr 2,Dist.Guitar
+Bank B,363,Digi Dist Gtr,Dist.Guitar
+Bank B,364,Fuzz Lead,Dist.Guitar
+Bank B,365,Oct Searing Gtr,Dist.Guitar
+Bank B,366,MS1959 II,Dist.Guitar
+Bank B,367,MS1959 I,Dist.Guitar
+Bank B,368,Metal Lead,Dist.Guitar
+Bank B,369,COSM Searing 1,Dist.Guitar
+Bank B,370,COSM Searing 2,Dist.Guitar
+Bank B,371,OD-2 Turbo,Dist.Guitar
+Bank B,372,Guitar Rip,Dist.Guitar
+Bank B,373,Santur Stack,Plucked/Stroke
+Bank B,374,AX Koto,Plucked/Stroke
+Bank B,375,AX Shamisen,Plucked/Stroke
+Bank B,376,AX Sitar,Plucked/Stroke
+Bank B,377,AX Harp,Plucked/Stroke
+Bank B,378,AX Aerial Harp,Plucked/Stroke
+Bank B,379,Lost Paradise,Plucked/Stroke
+Bank B,380,AX Kalimba,Plucked/Stroke
+Bank B,381,World X,Pulsating
+Bank B,382,Xadecimal,Pulsating
+Bank B,383,Metal Sync,Pulsating
+Bank B,384,5th Stack,Pulsating
+Bank B,385,HPF Tap,Pulsating
+Bank B,386,Auto Pluck,Pulsating
+Bank B,387,Step Beat,Pulsating
+Bank B,388,Side Chain Bass,Pulsating
+Bank B,389,Side Chain Pad,Pulsating
+Bank B,390,Step Slicer 1,Pulsating
+Bank B,391,Step Slicer 2,Pulsating
+Bank B,392,Step Slicer 3,Pulsating
+Bank B,393,Step Slicer 4,Pulsating
+Bank B,394,Step Slicer 5,Pulsating
+Bank B,395,Step Slicer 6,Pulsating
+Bank B,396,Step Slicer 7,Pulsating
+Bank B,397,Step Slicer 8,Pulsating
+Bank B,398,Step Slicer 9,Pulsating
+Bank B,399,Wobble,Pulsating
+Bank B,400,Transition 1,Pulsating
+Bank B,401,Transition 2,Pulsating
+Bank B,402,Oct Play,Pulsating
+Bank B,403,Bass Seq,Pulsating
+Bank B,404,Dist Cutter,Pulsating
+Bank B,405,Rhythm 1,Pulsating
+Bank B,406,Rhythm 2,Pulsating
+Bank B,407,TB Loop,Pulsating
+Bank B,408,Step Refrain,Pulsating
+Bank B,409,Pop up,Synth FX
+Bank B,410,HPF Down,Synth FX
+Bank B,411,Riser,Synth FX
+Bank B,412,Accelerate,Synth FX
+Bank B,413,Nz Sweep Dn,Synth FX
+Bank B,414,Nz Sweep Up,Synth FX
+Bank B,415,Chiptuner,Synth FX
+Bank B,416,Bit Walker,Synth FX
+Bank B,417,Ring Mod 1,Synth FX
+Bank B,418,Ring Mod 2,Synth FX
+Bank B,419,Ring /Mod,Synth FX
+Bank B,420,X-Mod Driver,Synth FX
+Bank B,421,Kick/Snare,Synth FX
+Bank B,422,AX Orchestra Hit,Hit
+Bank B,423,AX Bass Hit,Hit
+Bank B,424,AX 6th Hit,Hit
+Bank B,425,AX Tao Hit,Hit
+Bank B,426,Min7 Hit,Hit
+Bank B,427,AX Major 7,Hit
+Bank B,428,AX Choir 1,Vox/Choir
+Bank B,429,AX Choir 2,Vox/Choir
+Bank B,430,Angels Choir,Vox/Choir
+Bank B,431,Vox Pad 1,Vox/Choir
+Bank B,432,U-Ahs /Mod,Vox/Choir
+Bank B,433,Vox Pad 2,Vox/Choir
+Bank B,434,Oh-Aah /Mod,Vox/Choir
+Bank B,435,AX Aerial Choir,Vox/Choir
+Bank B,436,AX Jazz Scat,Scat
+Bank B,437,Jazz Doos,Scat
+Bank B,438,Bop Voice,Scat
+Bank B,439,Pop Voice,Scat
+Bank B,440,AX Synth Voice,Vox/Choir
+Bank B,441,VP-330 Choir,Vox/Choir
+Bank B,442,Syn Vox 1,Vox/Choir
+Bank B,443,Syn Vox 2,Vox/Choir
+Bank B,444,Org Vox,Vox/Choir
+Bank B,445,Oohs Chord,Vox/Choir
+Bank B,446,Vox Noise,Vox/Choir
+Bank B,447,Sample Opera,Vox/Choir
+Bank B,448,A E I O /Mod,Vox/Choir
+Bank B,449,U-A /Mod,Vox/Choir
+Bank B,450,Analog Vowel,Vox/Choir
+Bank B,451,AX Analog Voice,Vox/Choir
+Bank C,1,SL-JP8 1,Synth PolyKey
+Bank C,2,SL-JP8 2,Synth PolyKey
+Bank C,3,SL-JP8 3,Synth Lead
+Bank C,4,SL-JP8 4,Synth Lead
+Bank C,5,SL-JP8 5,Synth Pad/Str
+Bank C,6,SL-JP8 6,Synth Bass
+Bank C,7,SL-JP8 7,Synth Bass
+Bank C,8,SL-JP8 8,Synth Pad/Str
+Bank C,9,SL-JP8 9,Synth Bass
+Bank C,10,Sl-JP8 10,Synth PolyKey
+Bank C,11,SL-JP8 11,Synth PolyKey
+Bank C,12,SL-JP8 12,Synth Pad/Str
+Bank C,13,SL-JP8 13,Synth Brass
+Bank C,14,SL-JP8 14,Synth Brass
+Bank C,15,SL-JP8 15,Synth Brass
+Bank C,16,SL-JP8 16,Synth Pad/Str
+Bank C,17,SL-JP8 17,Synth PolyKey
+Bank C,18,SL-JP Bass1,Synth Bass
+Bank C,19,SL-JP Bass2,Synth Bass
+Bank C,20,SL-JP Bass3,Synth Bass
+Bank C,21,SL-JP Bass4,Synth Bass
+Bank C,22,SL-JP Bass5,Synth Bass
+Bank C,23,SL-JP PWM,Synth Pad/Str
+Bank C,24,SL-JP6 1,Synth PolyKey
+Bank C,25,SL-JP6 2,Synth Pad/Str
+Bank C,26,SL-JP6 3,Synth Brass
+Bank C,27,SL-JP6 4,Synth Lead
+Bank C,28,SL-JP6 5,Synth Lead
+Bank C,29,SL-JP6 6,Synth Lead
+Bank C,30,SL-JP6 7,Synth Pad/Str
+Bank C,31,SL-JP6 8,Synth Pad/Str
+Bank C,32,SL-JP6 9,Synth Pad/Str
+Bank C,33,SL-JP6 10,Synth PolyKey
+Bank C,34,SL-JP6 11,Synth PolyKey
+Bank C,35,SL-JP6 12,Synth Pad/Str
+Bank C,36,SL-JP6 13,Synth PolyKey
+Bank C,37,SL-JP6 14,Synth Lead
+Bank C,38,SL-JP6 15,Synth Lead
+Bank C,39,SL-JP6 16,Synth PolyKey
+Bank C,40,SL-JP6 17,Synth PolyKey
+Bank C,41,SL-JP6 18,Synth Lead
+Bank C,42,SL-Jn106 1,Synth PolyKey
+Bank C,43,SL-Jn106 2,Synth Pad/Str
+Bank C,44,SL-Jn106 3,Synth Pad/Str
+Bank C,45,SL-Jn106 4,Synth Pad/Str
+Bank C,46,SL-Jn106 5,Synth Pad/Str
+Bank C,47,SL-Jn106 6,Synth Bass
+Bank C,48,SL-Jn106 7,Synth Bass
+Bank C,49,SL-Jn106 8,Synth Bass
+Bank C,50,SL-Jn106 9,Synth Pad/Str
+Bank C,51,SL-Jn106 10,Synth Brass
+Bank C,52,SL-Jn106 11,Synth Lead
+Bank C,53,SL-Jn60 1,Synth Pad/Str
+Bank C,54,SL-Jn60 2,Synth Brass
+Bank C,55,SL-Jn60 3,Synth Pad/Str
+Bank C,56,SL-Jn60 4,E.Piano1
+Bank C,57,SL-Jn60 5,E.Piano1
+Bank C,58,SL-Jn60 6,Synth Bass
+Bank C,59,SL-Jn60 7,Synth Pad/Str
+Bank C,60,SL-Jn60 8,Synth Bass
+Bank C,61,SL-Jn60 9,Synth PolyKey
+Bank C,62,SL-Jn60 10,Synth PolyKey
+Bank C,63,SL-Jn60 11,Synth Bass
+Bank C,64,SL-Jn60sub1,Synth Bass
+Bank C,65,SL-Jn60sub2,Synth Bass
+Bank C,66,SL-Jn60sub3,Synth Bass
+Bank C,67,SL-Jn60sub4,Synth Bass
+Bank C,68,SL-Jn60sub5,Synth Bass
+Bank C,69,SL-Jn60sub6,Synth Bass
+Bank C,70,SL-Jn60sub7,Synth Bass
+Bank C,71,SL-Jn60 Bs1,Synth Bass
+Bank C,72,SL-Jn60 Bs2,Synth Bass
+Bank C,73,SL-Jn60 Bs3,Synth Bass
+Bank C,74,SL-Jn60 Ply,Synth PolyKey
+Bank C,75,SL-Jn60 SBr,Synth Brass
+Bank C,76,SL-Jn60Bell1,E.Piano1
+Bank C,77,SL-Jn60Bell2,E.Piano1
+Bank C,78,SL-Jn60Syn1,Synth PolyKey
+Bank C,79,SL-Jn60Syn2,Synth PolyKey
+Bank C,80,SL-Jn60Syn3,Synth PolyKey
+Bank C,81,SL-Jn60Syn4,Synth PolyKey
+Bank C,82,SL-Jn60Syn5,Synth PolyKey
+Bank C,83,SL-TB Saw 1,Synth Bass
+Bank C,84,SL-TB Saw1A,Synth Bass
+Bank C,85,SL-TB Saw 2,Synth Bass
+Bank C,86,SL-TB Saw2A,Synth Bass
+Bank C,87,SL-TB Saw 3,Synth Bass
+Bank C,88,SL-TB Saw3A,Synth Bass
+Bank C,89,SL-TB Saw 4,Synth Bass
+Bank C,90,SL-TB Saw4A,Synth Bass
+Bank C,91,SL-TB Saw 5,Synth Bass
+Bank C,92,SL-TB Saw5A,Synth Bass
+Bank C,93,SL-TB Saw 6,Synth Bass
+Bank C,94,SL-TB Saw6A,Synth Bass
+Bank C,95,SL-TB Sqr 1,Synth Bass
+Bank C,96,SL-TB Sqr1A,Synth Bass
+Bank C,97,SL-TB Sqr 2,Synth Bass
+Bank C,98,SL-TB Sqr2A,Synth Bass
+Bank C,99,SL-TB Sqr 3,Synth Bass
+Bank C,100,SL-TB Sqr3A,Synth Bass
+Bank C,101,SL-TB Sqr 4,Synth Bass
+Bank C,102,SL-TB Sqr4A,Synth Bass
+Bank C,103,SL-TB Sqr 5,Synth Bass
+Bank C,104,SL-TB Sqr5A,Synth Bass
+Bank C,105,SL-TB Sqr 6,Synth Bass
+Bank C,106,SL-TB Sqr6A,Synth Bass
+Bank C,107,SL-SH101 1,Synth Lead
+Bank C,108,SL-SH101 2,Synth Lead
+Bank C,109,SL-SH101 3,Synth Lead
+Bank C,110,SL-SH101 4,Synth Bass
+Bank C,111,SL-SH101 5,Synth Lead
+Bank C,112,SL-SH101 6,Synth Bass
+Bank C,113,SL-SH101 7,Synth Bass
+Bank C,114,SL-SH101 8,Synth Lead
+Bank C,115,SL-SH101 9,Synth Bass
+Bank C,116,SL-SH101 10,Synth Bass
+Bank C,117,SL-SH101 11,Synth Lead
+Bank C,118,SL-SH101 12,Synth Bass
+Bank C,119,SL-D50 1,Synth Bellpad
+Bank C,120,SL-D50 2,Synth Bellpad
+Bank C,121,SL-D50 3,Synth Bellpad
+Bank C,122,SL-D50 4,Synth Pad/Str
+Bank C,123,SL-D50 5,Synth Bellpad
+Bank C,124,SL-D50 6,Synth PolyKey
+Bank C,125,SL-D50 7,Synth PolyKey
+Bank C,126,SL-D50 8,Synth Bellpad
+Bank C,127,SL-D50 9,Synth PolyKey
+Bank C,128,SL-D50 10,Synth Pad/Str
+Bank D,1,JP8 Strings1,Synth Pad/Str
+Bank D,2,JP8 Strings2,Synth Pad/Str
+Bank D,3,JP8 Strings3,Synth Pad/Str
+Bank D,4,JP8 Strings4,Synth Pad/Str
+Bank D,5,JP8 Strings5,Synth Pad/Str
+Bank D,6,JP8 Strings6,Synth Pad/Str
+Bank D,7,JP8 Strings7,Synth Pad/Str
+Bank D,8,JP8 Strings8,Synth Pad/Str
+Bank D,9,JP8 Strings9,Synth Pad/Str
+Bank D,10,JP8Strings10,Synth Pad/Str
+Bank D,11,JP8Strings11,Synth Pad/Str
+Bank D,12,JP8Strings12,Synth Pad/Str
+Bank D,13,JP8Strings13,Synth Pad/Str
+Bank D,14,JP8Strings14,Synth Pad/Str
+Bank D,15,JP8Strings15,Synth Pad/Str
+Bank D,16,JP8Strings16,Synth Pad/Str
+Bank D,17,JP-8 Pad 1,Synth Pad/Str
+Bank D,18,JP-8 Pad 2,Synth Pad/Str
+Bank D,19,JP-8 Pad 3,Synth Pad/Str
+Bank D,20,JP-8 Pad 4,Synth Pad/Str
+Bank D,21,JUNO Str 1,Synth Pad/Str
+Bank D,22,JUNO Str 2,Synth Pad/Str
+Bank D,23,JUNO Str 3,Synth Pad/Str
+Bank D,24,JX Strings,Synth Pad/Str
+Bank D,25,OB Strings 1,Synth Pad/Str
+Bank D,26,OB Strings 2,Synth Pad/Str
+Bank D,27,OB Strings 3,Synth Pad/Str
+Bank D,28,OB Strings 4,Synth Pad/Str
+Bank D,29,OB Strings 5,Synth Pad/Str
+Bank D,30,OB Strings 6,Synth Pad/Str
+Bank D,31,Vintage 1,Synth Pad/Str
+Bank D,32,Vintage 2,Synth Pad/Str
+Bank D,33,Vintage 3,Synth Pad/Str
+Bank D,34,Vintage 4,Synth Pad/Str
+Bank D,35,Vintage 5,Synth Pad/Str
+Bank D,36,Vintage 6,Synth Pad/Str
+Bank D,37,Vintage 7,Synth Pad/Str
+Bank D,38,Vintage 8,Synth Pad/Str
+Bank D,39,Vintage 9,Synth Pad/Str
+Bank D,40,Vintage 10,Synth Pad/Str
+Bank D,41,Vintage 11,Synth Pad/Str
+Bank D,42,Soft Pad 1,Synth Pad/Str
+Bank D,43,Soft Pad 2,Synth Pad/Str
+Bank D,44,Soft Pad 3,Synth Pad/Str
+Bank D,45,Soft Pad 4,Synth Pad/Str
+Bank D,46,Soft Pad 5,Synth Pad/Str
+Bank D,47,Soft Pad 6,Synth Pad/Str
+Bank D,48,Soft Pad 7,Synth Pad/Str
+Bank D,49,Soft Pad 8,Synth Pad/Str
+Bank D,50,Soft Pad 9,Synth Pad/Str
+Bank D,51,Soft Pad 10,Synth Pad/Str
+Bank D,52,Soft Pad 11,Synth Pad/Str
+Bank D,53,Soft Pad 12,Synth Pad/Str
+Bank D,54,Soft Pad 13,Synth Pad/Str
+Bank D,55,Soft Pad 14,Synth Pad/Str
+Bank D,56,Soft Pad 15,Synth Pad/Str
+Bank D,57,Soft Pad 16,Synth Pad/Str
+Bank D,58,Soft Pad 17,Synth Pad/Str
+Bank D,59,Oct Str 1,Synth Pad/Str
+Bank D,60,Oct Str 2,Synth Pad/Str
+Bank D,61,Oct Str 3,Synth Pad/Str
+Bank D,62,Oct Str 4,Synth Pad/Str
+Bank D,63,Oct Str 5,Synth Pad/Str
+Bank D,64,Oct Str 6,Synth Pad/Str
+Bank D,65,Oct Str 7,Synth Pad/Str
+Bank D,66,Cloud Pad,Synth Pad/Str
+Bank D,67,Slow Pad 1,Synth Pad/Str
+Bank D,68,Slow Pad 2,Synth Pad/Str
+Bank D,69,Brite Str 1,Synth Pad/Str
+Bank D,70,Brite Str 2,Synth Pad/Str
+Bank D,71,Brite Str 3,Synth Pad/Str
+Bank D,72,Brite Str 4,Synth Pad/Str
+Bank D,73,Boreal Pad,Synth Pad/Str
+Bank D,74,Flange Str,Synth Pad/Str
+Bank D,75,Organ Pad 1,Synth Pad/Str
+Bank D,76,Organ Pad 2,Synth Pad/Str
+Bank D,77,Organ Pad 3,Synth Pad/Str
+Bank D,78,Organ Pad 4,Synth Pad/Str
+Bank D,79,Digi Str 1,Synth Pad/Str
+Bank D,80,Digi Str 2,Synth Pad/Str
+Bank D,81,Digi Pad 1,Synth Pad/Str
+Bank D,82,Digi Pad 2,Synth Pad/Str
+Bank D,83,Digi Pad 3,Synth Pad/Str
+Bank D,84,Digi Pad 4,Synth Pad/Str
+Bank D,85,Heaven Pad 1,Synth Pad/Str
+Bank D,86,Heaven Pad 2,Synth Pad/Str
+Bank D,87,Heaven Pad 3,Synth Pad/Str
+Bank D,88,Heaven Pad 4,Synth Pad/Str
+Bank D,89,Voice Heaven,Synth Pad/Str
+Bank D,90,ChordOfCnada,Synth Pad/Str
+Bank D,91,Awakening,Synth Pad/Str
+Bank D,92,JP8 Hollow 1,Synth Pad/Str
+Bank D,93,JP8 Hollow 2,Synth Pad/Str
+Bank D,94,JP8 Hollow 3,Synth Pad/Str
+Bank D,95,Hollow Pad 1,Synth Pad/Str
+Bank D,96,Hollow Pad 2,Synth Pad/Str
+Bank D,97,Simple Air,Synth Pad/Str
+Bank D,98,Air Pad,Synth Pad/Str
+Bank D,99,Glass Pad,Synth Pad/Str
+Bank D,100,Flute Pad,Synth Pad/Str
+Bank D,101,Seek Flute,Synth Pad/Str
+Bank D,102,Syn Pad 1,Synth Pad/Str
+Bank D,103,Syn Pad 2,Synth Pad/Str
+Bank D,104,Syn Pad 3,Synth Pad/Str
+Bank D,105,Syn Pad 4,Synth Pad/Str
+Bank D,106,Syn Pad 5,Synth Pad/Str
+Bank D,107,Syn Pad 6,Synth Pad/Str
+Bank D,108,Syn Pad 7,Synth Pad/Str
+Bank D,109,Syn Pad 8,Synth Pad/Str
+Bank D,110,Syn Pad 9,Synth Pad/Str
+Bank D,111,Syn Pad 10,Synth Pad/Str
+Bank D,112,Syn Pad 11,Synth Pad/Str
+Bank D,113,Syn Pad 12,Synth Pad/Str
+Bank D,114,Syn Pad 13,Synth Pad/Str
+Bank D,115,Syn Pad 14,Synth Pad/Str
+Bank D,116,Syn Pad 15,Synth Pad/Str
+Bank D,117,Syn Pad 16,Synth Pad/Str
+Bank D,118,Syn Pad 17,Synth Pad/Str
+Bank D,119,Syn Pad 18,Synth Pad/Str
+Bank D,120,Syn Pad 19,Synth Pad/Str
+Bank D,121,Syn Pad 20,Synth Pad/Str
+Bank D,122,Syn Pad 21,Synth Pad/Str
+Bank D,123,Syn Pad 22,Synth Pad/Str
+Bank D,124,Syn Pad 23,Synth Pad/Str
+Bank D,125,Hybrid Str 1,Synth Pad/Str
+Bank D,126,Hybrid Str 2,Synth Pad/Str
+Bank D,127,Hybrid Str 3,Synth Pad/Str
+Bank D,128,LFO Pad 1,Synth Pad/Str
+Bank D,129,LFO Pad 2,Synth Pad/Str
+Bank D,130,RETROX 139,Synth Pad/Str
+Bank D,131,I Sync So,Synth Pad/Str
+Bank D,132,Sea Waves,Synth Pad/Str
+Bank D,133,FireFlies,Synth Pad/Str
+Bank D,134,Particles,Synth Pad/Str
+Bank D,135,Phr Str 1,Synth Pad/Str
+Bank D,136,Phr Str 2,Synth Pad/Str
+Bank D,137,Phr Str 3,Synth Pad/Str
+Bank D,138,Phr Str 4,Synth Pad/Str
+Bank D,139,Phr Str 5,Synth Pad/Str
+Bank D,140,Phr Str 6,Synth Pad/Str
+Bank D,141,Phr Str 7,Synth Pad/Str
+Bank D,142,Phr Str 8,Synth Pad/Str
+Bank D,143,Phr Str 9,Synth Pad/Str
+Bank D,144,Phr Str 10,Synth Pad/Str
+Bank D,145,Phr Str 11,Synth Pad/Str
+Bank D,146,Stone Pad,Synth Pad/Str
+Bank D,147,JP8 Stone 1,Synth Pad/Str
+Bank D,148,JP8 Stone 2,Synth Pad/Str
+Bank D,149,Sweep Pad 1,Synth Pad/Str
+Bank D,150,Sweep Pad 2,Synth Pad/Str
+Bank D,151,Sweep Pad 3,Synth Pad/Str
+Bank D,152,Sweep Pad 4,Synth Pad/Str
+Bank D,153,Sweep Pad 5,Synth Pad/Str
+Bank D,154,Sweep Pad 6,Synth Pad/Str
+Bank D,155,Sweep Pad 7,Synth Pad/Str
+Bank D,156,Sweep Pad 8,Synth Pad/Str
+Bank D,157,Sweep Pad 9,Synth Pad/Str
+Bank D,158,Sweep Pad 10,Synth Pad/Str
+Bank D,159,Sweep Pad 11,Synth Pad/Str
+Bank D,160,Sweep Pad 12,Synth Pad/Str
+Bank D,161,Sweep Pad 13,Synth Pad/Str
+Bank D,162,Sweep Pad 14,Synth Pad/Str
+Bank D,163,Sweep Pad 15,Synth Pad/Str
+Bank D,164,Sweep Pad 16,Synth Pad/Str
+Bank D,165,Sweep Pad 17,Synth Pad/Str
+Bank D,166,Chronic Pad,Synth Pad/Str
+Bank D,167,Sweep JD,Synth Pad/Str
+Bank D,168,SweepNz Pad,Synth Pad/Str
+Bank D,169,HPF Pad,Synth Pad/Str
+Bank D,170,Iso Pad,Synth Pad/Str
+Bank D,171,Reverie Pad,Synth Pad/Str
+Bank D,172,PWM Pad 1,Synth Pad/Str
+Bank D,173,PWM Pad 2,Synth Pad/Str
+Bank D,174,Stack Pad,Synth Pad/Str
+Bank D,175,Fanta Synth,Synth Pad/Str
+Bank D,176,Deepity,Synth Pad/Str
+Bank D,177,Fair Pad,Synth Pad/Str
+Bank D,178,Revalation,Synth Pad/Str
+Bank D,179,Trance Pad,Synth Pad/Str
+Bank D,180,Alan's Pad,Synth Pad/Str
+Bank D,181,Dreamwarp,Synth Pad/Str
+Bank D,182,Emote String,Synth Pad/Str
+Bank D,183,PortamentPad,Synth Pad/Str
+Bank D,184,Cincosoft,Synth Pad/Str
+Bank D,185,5th Pad 1,Synth Pad/Str
+Bank D,186,5th Pad 2,Synth Pad/Str
+Bank D,187,5th Pad 3,Synth Pad/Str
+Bank D,188,Metal Pad,Synth Pad/Str
+Bank D,189,Legend Pad,Synth Pad/Str
+Bank D,190,GlassFx Pad,Synth Pad/Str
+Bank D,191,Glass Forest,Synth Pad/Str
+Bank D,192,Jungle-Pool,Synth Pad/Str
+Bank D,193,Xadecimal,Synth Pad/Str
+Bank D,194,HPF Strings,Synth Pad/Str
+Bank D,195,Gate Game,Synth Pad/Str
+Bank D,196,Horror Pad,Synth Pad/Str
+Bank D,197,PLS Pad 1,Pulsating
+Bank D,198,PLS Pad 2,Pulsating
+Bank D,199,PLS Pad 3,Pulsating
+Bank D,200,PLS Pad 4,Pulsating
+Bank D,201,PLS Pad 5,Pulsating
+Bank D,202,PLS Pad 6,Pulsating
+Bank D,203,PLS Pad 7,Pulsating
+Bank D,204,PLS Pad 8,Pulsating
+Bank D,205,PLS Pad 9,Pulsating
+Bank D,206,PLS Pad 10,Pulsating
+Bank D,207,PLS Pad 11,Pulsating
+Bank D,208,PLS Pad 12,Pulsating
+Bank D,209,PLS Pad 13,Pulsating
+Bank D,210,PLS Pad 14,Pulsating
+Bank D,211,PLS Pad 15,Pulsating
+Bank D,212,PLS Pad 16,Pulsating
+Bank D,213,PLS Strings,Pulsating
+Bank D,214,LFO Hollow,Pulsating
+Bank D,215,Goes A Pad,Pulsating
+Bank D,216,Metal PLS,Pulsating
+Bank D,217,Trip 2 Mars,Pulsating
+Bank D,218,Fist Pumper1,Pulsating
+Bank D,219,Fist Pumper2,Pulsating
+Bank D,220,Pulsatron,Pulsating
+Bank D,221,LFO Poly,Pulsating
+Bank D,222,LFO Saw 1,Pulsating
+Bank D,223,LFO Saw 2,Pulsating
+Bank D,224,Thick Pans,Pulsating
+Bank D,225,LFO Ripple,Pulsating
+Bank D,226,JayMeJay,Pulsating
+Bank D,227,Karmalog,Pulsating
+Bank D,228,MINIM-L,Pulsating
+Bank D,229,Trance Staff,Pulsating
+Bank D,230,Radanceky,Pulsating
+Bank D,231,12303,Pulsating
+Bank D,232,Experiment,Pulsating
+Bank D,233,Pulserelay,Pulsating
+Bank D,234,Jazz Bubbles,Pulsating
+Bank D,235,Psychoscilo,Pulsating
+Bank D,236,PXZoon,Pulsating
+Bank D,237,Welding Bell,Pulsating
+Bank D,238,Glassphemia,Pulsating
+Bank D,239,Strobe Bell,Pulsating
+Bank D,240,Sawflutter,Pulsating
+Bank D,241,Dronified,Pulsating
+Bank D,242,Tri-Vector,Pulsating
+Bank D,243,Syn Vox 1,Vox/Choir
+Bank D,244,Syn Vox 2,Vox/Choir
+Bank D,245,Syn Vox 3,Vox/Choir
+Bank D,246,JD80 SoftVox,Vox/Choir
+Bank D,247,Valley Air,Vox/Choir
+Bank D,248,Vox Pad 1,Vox/Choir
+Bank D,249,Vox Pad 2,Vox/Choir
+Bank D,250,Vox Pad 3,Vox/Choir
+Bank D,251,Vox Pad 4,Vox/Choir
+Bank D,252,Vox Pad 5,Vox/Choir
+Bank D,253,5th Vox Pad,Vox/Choir
+Bank D,254,Moving Chr,Vox/Choir
+Bank D,255,VP-330 Chr,Vox/Choir
+Bank D,256,HyperVentChr,Vox/Choir
+Bank D,257,Vento Choir,Vox/Choir
+Bank D,258,Scat Dow,Scat
+Bank D,259,JP8 Brs 1,Synth Brass
+Bank D,260,JP8 Brs 2,Synth Brass
+Bank D,261,JP8 Brs 3,Synth Brass
+Bank D,262,JP8 Brs 4,Synth Brass
+Bank D,263,JP8 Brs 5,Synth Brass
+Bank D,264,JP8 Brs 6,Synth Brass
+Bank D,265,JUNO Brs 1,Synth Brass
+Bank D,266,JUNO Brs 2,Synth Brass
+Bank D,267,JUNO Brs 3,Synth Brass
+Bank D,268,JUNO Brs 4,Synth Brass
+Bank D,269,JUNO Brs 5,Synth Brass
+Bank D,270,JUNO Brs 6,Synth Brass
+Bank D,271,JUNO Brs 7,Synth Brass
+Bank D,272,JUNO Brs 8,Synth Brass
+Bank D,273,JUNO Brs 9,Synth Brass
+Bank D,274,JUNO Brs 10,Synth Brass
+Bank D,275,JP8000 Brs 1,Synth Brass
+Bank D,276,JP8000 Brs 2,Synth Brass
+Bank D,277,80s Brs 1,Synth Brass
+Bank D,278,80s Brs 2,Synth Brass
+Bank D,279,80s Brs 3,Synth Brass
+Bank D,280,80s Brs 4,Synth Brass
+Bank D,281,80s Brs 5,Synth Brass
+Bank D,282,80s Brs 6,Synth Brass
+Bank D,283,80s Brs 7,Synth Brass
+Bank D,284,80s Brs 8,Synth Brass
+Bank D,285,80s Brs 9,Synth Brass
+Bank D,286,80s Brs 10,Synth Brass
+Bank D,287,80s Brs 11,Synth Brass
+Bank D,288,SynBrs Str,Synth Brass
+Bank D,289,Analog Brs 1,Synth Brass
+Bank D,290,Analog Brs 2,Synth Brass
+Bank D,291,Analog Brs 3,Synth Brass
+Bank D,292,Analog Brs 4,Synth Brass
+Bank D,293,OB Brs,Synth Brass
+Bank D,294,Euro Express,Synth Brass
+Bank D,295,Syn Brs 1,Synth Brass
+Bank D,296,Syn Brs 2,Synth Brass
+Bank D,297,Syn Brs 3,Synth Brass
+Bank D,298,Syn Brs 4,Synth Brass
+Bank D,299,Syn Brs 5,Synth Brass
+Bank D,300,Syn Brs 6,Synth Brass
+Bank D,301,Syn Brs 7,Synth Brass
+Bank D,302,Syn Brs 8,Synth Brass
+Bank D,303,Syn Brs 9,Synth Brass
+Bank D,304,Syn Brs 10,Synth Brass
+Bank D,305,Syn Brs 11,Synth Brass
+Bank D,306,Syn Brs 12,Synth Brass
+Bank D,307,Syn Brs 13,Synth Brass
+Bank D,308,Soft SynBrs1,Synth Brass
+Bank D,309,Soft SynBrs2,Synth Brass
+Bank D,310,Soft SynBrs3,Synth Brass
+Bank D,311,Soft SynBrs4,Synth Brass
+Bank D,312,Soft SynBrs5,Synth Brass
+Bank D,313,Dyn SynBrs,Synth Brass
+Bank D,314,Quiet Brs,Synth Brass
+Bank D,315,Brassrub,Synth Brass
+Bank D,316,Poly Brass 1,Synth Brass
+Bank D,317,Poly Brass 2,Synth Brass
+Bank D,318,Poly Brass 3,Synth Brass
+Bank D,319,Poly Brass 4,Synth Brass
+Bank D,320,Poly Brass 5,Synth Brass
+Bank D,321,Octa Brass,Synth Brass
+Bank D,322,Reso Brs 1,Synth Brass
+Bank D,323,Reso Brs 2,Synth Brass
+Bank D,324,Slow Brs 1,Synth Brass
+Bank D,325,Slow Brs 2,Synth Brass
+Bank D,326,FM Brass,Synth Brass
+Bank D,327,Hybrid Brass,Synth Brass
+Bank D,328,Power JP,Synth Brass
+Bank D,329,Power SynBrs,Synth Brass
+Bank D,330,Love Brs,Synth Brass
+Bank D,331,LoveBrs Pad,Synth Brass
+Bank D,332,42 Brass,Synth Brass
+Bank D,333,80sBrsScoop1,Synth Brass
+Bank D,334,80sBrsScoop2,Synth Brass
+Bank D,335,ResoSweepBrs,Synth Brass
+Bank D,336,Porta Brs,Synth Brass
+Bank D,337,Xpand Brs 1,Synth Brass
+Bank D,338,Xpand Brs 2,Synth Brass
+Bank D,339,Saws Key 1,Synth PolyKey
+Bank D,340,Saws Key 2,Synth PolyKey
+Bank D,341,Saws Key 3,Synth PolyKey
+Bank D,342,Saws Key 4,Synth PolyKey
+Bank D,343,Saws Key 5,Synth PolyKey
+Bank D,344,Saws Key 6,Synth PolyKey
+Bank D,345,Saws Key 7,Synth PolyKey
+Bank D,346,Saws Key 8,Synth PolyKey
+Bank D,347,Saws Key 9,Synth PolyKey
+Bank D,348,Saws Key 10,Synth PolyKey
+Bank D,349,Laserthroat,Synth PolyKey
+Bank D,350,Poly Key 1,Synth PolyKey
+Bank D,351,Poly Key 2,Synth PolyKey
+Bank D,352,Poly Key 3,Synth PolyKey
+Bank D,353,Poly Key 4,Synth PolyKey
+Bank D,354,JP80 WaveSyn,Synth PolyKey
+Bank D,355,Poly Syn 1,Synth PolyKey
+Bank D,356,Poly Syn 2,Synth PolyKey
+Bank D,357,Poly Syn 3,Synth PolyKey
+Bank D,358,Poly Syn 4,Synth PolyKey
+Bank D,359,Poly Syn 5,Synth PolyKey
+Bank D,360,Poly Syn 6,Synth PolyKey
+Bank D,361,Poly Syn 7,Synth PolyKey
+Bank D,362,Poly Syn 8,Synth PolyKey
+Bank D,363,Poly Syn 9,Synth PolyKey
+Bank D,364,Poly Syn 10,Synth PolyKey
+Bank D,365,Poly Syn 11,Synth PolyKey
+Bank D,366,Poly Syn 12,Synth PolyKey
+Bank D,367,Poly Syn 13,Synth PolyKey
+Bank D,368,Poly Syn 14,Synth PolyKey
+Bank D,369,Poly Syn 15,Synth PolyKey
+Bank D,370,Poly Syn 16,Synth PolyKey
+Bank D,371,Poly Syn 17,Synth PolyKey
+Bank D,372,Poly Syn 18,Synth PolyKey
+Bank D,373,Poly Syn 19,Synth PolyKey
+Bank D,374,Poly Syn 20,Synth PolyKey
+Bank D,375,Poly Syn 21,Synth PolyKey
+Bank D,376,Poly Syn 22,Synth PolyKey
+Bank D,377,Poly Syn 23,Synth PolyKey
+Bank D,378,Poly Syn 24,Synth PolyKey
+Bank D,379,Poly Syn 25,Synth PolyKey
+Bank D,380,Poly Syn 26,Synth PolyKey
+Bank D,381,Saw Dtune,Synth PolyKey
+Bank D,382,Jester,Synth PolyKey
+Bank D,383,Fusion Decay,Synth PolyKey
+Bank D,384,Polysubito,Synth PolyKey
+Bank D,385,Wave Scan,Synth PolyKey
+Bank D,386,Wire String,Synth PolyKey
+Bank D,387,Brusky Key,Synth PolyKey
+Bank D,388,Cutter Key,Synth PolyKey
+Bank D,389,PolySyn Atk,Synth PolyKey
+Bank D,390,Harpsitone,Synth PolyKey
+Bank D,391,Digi Key 1,Synth PolyKey
+Bank D,392,Digi Key 2,Synth PolyKey
+Bank D,393,Digi Key 3,Synth PolyKey
+Bank D,394,Digi Key 4,Synth PolyKey
+Bank D,395,Digi Key 5,Synth PolyKey
+Bank D,396,Digi Key 6,Synth PolyKey
+Bank D,397,Digi Poly 1,Synth PolyKey
+Bank D,398,Digi Poly 2,Synth PolyKey
+Bank D,399,Bit Poly 1,Synth PolyKey
+Bank D,400,Bit Poly 2,Synth PolyKey
+Bank D,401,Bit Poly 3,Synth PolyKey
+Bank D,402,Bit Poly 4,Synth PolyKey
+Bank D,403,Bit Poly 5,Synth PolyKey
+Bank D,404,Bit Poly 6,Synth PolyKey
+Bank D,405,Bit Poly 7,Synth PolyKey
+Bank D,406,Bit Poly 8,Synth PolyKey
+Bank D,407,Bit Poly 9,Synth PolyKey
+Bank D,408,Bit Poly 10,Synth PolyKey
+Bank D,409,5th Poly 1,Synth PolyKey
+Bank D,410,5th Poly 2,Synth PolyKey
+Bank D,411,5th Poly 3,Synth PolyKey
+Bank D,412,Poly Aug 5th,Synth PolyKey
+Bank D,413,5th Key,Synth PolyKey
+Bank D,414,HPF Poly 1,Synth PolyKey
+Bank D,415,HPF Poly 2,Synth PolyKey
+Bank D,416,BPF Poly 1,Synth PolyKey
+Bank D,417,BPF Poly 2,Synth PolyKey
+Bank D,418,Sweep Poly 1,Synth PolyKey
+Bank D,419,Sweep Poly 2,Synth PolyKey
+Bank D,420,Sweep Poly 3,Synth PolyKey
+Bank D,421,Scoop Poly 1,Synth PolyKey
+Bank D,422,Scoop Poly 2,Synth PolyKey
+Bank D,423,Scoop Poly 3,Synth PolyKey
+Bank D,424,Scoop Poly 4,Synth PolyKey
+Bank D,425,Scoop Poly 5,Synth PolyKey
+Bank D,426,Scoop Poly 6,Synth PolyKey
+Bank D,427,Tekno Poly 1,Synth PolyKey
+Bank D,428,Tekno Poly 2,Synth PolyKey
+Bank D,429,Tekno Poly 3,Synth PolyKey
+Bank D,430,J-Pop Kira 1,Synth PolyKey
+Bank D,431,J-Pop Kira 2,Synth PolyKey
+Bank D,432,Square Poly,Synth PolyKey
+Bank D,433,Slow Poly,Synth PolyKey
+Bank D,434,Vox Poly,Synth PolyKey
+Bank D,435,S-SawPoly 1,Synth PolyKey
+Bank D,436,S-SawPoly 2,Synth PolyKey
+Bank D,437,S-SawPoly 3,Synth PolyKey
+Bank D,438,S-SawPoly 4,Synth PolyKey
+Bank D,439,S-SawPoly 5,Synth PolyKey
+Bank D,440,S-SawPoly 6,Synth PolyKey
+Bank D,441,S-SawPoly 7,Synth PolyKey
+Bank D,442,S-SawPoly 8,Synth PolyKey
+Bank D,443,S-SawPoly 9,Synth PolyKey
+Bank D,444,S-SawPoly 10,Synth PolyKey
+Bank D,445,S-SawPoly 11,Synth PolyKey
+Bank D,446,S-SawPoly 12,Synth PolyKey
+Bank D,447,S-SawPoly 13,Synth PolyKey
+Bank D,448,Trance Key 1,Synth PolyKey
+Bank D,449,Trance Key 2,Synth PolyKey
+Bank D,450,Trance Key 3,Synth PolyKey
+Bank D,451,Trance Key 4,Synth PolyKey
+Bank D,452,Trance Key 5,Synth PolyKey
+Bank D,453,Trance Key 6,Synth PolyKey
+Bank D,454,Delay Reso,Synth PolyKey
+Bank D,455,3Delay Poly,Synth PolyKey
+Bank D,456,JP80 FatPoly,Synth PolyKey
+Bank D,457,Poly Fat,Synth PolyKey
+Bank D,458,Trance Saw,Synth PolyKey
+Bank D,459,SoHo Lucky,Synth PolyKey
+Bank D,460,DLM SUM,Synth PolyKey
+Bank D,461,H@sWillFall,Synth PolyKey
+Bank D,462,A Log 4 Ana,Synth PolyKey
+Bank D,463,Log An A,Synth PolyKey
+Bank D,464,Androdrops,Synth PolyKey
+Bank D,465,Vntg Stack,Synth PolyKey
+Bank D,466,ANORMANALOG,Synth PolyKey
+Bank D,467,Don't you,Synth PolyKey
+Bank D,468,Nailbiter,Synth PolyKey
+Bank D,469,EinsZweiDry,Synth PolyKey
+Bank D,470,Analog Key 1,Synth PolyKey
+Bank D,471,Analog Key 2,Synth PolyKey
+Bank D,472,Paperclip,Synth PolyKey
+Bank D,473,Sqr Key,Synth PolyKey
+Bank D,474,Tri Key,Synth PolyKey
+Bank D,475,JP-8 PatchF2,Synth PolyKey
+Bank D,476,Fantasy 1,Synth Bellpad
+Bank D,477,Fantasy 2,Synth Bellpad
+Bank D,478,Fantasy 3,Synth Bellpad
+Bank D,479,Fantasy 4,Synth Bellpad
+Bank D,480,Fantasy 5,Synth Bellpad
+Bank D,481,Fantasy Pad,Synth Bellpad
+Bank D,482,What Key!,Synth Bellpad
+Bank D,483,EP-Cool Pad,Synth Bellpad
+Bank D,484,D50 Stack,Synth Bellpad
+Bank D,485,D-52 Babe,Synth Bellpad
+Bank D,486,Dreaming 1,Synth Bellpad
+Bank D,487,Dreaming 2,Synth Bellpad
+Bank D,488,Dreaming 3,Synth Bellpad
+Bank D,489,Dreaming 4,Synth Bellpad
+Bank D,490,Dreaming 5,Synth Bellpad
+Bank D,491,Dreaming 6,Synth Bellpad
+Bank D,492,Dreaming 7,Synth Bellpad
+Bank D,493,Dreambell,Synth Bellpad
+Bank D,494,DreamingBox,Synth Bellpad
+Bank D,495,New Jupiter,Synth Bellpad
+Bank D,496,Analog Dream,Synth Bellpad
+Bank D,497,Huge MIDI 1,Synth Bellpad
+Bank D,498,Huge MIDI 2,Synth Bellpad
+Bank D,499,Huge MIDI 3,Synth Bellpad
+Bank D,500,MIDI Key,Synth Bellpad
+Bank D,501,Pipe Key,Synth Bellpad
+Bank D,502,Vox Key,Synth Bellpad
+Bank D,503,Magichand,Synth Bellpad
+Bank D,504,AnalogBell 1,Synth Bellpad
+Bank D,505,AnalogBell 2,Synth Bellpad
+Bank D,506,AnalogBell 3,Synth Bellpad
+Bank D,507,AnalogBell 4,Synth Bellpad
+Bank D,508,Synth Sniper,Synth Bellpad
+Bank D,509,Temper Bell,Synth Bellpad
+Bank D,510,Icycle,Synth Bellpad
+Bank D,511,Pipe Chatter,Synth Bellpad
+Bank D,512,Spring Wind,Synth Bellpad
+Bank D,513,JP80 SynHarp,Synth Bellpad
+Bank D,514,Bell 1,Bell
+Bank D,515,Bell 2,Bell
+Bank D,516,Bell 3,Bell
+Bank D,517,Bell 4,Bell
+Bank D,518,Bell 5,Bell
+Bank D,519,Bell 6,Bell
+Bank D,520,Bell 7,Bell
+Bank D,521,Bell 8,Bell
+Bank D,522,Bell 9,Bell
+Bank D,523,Bell 10,Bell
+Bank D,524,Bell 11,Bell
+Bank D,525,Bell 12,Bell
+Bank D,526,Bell 13,Bell
+Bank D,527,Bell 14,Bell
+Bank D,528,Bell 15,Bell
+Bank D,529,Bell 16,Bell
+Bank D,530,Bell 17,Bell
+Bank D,531,Bell 18,Bell
+Bank D,532,Bell 19,Bell
+Bank D,533,Bell 20,Bell
+Bank D,534,Bell 21,Bell
+Bank D,535,Bell 22,Bell
+Bank D,536,Tower Bell,Bell
+Bank D,537,Tubular Bell,Bell
+Bank D,538,OrganBell 1,Bell
+Bank D,539,OrganBell 2,Bell
+Bank D,540,OrganBell 3,Bell
+Bank D,541,Kalimbell,Bell
+Bank D,542,JP80 Bell,Bell
+Bank D,543,Glass Amb,Bell
+Bank D,544,Digi Crystal,Bell
+Bank D,545,Icy Keys,Bell
+Bank D,546,JP-8 PatchH1,Bell
+Bank D,547,SEQ 1,Synth Seq/Pop
+Bank D,548,SEQ 2,Synth Seq/Pop
+Bank D,549,SEQ 3,Synth Seq/Pop
+Bank D,550,SEQ 4,Synth Seq/Pop
+Bank D,551,SEQ 5,Synth Seq/Pop
+Bank D,552,SEQ 6,Synth Seq/Pop
+Bank D,553,SEQ 7,Synth Seq/Pop
+Bank D,554,SEQ 8,Synth Seq/Pop
+Bank D,555,SEQ 9,Synth Seq/Pop
+Bank D,556,SEQ 10,Synth Seq/Pop
+Bank D,557,SEQ 11,Synth Seq/Pop
+Bank D,558,SEQ 12,Synth Seq/Pop
+Bank D,559,SEQ 13,Synth Seq/Pop
+Bank D,560,SEQ 14,Synth Seq/Pop
+Bank D,561,SEQ 15,Synth Seq/Pop
+Bank D,562,SEQ 16,Synth Seq/Pop
+Bank D,563,SEQ 17,Synth Seq/Pop
+Bank D,564,SEQ 18,Synth Seq/Pop
+Bank D,565,SEQ 19,Synth Seq/Pop
+Bank D,566,SEQ 20,Synth Seq/Pop
+Bank D,567,SEQ 21,Synth Seq/Pop
+Bank D,568,SEQ 22,Synth Seq/Pop
+Bank D,569,SEQ 23,Synth Seq/Pop
+Bank D,570,SEQ 24,Synth Seq/Pop
+Bank D,571,SEQ 25,Synth Seq/Pop
+Bank D,572,SEQ 26,Synth Seq/Pop
+Bank D,573,SEQ 27,Synth Seq/Pop
+Bank D,574,SEQ 28,Synth Seq/Pop
+Bank D,575,SEQ 29,Synth Seq/Pop
+Bank D,576,SEQ 30,Synth Seq/Pop
+Bank D,577,SEQ 31,Synth Seq/Pop
+Bank D,578,SEQ 32,Synth Seq/Pop
+Bank D,579,SEQ 33,Synth Seq/Pop
+Bank D,580,SEQ 34,Synth Seq/Pop
+Bank D,581,SEQ 35,Synth Seq/Pop
+Bank D,582,SEQ 36,Synth Seq/Pop
+Bank D,583,SEQ 37,Synth Seq/Pop
+Bank D,584,SEQ 38,Synth Seq/Pop
+Bank D,585,SEQ 39,Synth Seq/Pop
+Bank D,586,Stubby Mono,Synth Seq/Pop
+Bank D,587,Scrt Decay,Synth Seq/Pop
+Bank D,588,R&B Bs 1,Synth Bass
+Bank D,589,R&B Bs 2,Synth Bass
+Bank D,590,R&B Bs 3,Synth Bass
+Bank D,591,R&B Bs 4,Synth Bass
+Bank D,592,R&B Bs 5,Synth Bass
+Bank D,593,R&B Bs 6,Synth Bass
+Bank D,594,R&B Bs 7,Synth Bass
+Bank D,595,R&B Bs 8,Synth Bass
+Bank D,596,R&B Bs 9,Synth Bass
+Bank D,597,MG Bs 1,Synth Bass
+Bank D,598,MG Bs 2,Synth Bass
+Bank D,599,MG Bs 3,Synth Bass
+Bank D,600,MG Bs 4,Synth Bass
+Bank D,601,MG Bs 5,Synth Bass
+Bank D,602,MG Bs 6,Synth Bass
+Bank D,603,MG Bs 7,Synth Bass
+Bank D,604,MG Bs 8,Synth Bass
+Bank D,605,MG Bs 9,Synth Bass
+Bank D,606,MG Bs 10,Synth Bass
+Bank D,607,MG Bs 11,Synth Bass
+Bank D,608,MG Bs 12,Synth Bass
+Bank D,609,MG Bs 13,Synth Bass
+Bank D,610,MG Bs 14,Synth Bass
+Bank D,611,MG Bs 15,Synth Bass
+Bank D,612,MG Bs 16,Synth Bass
+Bank D,613,MG Bs 17,Synth Bass
+Bank D,614,MG Bs 18,Synth Bass
+Bank D,615,MG Bs 19,Synth Bass
+Bank D,616,MG Bs 20,Synth Bass
+Bank D,617,MG Bs 21,Synth Bass
+Bank D,618,MG Bs 22,Synth Bass
+Bank D,619,MG Bs 23,Synth Bass
+Bank D,620,MG Bs 24,Synth Bass
+Bank D,621,MG Bs 25,Synth Bass
+Bank D,622,MG Bs 26,Synth Bass
+Bank D,623,Thickness Bs,Synth Bass
+Bank D,624,Plastic Bs,Synth Bass
+Bank D,625,Alpha Bs 1,Synth Bass
+Bank D,626,Alpha Bs 2,Synth Bass
+Bank D,627,Alpha Bs 3,Synth Bass
+Bank D,628,Flat6Bs,Synth Bass
+Bank D,629,Decay Bs 1,Synth Bass
+Bank D,630,Decay Bs 2,Synth Bass
+Bank D,631,Decay Bs 3,Synth Bass
+Bank D,632,Decay Bs 4,Synth Bass
+Bank D,633,106 Bass 1,Synth Bass
+Bank D,634,106 Bass 2,Synth Bass
+Bank D,635,106 Bass 3,Synth Bass
+Bank D,636,106 Bass 4,Synth Bass
+Bank D,637,106 Bass 5,Synth Bass
+Bank D,638,Breakdown Bs,Synth Bass
+Bank D,639,Dopebass,Synth Bass
+Bank D,640,MC202 Bs 1,Synth Bass
+Bank D,641,MC202 Bs 2,Synth Bass
+Bank D,642,Pulse Bs 1,Synth Bass
+Bank D,643,Pulse Bs 2,Synth Bass
+Bank D,644,Pulse Bs 3,Synth Bass
+Bank D,645,Pulse Bs 4,Synth Bass
+Bank D,646,FM Bs 1,Synth Bass
+Bank D,647,FM Bs 2,Synth Bass
+Bank D,648,JP Bs,Synth Bass
+Bank D,649,Compu Bass 1,Synth Bass
+Bank D,650,Compu Bass 2,Synth Bass
+Bank D,651,Detune Bs 1,Synth Bass
+Bank D,652,Detune Bs 2,Synth Bass
+Bank D,653,Detune Bs 3,Synth Bass
+Bank D,654,Detune Bs 4,Synth Bass
+Bank D,655,Intrusive Bs,Synth Bass
+Bank D,656,SH-101 Bs 1,Synth Bass
+Bank D,657,SH-101 Bs 2,Synth Bass
+Bank D,658,Sweep Bs 1,Synth Bass
+Bank D,659,Sweep Bs 2,Synth Bass
+Bank D,660,Sweep Bs 3,Synth Bass
+Bank D,661,Sweep Bs 4,Synth Bass
+Bank D,662,Sweep Bs 5,Synth Bass
+Bank D,663,Sweep Bs 6,Synth Bass
+Bank D,664,Sweep Bs 7,Synth Bass
+Bank D,665,Rubbertouch,Synth Bass
+Bank D,666,P5 Bs 1,Synth Bass
+Bank D,667,P5 Bs 2,Synth Bass
+Bank D,668,P5 Bs 3,Synth Bass
+Bank D,669,P5 Bs 4,Synth Bass
+Bank D,670,P5 Bs 5,Synth Bass
+Bank D,671,Juno60 Bs,Synth Bass
+Bank D,672,D-50 Bs,Synth Bass
+Bank D,673,MKS-50 Bs,Synth Bass
+Bank D,674,Wide Bs 1,Synth Bass
+Bank D,675,Wide Bs 2,Synth Bass
+Bank D,676,Wide Bs 3,Synth Bass
+Bank D,677,Wide Bs 4,Synth Bass
+Bank D,678,BASSH 10,Synth Bass
+Bank D,679,Chow Bs 1,Synth Bass
+Bank D,680,Chow Bs 2,Synth Bass
+Bank D,681,House Bs,Synth Bass
+Bank D,682,JP-4 Bs,Synth Bass
+Bank D,683,SH Square Bs,Synth Bass
+Bank D,684,JunoSqr Bs 1,Synth Bass
+Bank D,685,JunoSqr Bs 2,Synth Bass
+Bank D,686,TB Bass 1,Synth Bass
+Bank D,687,TB Bass 2,Synth Bass
+Bank D,688,TB Dist Bs 1,Synth Bass
+Bank D,689,TB Dist Bs 2,Synth Bass
+Bank D,690,Agresso Bass,Synth Bass
+Bank D,691,Show Me Low,Synth Bass
+Bank D,692,Organ Bs,Synth Bass
+Bank D,693,Muffled Bass,Synth Bass
+Bank D,694,Garage Bs 1,Synth Bass
+Bank D,695,Garage Bs 2,Synth Bass
+Bank D,696,Low Bs 1,Synth Bass
+Bank D,697,Low Bs 2,Synth Bass
+Bank D,698,Low Bs 3,Synth Bass
+Bank D,699,Low Bs 4,Synth Bass
+Bank D,700,Low Bs 5,Synth Bass
+Bank D,701,Low Bs 6,Synth Bass
+Bank D,702,Tri Bass 1,Synth Bass
+Bank D,703,Tri Bass 2,Synth Bass
+Bank D,704,Fat Analog 1,Synth Bass
+Bank D,705,Fat Analog 2,Synth Bass
+Bank D,706,Reso Bs 1,Synth Bass
+Bank D,707,Reso Bs 2,Synth Bass
+Bank D,708,Reso Bs 3,Synth Bass
+Bank D,709,Reso Bs 4,Synth Bass
+Bank D,710,Reso Bs 5,Synth Bass
+Bank D,711,Reso Bs 6,Synth Bass
+Bank D,712,Reso Bs 7,Synth Bass
+Bank D,713,Reso Bs 8,Synth Bass
+Bank D,714,Reso Bs 9,Synth Bass
+Bank D,715,Reso Bs 10,Synth Bass
+Bank D,716,Reso Bs 11,Synth Bass
+Bank D,717,Reso Bs 12,Synth Bass
+Bank D,718,Reso Bs 13,Synth Bass
+Bank D,719,Reso Bs 14,Synth Bass
+Bank D,720,Reso Bs 15,Synth Bass
+Bank D,721,Reso Bs 16,Synth Bass
+Bank D,722,Reso Bs 17,Synth Bass
+Bank D,723,Reso Bs 18,Synth Bass
+Bank D,724,Reso Bs 19,Synth Bass
+Bank D,725,Reso Bs 20,Synth Bass
+Bank D,726,Reso Bs 21,Synth Bass
+Bank D,727,Reso Bs 22,Synth Bass
+Bank D,728,Reso Bs 23,Synth Bass
+Bank D,729,Reso Bs 24,Synth Bass
+Bank D,730,Camblast,Synth Bass
+Bank D,731,LA SynBs,Synth Bass
+Bank D,732,Fat SynBs,Synth Bass
+Bank D,733,Syn Bs 1,Synth Bass
+Bank D,734,Syn Bs 2,Synth Bass
+Bank D,735,Syn Bs 3,Synth Bass
+Bank D,736,Rubber Bs 1,Synth Bass
+Bank D,737,Rubber Bs 2,Synth Bass
+Bank D,738,Dynamic Bs 1,Synth Bass
+Bank D,739,Dynamic Bs 2,Synth Bass
+Bank D,740,Round Bs,Synth Bass
+Bank D,741,Acid Bs 1,Synth Bass
+Bank D,742,Acid Bs 2,Synth Bass
+Bank D,743,Acid Bs 3,Synth Bass
+Bank D,744,Acid Bs 4,Synth Bass
+Bank D,745,Acid Bs 5,Synth Bass
+Bank D,746,Acid Bs 6,Synth Bass
+Bank D,747,Spike Bs 1,Synth Bass
+Bank D,748,Spike Bs 2,Synth Bass
+Bank D,749,H&S Bass,Synth Bass
+Bank D,750,Short Bs 1,Synth Bass
+Bank D,751,Short Bs 2,Synth Bass
+Bank D,752,Short Bs 3,Synth Bass
+Bank D,753,HH Bs 1,Synth Bass
+Bank D,754,HH Bs 2,Synth Bass
+Bank D,755,HH Bs 3,Synth Bass
+Bank D,756,HH Bs 4,Synth Bass
+Bank D,757,HH Bs 5,Synth Bass
+Bank D,758,HH Bs 6,Synth Bass
+Bank D,759,Arpaccio,Synth Bass
+Bank D,760,Carmelcorn,Synth Bass
+Bank D,761,NoiseBs,Synth Bass
+Bank D,762,Soft Bs,Synth Bass
+Bank D,763,Slow Bs,Synth Bass
+Bank D,764,Square Bs 1,Synth Bass
+Bank D,765,Square Bs 2,Synth Bass
+Bank D,766,Square Bs 3,Synth Bass
+Bank D,767,Square Bs 4,Synth Bass
+Bank D,768,Squaresville,Synth Bass
+Bank D,769,PWM Bass 1,Synth Bass
+Bank D,770,PWM Bass 2,Synth Bass
+Bank D,771,Modular Bs 1,Synth Bass
+Bank D,772,Modular Bs 2,Synth Bass
+Bank D,773,Modular Bs 3,Synth Bass
+Bank D,774,Modular Bs 4,Synth Bass
+Bank D,775,Modular Bs 5,Synth Bass
+Bank D,776,Modular Bs 6,Synth Bass
+Bank D,777,Unison Bs 1,Synth Bass
+Bank D,778,Unison Bs 2,Synth Bass
+Bank D,779,Unison Bs 3,Synth Bass
+Bank D,780,Unison Bs 4,Synth Bass
+Bank D,781,Monster Bs 1,Synth Bass
+Bank D,782,Monster Bs 2,Synth Bass
+Bank D,783,Monster Bs 3,Synth Bass
+Bank D,784,Monster Bs 4,Synth Bass
+Bank D,785,Monster Bs 5,Synth Bass
+Bank D,786,Monster Bs 6,Synth Bass
+Bank D,787,Monster Bs 7,Synth Bass
+Bank D,788,Monster Bs 8,Synth Bass
+Bank D,789,Bit Bs 1,Synth Bass
+Bank D,790,Bit Bs 2,Synth Bass
+Bank D,791,Bit Bs 3,Synth Bass
+Bank D,792,Bit Bs 4,Synth Bass
+Bank D,793,SuperSawBs 1,Synth Bass
+Bank D,794,SuperSawBs 2,Synth Bass
+Bank D,795,SuperSawBs 3,Synth Bass
+Bank D,796,SuperSawBs 4,Synth Bass
+Bank D,797,SuperSawBs 5,Synth Bass
+Bank D,798,Sync Bs 1,Synth Bass
+Bank D,799,Sync Bs 2,Synth Bass
+Bank D,800,Sync Bs 3,Synth Bass
+Bank D,801,Sync Bs 4,Synth Bass
+Bank D,802,SubOSC Bs 1,Synth Bass
+Bank D,803,SubOSC Bs 2,Synth Bass
+Bank D,804,Ramp Bs,Synth Bass
+Bank D,805,LFO Bs 1,Synth Bass
+Bank D,806,LFO Bs 2,Synth Bass
+Bank D,807,LFO Bs 3,Synth Bass
+Bank D,808,LFO Bs 4,Synth Bass
+Bank D,809,Crackbass,Synth Bass
+Bank D,810,Basschunk,Synth Bass
+Bank D,811,Hi-Energy Bs,Synth Bass
+Bank D,812,Saw Lead 1,Synth Lead
+Bank D,813,Saw Lead 2,Synth Lead
+Bank D,814,Saw Lead 3,Synth Lead
+Bank D,815,Saw Lead 4,Synth Lead
+Bank D,816,Saw Lead 5,Synth Lead
+Bank D,817,Saw Lead 6,Synth Lead
+Bank D,818,Saw Lead 7,Synth Lead
+Bank D,819,Saw Lead 8,Synth Lead
+Bank D,820,Saw Lead 9,Synth Lead
+Bank D,821,Saw Lead 10,Synth Lead
+Bank D,822,Saw Lead 11,Synth Lead
+Bank D,823,Saw Lead 12,Synth Lead
+Bank D,824,Saw Lead 13,Synth Lead
+Bank D,825,Saw Lead 14,Synth Lead
+Bank D,826,Saw Lead 15,Synth Lead
+Bank D,827,Saw Lead 16,Synth Lead
+Bank D,828,Saw Lead 17,Synth Lead
+Bank D,829,Saw Lead 18,Synth Lead
+Bank D,830,Saw Lead 19,Synth Lead
+Bank D,831,Saw Lead 20,Synth Lead
+Bank D,832,Saw Lead 21,Synth Lead
+Bank D,833,Saw Lead 22,Synth Lead
+Bank D,834,Saw Lead 23,Synth Lead
+Bank D,835,Saw Lead 24,Synth Lead
+Bank D,836,Saw Lead 25,Synth Lead
+Bank D,837,Saw Lead 26,Synth Lead
+Bank D,838,Saw Lead 27,Synth Lead
+Bank D,839,Saw Lead 28,Synth Lead
+Bank D,840,Saw Lead 29,Synth Lead
+Bank D,841,Saw Lead 30,Synth Lead
+Bank D,842,Saw Lead 31,Synth Lead
+Bank D,843,Saw Lead 32,Synth Lead
+Bank D,844,Saw Lead 33,Synth Lead
+Bank D,845,Saw Lead 34,Synth Lead
+Bank D,846,Saw Lead 35,Synth Lead
+Bank D,847,Saw Lead 36,Synth Lead
+Bank D,848,Saw Lead 37,Synth Lead
+Bank D,849,Saw Lead 38,Synth Lead
+Bank D,850,Saw Lead 39,Synth Lead
+Bank D,851,Saw Lead 40,Synth Lead
+Bank D,852,Saw Lead 41,Synth Lead
+Bank D,853,Saw Lead 42,Synth Lead
+Bank D,854,Saw Lead 43,Synth Lead
+Bank D,855,Saw Lead 44,Synth Lead
+Bank D,856,Saw Lead 45,Synth Lead
+Bank D,857,CC Saw Ld 1,Synth Lead
+Bank D,858,CC Saw Ld 2,Synth Lead
+Bank D,859,CC Saw Ld 3,Synth Lead
+Bank D,860,CC Saw Ld 4,Synth Lead
+Bank D,861,CC Saw Ld 5,Synth Lead
+Bank D,862,Bad Axe,Synth Lead
+Bank D,863,Buzz Cut,Synth Lead
+Bank D,864,Cutting Lead,Synth Lead
+Bank D,865,Fat GR Lead,Synth Lead
+Bank D,866,Bright Pls,Synth Lead
+Bank D,867,Juicy JP,Synth Lead
+Bank D,868,Abakababra,Synth Lead
+Bank D,869,Crossfire,Synth Lead
+Bank D,870,Borrowed,Synth Lead
+Bank D,871,PulstarLd 1,Synth Lead
+Bank D,872,PulstarLd 2,Synth Lead
+Bank D,873,Dirty Saw Ld,Synth Lead
+Bank D,874,Leadership,Synth Lead
+Bank D,875,Ripping Mini,Synth Lead
+Bank D,876,Love Lead,Synth Lead
+Bank D,877,EQ Lead 1,Synth Lead
+Bank D,878,EQ Lead 2,Synth Lead
+Bank D,879,Stn MG Lead,Synth Lead
+Bank D,880,Octa Juice,Synth Lead
+Bank D,881,CR Lead,Synth Lead
+Bank D,882,Hip Lead,Synth Lead
+Bank D,883,Chubby Lead,Synth Lead
+Bank D,884,Super Saws,Synth Lead
+Bank D,885,NuWave,Synth Lead
+Bank D,886,Flangepig,Synth Lead
+Bank D,887,Bodyart,Synth Lead
+Bank D,888,Buzz Synth,Synth Lead
+Bank D,889,Hard Synth,Synth Lead
+Bank D,890,Dance Saw 1,Synth Lead
+Bank D,891,Dance Saw 2,Synth Lead
+Bank D,892,Funky Lead,Synth Lead
+Bank D,893,WaveShape Ld,Synth Lead
+Bank D,894,Synchro Lead,Synth Lead
+Bank D,895,LFO Saw Ld,Synth Lead
+Bank D,896,Juno Soft Ld,Synth Lead
+Bank D,897,Oct Lead,Synth Lead
+Bank D,898,Slow Lead 1,Synth Lead
+Bank D,899,Slow Lead 2,Synth Lead
+Bank D,900,Slow Lead 3,Synth Lead
+Bank D,901,Slow Lead 4,Synth Lead
+Bank D,902,Slow Lead 5,Synth Lead
+Bank D,903,Slow Lead 6,Synth Lead
+Bank D,904,Slow Lead 7,Synth Lead
+Bank D,905,Slow Lead 8,Synth Lead
+Bank D,906,Slow Lead 9,Synth Lead
+Bank D,907,Slow Lead 10,Synth Lead
+Bank D,908,Slow Lead 11,Synth Lead
+Bank D,909,Slow Lead 12,Synth Lead
+Bank D,910,AnaVox Ld 1,Synth Lead
+Bank D,911,AnaVox Ld 2,Synth Lead
+Bank D,912,AnaVox Ld 3,Synth Lead
+Bank D,913,AnaVox Ld 4,Synth Lead
+Bank D,914,Pulse Lead 1,Synth Lead
+Bank D,915,Pulse Lead 2,Synth Lead
+Bank D,916,Pulse Lead 3,Synth Lead
+Bank D,917,BellSaw Ld 1,Synth Lead
+Bank D,918,BellSaw Ld 2,Synth Lead
+Bank D,919,Bell Lead 1,Synth Lead
+Bank D,920,Bell Lead 2,Synth Lead
+Bank D,921,Bell Lead 3,Synth Lead
+Bank D,922,Dig n D,Synth Lead
+Bank D,923,Juicy Lead 1,Synth Lead
+Bank D,924,Juicy Lead 2,Synth Lead
+Bank D,925,Portament Ld,Synth Lead
+Bank D,926,Reso Juno,Synth Lead
+Bank D,927,Air Lead 1,Synth Lead
+Bank D,928,Air Lead 2,Synth Lead
+Bank D,929,Reso Pulser,Synth Lead
+Bank D,930,Growl Lead,Synth Lead
+Bank D,931,Vintager 1,Synth Lead
+Bank D,932,Vintager 2,Synth Lead
+Bank D,933,Vintager 3,Synth Lead
+Bank D,934,SuperSaw Ld,Synth Lead
+Bank D,935,5th SawLead1,Synth Lead
+Bank D,936,5th SawLead2,Synth Lead
+Bank D,937,Simple Sqr,Synth Lead
+Bank D,938,Round Sqr 1,Synth Lead
+Bank D,939,Round Sqr 2,Synth Lead
+Bank D,940,Square Ld 1,Synth Lead
+Bank D,941,Square Ld 2,Synth Lead
+Bank D,942,Square Ld 3,Synth Lead
+Bank D,943,Square Ld 4,Synth Lead
+Bank D,944,Square Ld 5,Synth Lead
+Bank D,945,Square Ld 6,Synth Lead
+Bank D,946,Square Ld 7,Synth Lead
+Bank D,947,Square Ld 8,Synth Lead
+Bank D,948,Square Ld 9,Synth Lead
+Bank D,949,Square Ld 10,Synth Lead
+Bank D,950,Square Ld 11,Synth Lead
+Bank D,951,Square Ld 12,Synth Lead
+Bank D,952,Square Ld 13,Synth Lead
+Bank D,953,Square Ld 14,Synth Lead
+Bank D,954,Square Ld 15,Synth Lead
+Bank D,955,Squareoff,Synth Lead
+Bank D,956,Brite Sqr 1,Synth Lead
+Bank D,957,Brite Sqr 2,Synth Lead
+Bank D,958,Brite Sqr 3,Synth Lead
+Bank D,959,Cpt McSquare,Synth Lead
+Bank D,960,Tekno Sqr,Synth Lead
+Bank D,961,Octa Square,Synth Lead
+Bank D,962,Pure Square,Synth Lead
+Bank D,963,SynOcarina 1,Synth Lead
+Bank D,964,SynOcarina 2,Synth Lead
+Bank D,965,SynOcarina 3,Synth Lead
+Bank D,966,Crawler,Synth Lead
+Bank D,967,OB Lead 1,Synth Lead
+Bank D,968,OB Lead 2,Synth Lead
+Bank D,969,Tri Lead 1,Synth Lead
+Bank D,970,Tri Lead 2,Synth Lead
+Bank D,971,Tri Lead 3,Synth Lead
+Bank D,972,Tri Lead 4,Synth Lead
+Bank D,973,Softy Lead,Synth Lead
+Bank D,974,Sine Lead 1,Synth Lead
+Bank D,975,Sine Lead 2,Synth Lead
+Bank D,976,Sine Lead 3,Synth Lead
+Bank D,977,Sine Lead 4,Synth Lead
+Bank D,978,Sine Lead 5,Synth Lead
+Bank D,979,OSC-SyncLd 1,Synth Lead
+Bank D,980,OSC-SyncLd 2,Synth Lead
+Bank D,981,OSC-SyncLd 3,Synth Lead
+Bank D,982,OSC-SyncLd 4,Synth Lead
+Bank D,983,OSC-SyncLd 5,Synth Lead
+Bank D,984,OSC-SyncLd 6,Synth Lead
+Bank D,985,OSC-SyncLd 7,Synth Lead
+Bank D,986,OSC-SyncLd 8,Synth Lead
+Bank D,987,Disturb Sync,Synth Lead
+Bank D,988,Digi Lead 1,Synth Lead
+Bank D,989,Digi Lead 2,Synth Lead
+Bank D,990,Waspy Lead,Synth Lead
+Bank D,991,Stitcher,Synth Lead
+Bank D,992,Sweet 5th 1,Synth Lead
+Bank D,993,Sweet 5th 2,Synth Lead
+Bank D,994,SoloNzPeaker,Synth Lead
+Bank D,995,Release Ld,Synth Lead
+Bank D,996,Syn Lead 1,Synth Lead
+Bank D,997,Syn Lead 2,Synth Lead
+Bank D,998,Syn Lead 3,Synth Lead
+Bank D,999,Syn Lead 4,Synth Lead
+Bank D,1000,Syn Lead 5,Synth Lead
+Bank D,1001,Syn Lead 6,Synth Lead
+Bank D,1002,Syn Lead 7,Synth Lead
+Bank D,1003,Syn Lead 8,Synth Lead
+Bank D,1004,Syn Lead 9,Synth Lead
+Bank D,1005,Syn Lead 10,Synth Lead
+Bank D,1006,Syn Lead 11,Synth Lead
+Bank D,1007,Tekno Ld 1,Synth Lead
+Bank D,1008,Tekno Ld 2,Synth Lead
+Bank D,1009,Tekno Ld 3,Synth Lead
+Bank D,1010,Tekno Ld 4,Synth Lead
+Bank D,1011,Tekno Ld 5,Synth Lead
+Bank D,1012,Tekno Ld 6,Synth Lead
+Bank D,1013,Tekno Ld 7,Synth Lead
+Bank D,1014,Tekno Ld 8,Synth Lead
+Bank D,1015,Tekno Ld 9,Synth Lead
+Bank D,1016,Tekno Ld 10,Synth Lead
+Bank D,1017,Tekno Ld 11,Synth Lead
+Bank D,1018,Tekno Ld 12,Synth Lead
+Bank D,1019,Tekno Ld 13,Synth Lead
+Bank D,1020,Tekno Ld 14,Synth Lead
+Bank D,1021,Tekno Ld 15,Synth Lead
+Bank D,1022,Tekno Ld 16,Synth Lead
+Bank D,1023,Tekno Ld 17,Synth Lead
+Bank D,1024,Tekno Ld 18,Synth Lead
+Bank D,1025,Tekno Ld 19,Synth Lead
+Bank D,1026,Tekno Ld 20,Synth Lead
+Bank D,1027,Tekno Ld 21,Synth Lead
+Bank D,1028,Tekno Ld 22,Synth Lead
+Bank D,1029,Tekno Ld 23,Synth Lead
+Bank D,1030,Tekno Ld 24,Synth Lead
+Bank D,1031,Tekno Ld 25,Synth Lead
+Bank D,1032,Tekno Ld 26,Synth Lead
+Bank D,1033,Tekno Ld 27,Synth Lead
+Bank D,1034,Tekno Ld 28,Synth Lead
+Bank D,1035,Tekno Ld 29,Synth Lead
+Bank D,1036,Tekno Ld 30,Synth Lead
+Bank D,1037,Tekno Ld 31,Synth Lead
+Bank D,1038,Tekno Ld 32,Synth Lead
+Bank D,1039,Tekno Ld 33,Synth Lead
+Bank D,1040,Tekno Ld 34,Synth Lead
+Bank D,1041,Tekno Ld 35,Synth Lead
+Bank D,1042,Tekno Ld 36,Synth Lead
+Bank D,1043,JP80 Ring-80,Synth Lead
+Bank D,1044,Distroubled,Synth Lead
+Bank D,1045,Hover Dive 1,Synth Lead
+Bank D,1046,Hover Dive 2,Synth Lead
+Bank D,1047,OhWowWow,Synth Lead
+Bank D,1048,Broken Lead,Synth Lead
+Bank D,1049,FX 1,Sound FX
+Bank D,1050,FX 2,Sound FX
+Bank D,1051,FX 3,Sound FX
+Bank D,1052,FX 4,Sound FX
+Bank D,1053,FX 5,Sound FX
+Bank D,1054,FX 6,Sound FX
+Bank D,1055,FX 7,Sound FX
+Bank D,1056,FX 8,Sound FX
+Bank D,1057,FX 9,Sound FX
+Bank D,1058,FX 10,Sound FX
+Bank D,1059,FX 11,Sound FX
+Bank D,1060,FX 12,Sound FX
+Bank D,1061,FX 13,Sound FX
+Bank D,1062,FX 14,Sound FX
+Bank D,1063,FX 15,Sound FX
+Bank D,1064,FX 16,Sound FX
+Bank D,1065,FX 17,Sound FX
+Bank D,1066,FX 18,Sound FX
+Bank D,1067,FX 19,Sound FX
+Bank D,1068,FX 20,Sound FX
+Bank D,1069,FX 21,Sound FX
+Bank D,1070,FX 22,Sound FX
+Bank D,1071,FX 23,Sound FX
+Bank D,1072,FX 24,Sound FX
+Bank D,1073,FX 25,Sound FX
+Bank D,1074,Zapper,Sound FX
+Bank D,1075,Sci-Fi Sweep,Sound FX
+Bank D,1076,War Drum,Sound FX
+Bank D,1077,Vox FX,Sound FX
+Bank D,1078,Atomspheric,Sound FX
+Bank D,1079,Angry Words,Sound FX
+Bank D,1080,F6 = Critter,Sound FX
+Bank D,1081,FreeJazz,Sound FX
+Bank D,1082,FM EP 1,E.Piano1
+Bank D,1083,FM EP 2,E.Piano1
+Bank D,1084,FM EP 3,E.Piano1
+Bank D,1085,FM EP 4,E.Piano1
+Bank D,1086,FM EP 5,E.Piano1
+Bank D,1087,FM EP 6,E.Piano1
+Bank D,1088,FM EPhaser,E.Piano1
+Bank D,1089,EP Belle,E.Piano1
+Bank D,1090,80's EP,E.Piano1
+Bank D,1091,Spirit Tine,E.Piano1
+Bank D,1092,70's E.Org 1,E.Organ
+Bank D,1093,70's E.Org 2,E.Organ
+Bank D,1094,Theater 1,E.Organ
+Bank D,1095,Theater 2,E.Organ
+Bank D,1096,Theater 3,E.Organ
+Bank D,1097,Pulse Clav,Clav
+Bank D,1098,Toy Box 1,Mallet
+Bank D,1099,Toy Box 2,Mallet
+Bank D,1100,Ethno Keys,Mallet
+Bank D,1101,Mood String,Ensemble Strings
+Bank D,1102,Orch Hit,Hit
+Bank D,1103,Philly Hit 1,Hit
+Bank D,1104,Philly Hit 2,Hit
+Bank D,1105,Philly Hit 3,Hit
+Bank D,1106,Philly Hit 4,Hit
+Bank D,1107,House Hit 1,Hit
+Bank D,1108,House Hit 2,Hit
+Bank D,1109,LoFi Hit,Hit
+Bank E,1,128voicePno,Ac.Piano
+Bank E,2,Bright Piano,Ac.Piano
+Bank E,3,Classique,Ac.Piano
+Bank E,4,Nice Piano,Ac.Piano
+Bank E,5,Piano Thang,Ac.Piano
+Bank E,6,Power Grand,Pop Piano
+Bank E,7,House Piano,Pop Piano
+Bank E,8,E.Grand,Pop Piano
+Bank E,9,MIDIed Grand,Pop Piano
+Bank E,10,Piano Blend,Pop Piano
+Bank E,11,West Coast,Pop Piano
+Bank E,12,PianoStrings,Ac.Piano
+Bank E,13,Bs/Pno+Brs,Ac.Piano
+Bank E,14,Water EP,E.Piano1
+Bank E,15,S.A.E.P.,E.Piano2
+Bank E,16,SA EP 1,E.Piano1
+Bank E,17,SA EP 2,E.Piano1
+Bank E,18,Stiky EP,E.Piano2
+Bank E,19,Dig EP,E.Piano2
+Bank E,20,Nylon EPiano,E.Piano2
+Bank E,21,Nylon EP,E.Piano2
+Bank E,22,EP Mix,E.Piano1
+Bank E,23,Psycho EP,E.Piano1
+Bank E,24,Tremo EP,E.Piano1
+Bank E,25,MK-80 EP,E.Piano2
+Bank E,26,MK-80 Phaser,E.Piano2
+Bank E,27,Delicate EP,E.Piano2
+Bank E,28,Octa EP 1,E.Piano2
+Bank E,29,Octa EP 2,E.Piano2
+Bank E,30,JV EP+,E.Piano2
+Bank E,31,EP+Mod Pad,E.Piano2
+Bank E,32,Mr.Mellow,E.Piano2
+Bank E,33,Comp Clav,Clav
+Bank E,34,Klavinet,Clav
+Bank E,35,Winger Clav,Clav
+Bank E,36,Phaze Clav 1,Clav
+Bank E,37,Phaze Clav 2,Clav
+Bank E,38,Phuzz Clav,Clav
+Bank E,39,Chorus Clav,Clav
+Bank E,40,Claviduck,Clav
+Bank E,41,Velo-Rez Clv,Clav
+Bank E,42,Clavicembalo,Clav
+Bank E,43,Analog Clav1,Clav
+Bank E,44,Analog Clav2,Clav
+Bank E,45,Metal Clav,Clav
+Bank E,46,Full Stops,E.Organ
+Bank E,47,Ballad B,E.Organ
+Bank E,48,Mellow Bars,E.Organ
+Bank E,49,AugerMentive,E.Organ
+Bank E,50,Perky B,E.Organ
+Bank E,51,The Big Spin,E.Organ
+Bank E,52,Gospel Spin,E.Organ
+Bank E,53,Roller Spin,E.Organ
+Bank E,54,Rocker Spin,E.Organ
+Bank E,55,Tone Wh.Solo,E.Organ
+Bank E,56,Purple Spin,E.Organ
+Bank E,57,60's LeadORG,E.Organ
+Bank E,58,Assalt Organ,E.Organ
+Bank E,59,D-50 Organ,E.Organ
+Bank E,60,Cathedral,Pipe Organ
+Bank E,61,Church Pipes,Pipe Organ
+Bank E,62,Poly Key,Synth PolyKey
+Bank E,63,Poly Saws,Synth PolyKey
+Bank E,64,Poly Pulse,Synth PolyKey
+Bank E,65,Dual Profs,Synth PolyKey
+Bank E,66,Saw Mass,Synth PolyKey
+Bank E,67,Poly Split,Synth PolyKey
+Bank E,68,Poly Brass,Synth Brass
+Bank E,69,Stackoid,Synth PolyKey
+Bank E,70,Poly Rock,Synth PolyKey
+Bank E,71,D-50 Stack,Synth Bellpad
+Bank E,72,Fantasia JV,Synth Bellpad
+Bank E,73,Jimmee Dee,Synth Bellpad
+Bank E,74,Heavenals,Synth Bellpad
+Bank E,75,Mallet Pad,Synth Bellpad
+Bank E,76,Huff N Stuff,Synth Bellpad
+Bank E,77,Puff 1080,Synth PolyKey
+Bank E,78,BellVox 1080,Synth Bellpad
+Bank E,79,Fantasy Vox,Synth Bellpad
+Bank E,80,Square Keys,Synth PolyKey
+Bank E,81,Childlike,Bell
+Bank E,82,Music Box,Bell
+Bank E,83,Toy Box,Bell
+Bank E,84,Wave Bells,Bell
+Bank E,85,Tria Bells,Bell
+Bank E,86,Beauty Bells,Bell
+Bank E,87,Music Bells,Bell
+Bank E,88,Pretty Bells,Bell
+Bank E,89,Pulse Key,Synth PolyKey
+Bank E,90,Wide Tubular,Bell
+Bank E,91,AmbienceVibe,Mallet
+Bank E,92,Warm Vibes,Mallet
+Bank E,93,Dyna Marimba,Mallet
+Bank E,94,Bass Marimba,Mallet
+Bank E,95,Nomad Perc,Mallet
+Bank E,96,Ethno Metals,Bell
+Bank E,97,Islands Mlt,Mallet
+Bank E,98,Steelin Keys,Mallet
+Bank E,99,Steel Drums,Mallet
+Bank E,100,Voicey Pizz,Solo Strings
+Bank E,101,Sitar,Plucked/Stroke
+Bank E,102,Drone Split,Plucked/Stroke
+Bank E,103,Ethnopluck,Plucked/Stroke
+Bank E,104,Jamisen,Plucked/Stroke
+Bank E,105,Dulcimer,Plucked/Stroke
+Bank E,106,East Melody,Plucked/Stroke
+Bank E,107,MandolinTrem,Plucked/Stroke
+Bank E,108,Nylon Gtr,Ac.Guitar
+Bank E,109,Gtr Strings,Ac.Guitar
+Bank E,110,Steel Away,Ac.Guitar
+Bank E,111,Heavenly Gtr,Ac.Guitar
+Bank E,112,12str Gtr 1,Ac.Guitar
+Bank E,113,12str Gtr 2,Ac.Guitar
+Bank E,114,Jz Gtr Hall,E.Guitar
+Bank E,115,LetterFrmPat,E.Guitar
+Bank E,116,Jazz Scat + Gtr,E.Guitar
+Bank E,117,Lounge Gig,E.Guitar
+Bank E,118,JC ST Gtr,E.Guitar
+Bank E,119,Twin ST Gtr,E.Guitar
+Bank E,120,JV ST Gtr,E.Guitar
+Bank E,121,Syn ST Gtr,E.Guitar
+Bank E,122,Rotary Gtr,E.Guitar
+Bank E,123,Muted Gtr,E.Guitar
+Bank E,124,SwitchOnMute,E.Guitar
+Bank E,125,Power Trip,Dist.Guitar
+Bank E,126,Crunch Split,Dist.Guitar
+Bank E,127,Rezodrive,Dist.Guitar
+Bank E,128,RockYurSocks,Dist.Guitar
+Bank E,129,Dist Gtr 1,Dist.Guitar
+Bank E,130,Dist Gtr 2,Dist.Guitar
+Bank E,131,R&R Chunk,Dist.Guitar
+Bank E,132,Phripphuzz,Dist.Guitar
+Bank E,133,Grungeroni,Dist.Guitar
+Bank E,134,Black Widow,Dist.Guitar
+Bank E,135,Velo-Wah Gtr,E.Guitar
+Bank E,136,Mod-Wah Gtr,Dist.Guitar
+Bank E,137,Pick Bass,E.Bass
+Bank E,138,Hip Bass,E.Bass
+Bank E,139,Perc.Bass,E.Bass
+Bank E,140,Homey Bass,E.Bass
+Bank E,141,Finger Bass,E.Bass
+Bank E,142,Nylon Bass,Ac.Bass
+Bank E,143,Ac.Upright,Ac.Bass
+Bank E,144,Wet Fretls,E.Bass
+Bank E,145,Fretls Dry,E.Bass
+Bank E,146,Slap Bass 1,E.Bass
+Bank E,147,Slap Bass 2,E.Bass
+Bank E,148,Slap Bass 3,E.Bass
+Bank E,149,Slap Bass 4,E.Bass
+Bank E,150,4 Pole Bass 1,Synth Bass
+Bank E,151,Tick Bass,Synth Bass
+Bank E,152,House Bass,Synth Bass
+Bank E,153,Mondo Bass,Synth Bass
+Bank E,154,Clk AnalogBs,Synth Bass
+Bank E,155,Bass In Face,Synth Bass
+Bank E,156,101 Bass,Synth Bass
+Bank E,157,Noiz Bass,Synth Bass
+Bank E,158,Super Jup Bs,Synth Bass
+Bank E,159,Occitan Bass,Synth Bass
+Bank E,160,Hugo Bass,Synth Bass
+Bank E,161,Multi Bass,Synth Bass
+Bank E,162,Moist Bass,Synth Bass
+Bank E,163,BritelowBass,Synth Bass
+Bank E,164,Untamed Bass,Synth Bass
+Bank E,165,Rubber Bass,Synth Bass
+Bank E,166,Stereoww Bs,Synth Bass
+Bank E,167,Wonder Bass,Synth Bass
+Bank E,168,Deep Bass,Synth Bass
+Bank E,169,Super JX Bs,Synth Bass
+Bank E,170,W<RED>-Bass,Synth Bass
+Bank E,171,HI-Ring Bass,Synth Bass
+Bank E,172,Euro Bass,Synth Bass
+Bank E,173,SinusoidRave,Synth Bass
+Bank E,174,Alternative,Pulsating
+Bank E,175,Acid Line,Pulsating
+Bank E,176,Auto TB-303,Synth Lead
+Bank E,177,Hihat Tekno,Synth FX
+Bank E,178,Velo Tekno 1,Synth Lead
+Bank E,179,Raggatronic,Pulsating
+Bank E,180,Blade Racer,Pulsating
+Bank E,181,S&H Pad,Pulsating
+Bank E,182,Syncrosonix,Pulsating
+Bank E,183,Fooled Again,Pulsating
+Bank E,184,Alive,Pulsating
+Bank E,185,Velo Tekno 2,Synth Seq/Pop
+Bank E,186,Rezoid,Synth PolyKey
+Bank E,187,Raverborg,Synth Lead
+Bank E,188,Blow Hit,Hit
+Bank E,189,Hammer Bell,Bell
+Bank E,190,Seq Mallet,Synth Seq/Pop
+Bank E,191,Intentions,Synth PolyKey
+Bank E,192,Pick It,Synth PolyKey
+Bank E,193,Analog Seq,Synth Seq/Pop
+Bank E,194,Impact Vox,Synth PolyKey
+Bank E,195,TeknoSoloVox,Synth PolyKey
+Bank E,196,X-Mod Man,Pulsating
+Bank E,197,Paz <==> Zap,Pulsating
+Bank E,198,4 Hits 4 You,Hit
+Bank E,199,Impact,Hit
+Bank E,200,Phase Hit,Hit
+Bank E,201,Tekno Hit 1,Hit
+Bank E,202,Tekno Hit 2,Hit
+Bank E,203,Tekno Hit 3,Hit
+Bank E,204,Reverse Hit,Hit
+Bank E,205,SquareLead 1,Synth Lead
+Bank E,206,SquareLead 2,Synth Lead
+Bank E,207,You and Luck,Synth Lead
+Bank E,208,Belly Lead,Synth Lead
+Bank E,209,WhistlinAtom,Synth Lead
+Bank E,210,Edye Boost,Synth Lead
+Bank E,211,MG Solo,Synth Lead
+Bank E,212,FXM Saw Lead,Synth Lead
+Bank E,213,Sawteeth,Synth Lead
+Bank E,214,Smoothe,Synth Lead
+Bank E,215,MG Lead,Synth Lead
+Bank E,216,MG Interval,Synth Lead
+Bank E,217,Pulse Lead 1,Synth Lead
+Bank E,218,Pulse Lead 2,Synth Lead
+Bank E,219,Little Devil,Synth Lead
+Bank E,220,Loud SynLead,Synth Lead
+Bank E,221,Analog Lead,Synth Lead
+Bank E,222,5th Lead,Synth Lead
+Bank E,223,Flute,Flute
+Bank E,224,Piccolo,Flute
+Bank E,225,VOX Flute,Flute
+Bank E,226,Air Lead,Flute
+Bank E,227,Pan Pipes,Flute
+Bank E,228,Airplaaane,Synth PolyKey
+Bank E,229,Taj Mahal,Flute
+Bank E,230,Raya Shaku,Flute
+Bank E,231,Oboe mf,Wind
+Bank E,232,Oboe Express,Wind
+Bank E,233,Clarinet mp,Wind
+Bank E,234,ClariExpress,Wind
+Bank E,235,Mitzva Split,Wind
+Bank E,236,ChamberWinds,Wind
+Bank E,237,ChamberWoods,Wind
+Bank E,238,Film Orch,Orchestral
+Bank E,239,Sop.Sax mf,Sax
+Bank E,240,Alto Sax,Sax
+Bank E,241,AltoLead Sax,Sax
+Bank E,242,Tenor Sax,Sax
+Bank E,243,Baritone Sax,Sax
+Bank E,244,Take A Tenor,Sax
+Bank E,245,Sax Section,Sax
+Bank E,246,Bigband Sax,Sax
+Bank E,247,Harmonica,Harmonica
+Bank E,248,Harmo Blues,Harmonica
+Bank E,249,BluesHarp,Harmonica
+Bank E,250,Hillbillys,Harmonica
+Bank E,251,French Bags,Wind
+Bank E,252,Majestic Tpt,Solo Brass
+Bank E,253,Voluntare,Solo Brass
+Bank E,254,2Trumpets,Ensemble Brass
+Bank E,255,Tpt Sect,Ensemble Brass
+Bank E,256,Mute TP mod,Solo Brass
+Bank E,257,Harmon Mute,Solo Brass
+Bank E,258,Tp&Sax Sect,Ensemble Brass
+Bank E,259,Sax+Tp+Tb,Ensemble Brass
+Bank E,260,Brass Sect,Ensemble Brass
+Bank E,261,Trombone,Solo Brass
+Bank E,262,Hybrid Bones,Ensemble Brass
+Bank E,263,Noble Horns,Ensemble Brass
+Bank E,264,Massed Horns,Ensemble Brass
+Bank E,265,Horn Swell,Ensemble Brass
+Bank E,266,Brass It!,Synth Brass
+Bank E,267,Brass Attack,Synth Brass
+Bank E,268,Archimede,Synth Brass
+Bank E,269,Rugby Horn,Synth Brass
+Bank E,270,MKS-80 Brass,Synth Brass
+Bank E,271,True ANALOG,Synth Brass
+Bank E,272,Dark Vox,Vox/Choir
+Bank E,273,RandomVowels,Vox/Choir
+Bank E,274,Angels Sing,Vox/Choir
+Bank E,275,Pvox Oooze,Vox/Choir
+Bank E,276,Longing...,Vox/Choir
+Bank E,277,Arasian Morn,Vox/Choir
+Bank E,278,Beauty Vox,Vox/Choir
+Bank E,279,Mary-AnneVox,Vox/Choir
+Bank E,280,Belltree Vox,Vox/Choir
+Bank E,281,Vox Panner,Vox/Choir
+Bank E,282,Spaced Voxx,Vox/Choir
+Bank E,283,Glass Voices,Vox/Choir
+Bank E,284,Tubular Vox,Vox/Choir
+Bank E,285,Velo Voxx,Vox/Choir
+Bank E,286,Wavox,Vox/Choir
+Bank E,287,Doos,Scat
+Bank E,288,Synvox Comps,Vox/Choir
+Bank E,289,Vocal Oohz,Vox/Choir
+Bank E,290,LFO Vox,Pulsating
+Bank E,291,St.Strings,Ensemble Strings
+Bank E,292,Warm Strings,Ensemble Strings
+Bank E,293,Somber Str,Ensemble Strings
+Bank E,294,Marcato,Ensemble Strings
+Bank E,295,Bright Str,Ensemble Strings
+Bank E,296,String Ens,Ensemble Strings
+Bank E,297,TremoloStrng,Ensemble Strings
+Bank E,298,Chambers,Ensemble Strings
+Bank E,299,ViolinCello,Solo Strings
+Bank E,300,Symphonique,Orchestral
+Bank E,301,Film Octaves,Ensemble Strings
+Bank E,302,Film Layers,Orchestral
+Bank E,303,Bass Pizz,Ensemble Strings
+Bank E,304,Real Pizz,Ensemble Strings
+Bank E,305,Harp On It,Plucked/Stroke
+Bank E,306,Harp,Plucked/Stroke
+Bank E,307,JP-8 Str 1,Synth Pad/Str
+Bank E,308,JP-8 Str 2,Synth Pad/Str
+Bank E,309,E-Motion Pad,Synth Pad/Str
+Bank E,310,JP-8 Str 3,Synth Pad/Str
+Bank E,311,Vintage Orch,Synth Pad/Str
+Bank E,312,JUNO Strings,Synth Pad/Str
+Bank E,313,Gigantalog,Synth Pad/Str
+Bank E,314,PWM Strings,Synth Pad/Str
+Bank E,315,Warmth,Synth Pad/Str
+Bank E,316,ORBit Pad,Synth Pad/Str
+Bank E,317,Deep Strings,Synth Pad/Str
+Bank E,318,Pulsify,Synth Pad/Str
+Bank E,319,Pulse Pad,Synth Pad/Str
+Bank E,320,Greek Power,Synth Pad/Str
+Bank E,321,Harmonicum,Synth Pad/Str
+Bank E,322,D-50 Heaven,Synth Pad/Str
+Bank E,323,Afro Horns,Synth Brass
+Bank E,324,Pop Pad,Synth Pad/Str
+Bank E,325,Dreamesque,Synth Pad/Str
+Bank E,326,Square Pad,Synth Pad/Str
+Bank E,327,JP-8 Hollow,Synth Pad/Str
+Bank E,328,JP-8Haunting,Synth Pad/Str
+Bank E,329,Heirborne,Synth Pad/Str
+Bank E,330,Hush Pad,Synth Pad/Str
+Bank E,331,Jet Pad 1,Synth Pad/Str
+Bank E,332,Jet Pad 2,Synth Pad/Str
+Bank E,333,Phaze Pad,Synth Pad/Str
+Bank E,334,Phaze Str,Synth Pad/Str
+Bank E,335,Jet Str Ens,Synth Pad/Str
+Bank E,336,Pivotal Pad,Synth Pad/Str
+Bank E,337,3D Flanged,Synth Pad/Str
+Bank E,338,Fantawine,Synth Pad/Str
+Bank E,339,Glassy Pad,Synth Pad/Str
+Bank E,340,Moving Glass,Synth Pad/Str
+Bank E,341,Glasswaves,Synth Pad/Str
+Bank E,342,Shiny Pad,Synth Pad/Str
+Bank E,343,ShiftedGlass,Synth Pad/Str
+Bank E,344,Chime Pad,Synth Bellpad
+Bank E,345,Spin Pad,Synth Pad/Str
+Bank E,346,Rotary Pad,Synth Pad/Str
+Bank E,347,Dawn 2 Dusk,Synth Pad/Str
+Bank E,348,Aurora,Synth Pad/Str
+Bank E,349,Strobe Mode,Pulsating
+Bank E,350,Albion,Pulsating
+Bank E,351,Running Pad,Pulsating
+Bank E,352,Stepped Pad,Pulsating
+Bank E,353,Random Pad,Pulsating
+Bank E,354,SoundtrkDANC,Pulsating
+Bank E,355,Flying Waltz,Pulsating
+Bank E,356,Vanishing,Synth FX
+Bank E,357,5th Sweep,Synth Pad/Str
+Bank E,358,Phazweep,Pulsating
+Bank E,359,Big BPF,Synth PolyKey
+Bank E,360,MG Sweep,Synth PolyKey
+Bank E,361,CeremonyTimp,Percussion
+Bank E,362,Dyno Toms,Percussion
+Bank E,363,Sands ofTime,Synth FX
+Bank E,364,Inertia,Synth FX
+Bank E,365,Vektogram,Synth FX
+Bank E,366,Crash Pad,Synth Pad/Str
+Bank E,367,Feedback VOX,Synth Pad/Str
+Bank E,368,Cascade,Synth FX
+Bank E,369,Shattered,Synth FX
+Bank E,370,NextFrontier,Synth FX
+Bank E,371,Pure Tibet,Synth FX
+Bank E,372,Chime Wash,Synth FX
+Bank E,373,Night Shade,Synth FX
+Bank E,374,Tortured,Synth FX
+Bank E,375,Dissimilate,Synth FX
+Bank E,376,Dunes,Synth FX
+Bank E,377,Ocean Floor,Synth FX
+Bank E,378,Cyber Space,Synth FX
+Bank E,379,Biosphere,Synth FX
+Bank E,380,Variable Run,Beat&Groove
+Bank E,381,Ice Hall,Synth Pad/Str
+Bank E,382,ComputerRoom,Synth FX
+Bank E,383,Inverted,Synth FX
+Bank E,384,Terminate,Synth FX
+Bank E,385,Echo Piano,Ac.Piano
+Bank E,386,Upright Pno,Ac.Piano
+Bank E,387,RD-1000,Pop Piano
+Bank E,388,Player's EP,E.Piano1
+Bank E,389,D-50 EP,E.Piano2
+Bank E,390,Innocent EP,E.Piano2
+Bank E,391,Echo EP,E.Piano2
+Bank E,392,See-Thru EP,E.Piano2
+Bank E,393,FM BellPiano,E.Piano2
+Bank E,394,Ring E.Piano,E.Piano2
+Bank E,395,Soap Opera,E.Organ
+Bank E,396,Dirty Organ,E.Organ
+Bank E,397,Surf's Up!,E.Organ
+Bank E,398,Organesque,E.Organ
+Bank E,399,pp Harmonium,Pipe Organ
+Bank E,400,PieceOfCheez,Clav
+Bank E,401,Harpsy Clav,Clav
+Bank E,402,Exotic Velo,Mallet
+Bank E,403,HolidayCheer,Synth Bellpad
+Bank E,404,Morning Lite,Synth Bellpad
+Bank E,405,Prefab Chime,Bell
+Bank E,406,Belfry Chime,Bell
+Bank E,407,Stacc.Heaven,Synth Bellpad
+Bank E,408,2.2 Bell Pad,Synth Bellpad
+Bank E,409,Far East,Synth PolyKey
+Bank E,410,Wire Pad,Synth PolyKey
+Bank E,411,PhaseBlipper,Synth PolyKey
+Bank E,412,Sweep Clav,Synth PolyKey
+Bank E,413,Glider,Synth PolyKey
+Bank E,414,Solo Steel,Ac.Guitar
+Bank E,415,DesertCrystl,Ac.Guitar
+Bank E,416,Clear Guitar,E.Guitar
+Bank E,417,Solo ST Gtr,E.Guitar
+Bank E,418,Feed Me!,Dist.Guitar
+Bank E,419,Tube Smoke,Dist.Guitar
+Bank E,420,Creamy,Dist.Guitar
+Bank E,421,Blusey OD,Dist.Guitar
+Bank E,422,Grindstone,Dist.Guitar
+Bank E,423,OD 5ths,Dist.Guitar
+Bank E,424,East Europe,Plucked/Stroke
+Bank E,425,Dulcitar,Plucked/Stroke
+Bank E,426,Atmos Harp,Plucked/Stroke
+Bank E,427,Pilgrimage,Plucked/Stroke
+Bank E,428,202 Rude Bs,Synth Bass
+Bank E,429,2 Pole Bass,Synth Bass
+Bank E,430,4 Pole Bass 2,Synth Bass
+Bank E,431,Phaser MC,Synth Bass
+Bank E,432,Miniphaser,Synth Bass
+Bank E,433,Acid TB,Synth Bass
+Bank E,434,Full Orchest,Orchestral
+Bank E,435,Str + Winds,Orchestral
+Bank E,436,Flute 2080,Flute
+Bank E,437,Scat Flute,Scat
+Bank E,438,Sax Choir,Sax
+Bank E,439,Ballad Trump,Solo Brass
+Bank E,440,Sm.Brass Grp,Ensemble Brass
+Bank E,441,Royale,Ensemble Brass
+Bank E,442,Brass Mutes,Ensemble Brass
+Bank E,443,Breathy Brs,Synth Brass
+Bank E,444,3 Osc Brass,Synth Brass
+Bank E,445,P5 Polymod,Synth Brass
+Bank E,446,Triumph Brs,Synth Brass
+Bank E,447,Techno Dream,Synth PolyKey
+Bank E,448,Organizer,Synth PolyKey
+Bank E,449,Civilization,Synth PolyKey
+Bank E,450,Mental Chord,Synth Lead
+Bank E,451,House Chord,Synth Lead
+Bank E,452,Sequalog,Synth PolyKey
+Bank E,453,Booster Bips,Synth Lead
+Bank E,454,VintagePlunk,Synth Lead
+Bank E,455,Plik-Plok,Synth Seq/Pop
+Bank E,456,RingSequence,Synth Seq/Pop
+Bank E,457,Cyber Swing,Synth Seq/Pop
+Bank E,458,Keep :-),Synth PolyKey
+Bank E,459,Resojuice,Synth Lead
+Bank E,460,B'on d'moov!,Synth PolyKey
+Bank E,461,Dist TB-303,Synth Lead
+Bank E,462,Temple of JV,Pulsating
+Bank E,463,Planet Asia,Pulsating
+Bank E,464,Afterlife,Pulsating
+Bank E,465,Trancing Pad,Pulsating
+Bank E,466,Pulsatronic,Pulsating
+Bank E,467,Cyber Dreams,Pulsating
+Bank E,468,Warm Pipe,Synth Lead
+Bank E,469,Pure Pipe,Synth Lead
+Bank E,470,SH-2000,Synth Lead
+Bank E,471,X..? Whistle,Synth Lead
+Bank E,472,Jay Vee Solo,Synth Lead
+Bank E,473,Progresso Ld,Synth Lead
+Bank E,474,Adrenaline,Synth Lead
+Bank E,475,Enlighten,Vox/Choir
+Bank E,476,Glass Blower,Synth Bellpad
+Bank E,477,Earth Blow,Synth Pad/Str
+Bank E,478,JX SqrCarpet,Synth Pad/Str
+Bank E,479,Dimensional,Synth Pad/Str
+Bank E,480,Jupiterings,Synth Pad/Str
+Bank E,481,Analog Drama,Synth Pad/Str
+Bank E,482,Rich Dynapad,Synth Pad/Str
+Bank E,483,Silky Way,Synth Pad/Str
+Bank E,484,Gluey Pad,Synth Pad/Str
+Bank E,485,BandPass Mod,Synth Pad/Str
+Bank E,486,Soundtraque,Synth Pad/Str
+Bank E,487,Translucence,Synth Pad/Str
+Bank E,488,Darkshine,Synth Pad/Str
+Bank E,489,D'light,Synth Bellpad
+Bank E,490,December Sky,Synth Pad/Str
+Bank E,491,Octapad,Synth Pad/Str
+Bank E,492,JUNO Power!,Synth Pad/Str
+Bank E,493,Spectrum Mod,Synth Pad/Str
+Bank E,494,Stringsheen,Synth Pad/Str
+Bank E,495,GR500 TmpDly,Synth Pad/Str
+Bank E,496,Mod DirtyWav,Synth Pad/Str
+Bank E,497,Silicon Str,Synth Pad/Str
+Bank E,498,D50FantaPerc,Synth Pad/Str
+Bank E,499,Rotodreams,Synth Pad/Str
+Bank E,500,Blue Notes,Sax
+Bank E,501,RiversOfTime,Synth FX
+Bank E,502,Phobos,Synth FX
+Bank E,503,2 0 8 0,Synth FX
+Bank E,504,Unearthly,Synth FX
+Bank E,505,Glistening,Synth FX
+Bank E,506,Sci-Fi Str,Synth FX
+Bank E,507,Shadows,Synth FX
+Bank E,508,Helium Queen,Synth FX
+Bank E,509,Sci-Fi FX x4,Synth FX
+Bank E,510,Perky Noize,Percussion
+Bank E,511,Droplet,Sound FX
+Bank E,512,Rain Forest,Sound FX
+Bank E,513,Grand XV,Ac.Piano
+Bank E,514,Contemplate,Ac.Piano
+Bank E,515,Rock Piano,Ac.Piano
+Bank E,516,RockPiano Ch,Ac.Piano
+Bank E,517,Pianomonics,Ac.Piano
+Bank E,518,Piano+SftPad,Ac.Piano
+Bank E,519,WarmVoxPiano,Ac.Piano
+Bank E,520,Y2K Concerto,Ac.Piano
+Bank E,521,Piano+AirPad,Ac.Piano
+Bank E,522,ChoraLeader,Ac.Piano
+Bank E,523,SparklePiano,E.Piano2
+Bank E,524,Retro EP,E.Piano1
+Bank E,525,Fat EP,E.Piano1
+Bank E,526,EP Trem,E.Piano1
+Bank E,527,Phaser Dyno,E.Piano1
+Bank E,528,Hit EP,E.Piano1
+Bank E,529,Sweet Tynes,E.Piano1
+Bank E,530,Pluk EP,E.Piano2
+Bank E,531,EP Trip,E.Piano2
+Bank E,532,Ambi EP,E.Piano1
+Bank E,533,Rholitzer,E.Piano1
+Bank E,534,Wurlie,E.Piano1
+Bank E,535,FM Delight,E.Piano2
+Bank E,536,Cutter Clav,Clav
+Bank E,537,Mute Clav D6,Clav
+Bank E,538,PhazeWahClav,Clav
+Bank E,539,St.Harpsichd,Harpsichord
+Bank E,540,3PartInventn,Harpsichord
+Bank E,541,Soft Perky,E.Organ
+Bank E,542,Fullness,E.Organ
+Bank E,543,Paleface 1,E.Organ
+Bank E,544,Paleface 2,E.Organ
+Bank E,545,Soft B,E.Organ
+Bank E,546,British B,E.Organ
+Bank E,547,Rocker Org,E.Organ
+Bank E,548,Split B,E.Organ
+Bank E,549,PercInterval,E.Organ
+Bank E,550,Happy 60s,E.Organ
+Bank E,551,96 Years,E.Organ
+Bank E,552,Glory Us Rok,E.Organ
+Bank E,553,Church Harmn,Pipe Organ
+Bank E,554,Cathdr Harmn,Pipe Organ
+Bank E,555,Morph Pad,Synth Pad/Str
+Bank E,556,Air Pad,Synth Pad/Str
+Bank E,557,Soft Padding,Synth Pad/Str
+Bank E,558,Warmth Pad,Synth Pad/Str
+Bank E,559,ClassicJPpad,Synth Pad/Str
+Bank E,560,Jupiter Str,Synth Pad/Str
+Bank E,561,Fat Pad,Synth Pad/Str
+Bank E,562,GR700 Pad,Synth Pad/Str
+Bank E,563,Paradise,Synth Bellpad
+Bank E,564,Moonchimes,Synth Bellpad
+Bank E,565,SusPed Swap,Synth Pad/Str
+Bank E,566,PhasingPad,Synth Pad/Str
+Bank E,567,Ethereal Str,Synth Pad/Str
+Bank E,568,Velcropad,Synth Pad/Str
+Bank E,569,NothrnLights,Synth Pad/Str
+Bank E,570,Sun Dive,Synth Pad/Str
+Bank E,571,Brite Vox 1,Vox/Choir
+Bank E,572,Brite Vox 2,Vox/Choir
+Bank E,573,Ooh)Aah Mod,Vox/Choir
+Bank E,574,Vocals: Ooh,Vox/Choir
+Bank E,575,Vocals: Scat,Scat
+Bank E,576,Vocals: Boys,Vox/Choir
+Bank E,577,St. Choir,Vox/Choir
+Bank E,578,SampleThe80s,Vox/Choir
+Bank E,579,Sacred Tree,Vox/Choir
+Bank E,580,VP330 OctEko,Vox/Choir
+Bank E,581,XV Strings,Ensemble Strings
+Bank E,582,Fat Strings,Ensemble Strings
+Bank E,583,Dolce p/m/f,Ensemble Strings
+Bank E,584,Sad Strings,Ensemble Strings
+Bank E,585,Lush Strings,Ensemble Strings
+Bank E,586,Strings4Film,Ensemble Strings
+Bank E,587,Marcato Str,Ensemble Strings
+Bank E,588,End Titles,Ensemble Strings
+Bank E,589,ChmbrQuartet,Ensemble Strings
+Bank E,590,ChamberSect.,Ensemble Strings
+Bank E,591,FullChmbrStr,Ensemble Strings
+Bank E,592,Tape Strings,Ensemble Strings
+Bank E,593,Henry VIII,Orchestral
+Bank E,594,Prelude,Orchestral
+Bank E,595,Str&Brs Orch,Orchestral
+Bank E,596,Hornz,Orchestral
+Bank E,597,TudorFanfare,Orchestral
+Bank E,598,ChamberPlyrs,Orchestral
+Bank E,599,Flute/Clari,Wind
+Bank E,600,Orch Reeds,Wind
+Bank E,601,Dual Flutes,Flute
+Bank E,602,Jazzer Flute,Flute
+Bank E,603,LegatoBamboo,Flute
+Bank E,604,Ambience Flt,Flute
+Bank E,605,The Andes,Flute
+Bank E,606,Deja Vlute,Flute
+Bank E,607,Simply Brass,Ensemble Brass
+Bank E,608,FullSt Brass,Ensemble Brass
+Bank E,609,Dragnet,Ensemble Brass
+Bank E,610,NewR&RBrass,Ensemble Brass
+Bank E,611,Tower Trumps,Ensemble Brass
+Bank E,612,BigBrassBand,Ensemble Brass
+Bank E,613,Lil'BigHornz,Ensemble Brass
+Bank E,614,VoyagerBrass,Ensemble Brass
+Bank E,615,Symph Horns,Ensemble Brass
+Bank E,616,Trombone Atm,Solo Brass
+Bank E,617,XV Trombone,Solo Brass
+Bank E,618,XV Trumpet,Solo Brass
+Bank E,619,JupiterHorns,Synth Brass
+Bank E,620,Solo SoprSax,Sax
+Bank E,621,Solo AltoSax,Sax
+Bank E,622,XV DynoTenor,Sax
+Bank E,623,Honker Bari,Sax
+Bank E,624,Full Saxz,Sax
+Bank E,625,Soaring Hrns,Synth Brass
+Bank E,626,Glass Orbit,Synth Bellpad
+Bank E,627,5th Atm /Aft,Synth Pad/Str
+Bank E,628,Lo-fi Sweep,Synth Pad/Str
+Bank E,629,Modular Life,Synth Pad/Str
+Bank E,630,Oscillations,Synth PolyKey
+Bank E,631,Combing,Synth Pad/Str
+Bank E,632,Rolling 5ths,Synth Pad/Str
+Bank E,633,Analogue Str,Synth Pad/Str
+Bank E,634,Lunar Strngs,Synth Pad/Str
+Bank E,635,BPFsweep Mod,Synth PolyKey
+Bank E,636,Queen V,Synth PolyKey
+Bank E,637,SkinnyBounce,Synth PolyKey
+Bank E,638,SquareBounce,Synth PolyKey
+Bank E,639,Galactic,Synth PolyKey
+Bank E,640,Powerwiggle,Synth PolyKey
+Bank E,641,80s Retrosyn,Synth PolyKey
+Bank E,642,Power Stack,Synth PolyKey
+Bank E,643,Don't Jump,Synth PolyKey
+Bank E,644,Big Bubbles,Synth PolyKey
+Bank E,645,X-mod Sweep,Synth PolyKey
+Bank E,646,Bag O' Bones,Synth PolyKey
+Bank E,647,AirSoThin,Synth PolyKey
+Bank E,648,Analogical,Synth PolyKey
+Bank E,649,Waspy Pulse,Synth PolyKey
+Bank E,650,Soaring Saws,Synth Lead
+Bank E,651,Square Roots,Synth Lead
+Bank E,652,BOG,Synth Lead
+Bank E,653,Talking Box,Synth Lead
+Bank E,654,Retro Lead,Synth Lead
+Bank E,655,LivingInSync,Synth Lead
+Bank E,656,Leads United,Synth Lead
+Bank E,657,Dirty Sync,Synth Lead
+Bank E,658,DistortaSync,Synth Lead
+Bank E,659,Blistering,Synth Lead
+Bank E,660,Guttural,Synth Lead
+Bank E,661,Flyin' High,Synth Lead
+Bank E,662,Soft Tooth,Synth Lead
+Bank E,663,Soaring Sqr,Synth Lead
+Bank E,664,Soaring Sync,Synth Lead
+Bank E,665,Nasal Spray,Synth Lead
+Bank E,666,Lamb Lead,Synth Lead
+Bank E,667,Creamer,Synth Lead
+Bank E,668,Sine System,Synth Lead
+Bank E,669,Soft Nylon,Ac.Guitar
+Bank E,670,Nylozzicato,Ac.Guitar
+Bank E,671,Mutezzicato,Ac.Guitar
+Bank E,672,Hybrid Nylon,Ac.Guitar
+Bank E,673,XV SteelGt 1,Ac.Guitar
+Bank E,674,XV SteelGt 2,Ac.Guitar
+Bank E,675,Comp'Steel,Ac.Guitar
+Bank E,676,Double Steel,Ac.Guitar
+Bank E,677,Folk Guitar,Ac.Guitar
+Bank E,678,SpanishNight,Ac.Guitar
+Bank E,679,Plug n' Play,E.Guitar
+Bank E,680,Fab 4 Guitar,E.Guitar
+Bank E,681,Searing Lead,Dist.Guitar
+Bank E,682,Punker,Dist.Guitar
+Bank E,683,LouderPlease,Dist.Guitar
+Bank E,684,XV Upright,Ac.Bass
+Bank E,685,XV Ac.Bass,Ac.Bass
+Bank E,686,LookMaNoFret,E.Bass
+Bank E,687,XV Fretless,E.Bass
+Bank E,688,Basic F'less,E.Bass
+Bank E,689,8-str F'less,E.Bass
+Bank E,690,Tap Bass,E.Bass
+Bank E,691,Pop Bass,E.Bass
+Bank E,692,P.Bs Chorus,E.Bass
+Bank E,693,TremCho Bs,E.Bass
+Bank E,694,Creamy Bass,Synth Bass
+Bank E,695,Buster Bass,Synth Bass
+Bank E,696,TB Squelch,Synth Bass
+Bank E,697,Ticker Bass,Synth Bass
+Bank E,698,Muscle Bass,Synth Bass
+Bank E,699,Grounded Bs,Synth Bass
+Bank E,700,West End Bs,Synth Bass
+Bank E,701,Snap Bass,Synth Bass
+Bank E,702,700 Bassboy,Synth Bass
+Bank E,703,8VCO MonoSyn,Synth Bass
+Bank E,704,ResoMoist Bs,Synth Bass
+Bank E,705,Kickin' Bass,Synth Bass
+Bank E,706,Sub Zero,Synth Bass
+Bank E,707,Liquid Bass,Synth Bass
+Bank E,708,Hefty Bass,Synth Bass
+Bank E,709,Severe Ow Bs,Synth Bass
+Bank E,710,Chime Bells,Bell
+Bank E,711,Celestabox,Celesta
+Bank E,712,Brass Tubes,Solo Brass
+Bank E,713,Dreams East,Synth PolyKey
+Bank E,714,Synergistic,Synth PolyKey
+Bank E,715,Andreas Cave,Plucked/Stroke
+Bank E,716,AmbiPizza,Plucked/Stroke
+Bank E,717,Voxy Nylon,Plucked/Stroke
+Bank E,718,EastrnEurope,Plucked/Stroke
+Bank E,719,Celtic Harp,Plucked/Stroke
+Bank E,720,Reso Sitar,Plucked/Stroke
+Bank E,721,The Ganges,Plucked/Stroke
+Bank E,722,MountainFolk,Plucked/Stroke
+Bank E,723,Byzantine,Plucked/Stroke
+Bank E,724,AsiaPlectrum,Plucked/Stroke
+Bank E,725,VelHarp)Harm,Plucked/Stroke
+Bank E,726,Pluckaphone,Plucked/Stroke
+Bank E,727,Slap Timps,Percussion
+Bank E,728,Suite Combo,Vox/Choir
+Bank E,729,Jet Voxs,Vox/Choir
+Bank E,730,Dirty Hit,Hit
+Bank E,731,MOVE!,Hit
+Bank E,732,Reel Slam,Hit
+Bank E,733,OffTheRecord,Hit
+Bank E,734,2ndRateChord,Synth Lead
+Bank E,735,RageInYouth,Synth Lead
+Bank E,736,MinorIncidnt,Synth Lead
+Bank E,737,Phunky DC,Synth Lead
+Bank E,738,Agent X,Synth Lead
+Bank E,739,Winky,Synth Seq/Pop
+Bank E,740,Looney 2nz,Synth Lead
+Bank E,741,Shortrave,Synth PolyKey
+Bank E,742,DeeperBeeper,Synth Lead
+Bank E,743,Percolator,Synth PolyKey
+Bank E,744,Filter Morph,Synth PolyKey
+Bank E,745,Choir Bounce,Synth PolyKey
+Bank E,746,Rippling,Pulsating
+Bank E,747,SteppingPhsr,Pulsating
+Bank E,748,Trance Fair,Pulsating
+Bank E,749,GermanBounce,Pulsating
+Bank E,750,Acid JaZZ,Pulsating
+Bank E,751,Cutter>ModWh,Pulsating
+Bank E,752,Blades,Pulsating
+Bank E,753,Mad Bender,Pulsating
+Bank E,754,Shapeshifter,Synth FX
+Bank E,755,ForestMoon,Synth FX
+Bank E,756,Predator 2,Synth FX
+Bank E,757,Dark Side,Synth FX
+Bank E,758,The Beast,Synth FX
+Bank E,759,X-mod Reso,Synth FX
+Bank E,760,Planet Meta,Synth FX
+Bank E,761,Nexus,Synth FX
+Bank E,762,Halographix,Synth FX
+Bank E,763,Moon Rise,Synth FX
+Bank E,764,Gruvacious,Synth FX
+Bank E,765,Windy Dunes,Synth FX
+Bank E,766,Ice Blasts,Synth FX
+Bank E,767,Ringy Thingy,Synth FX
+Bank E,768,Atmospherics,Synth FX
+Bank E,769,Power Octs,Ac.Piano
+Bank E,770,WaterPiano2,Pop Piano
+Bank E,771,Swimming EP,E.Piano2
+Bank E,772,XV Crystal,E.Piano2
+Bank E,773,Cold Roadz,E.Piano2
+Bank E,774,Back EP,E.Piano1
+Bank E,775,Amped Wurlie,E.Piano1
+Bank E,776,Dirty Wurlie,E.Piano1
+Bank E,777,Musicbox XV,Bell
+Bank E,778,Klubb Organ,E.Organ
+Bank E,779,Drew's Bee,E.Organ
+Bank E,780,Velvet Organ,E.Organ
+Bank E,781,Distorted B,E.Organ
+Bank E,782,Radikal B,E.Organ
+Bank E,783,Boogie Organ,E.Organ
+Bank E,784,Mood Ringz,Pulsating
+Bank E,785,Wedo-Wodo,Pulsating
+Bank E,786,S.O.S.trings,Pulsating
+Bank E,787,Syncronicity,Pulsating
+Bank E,788,DanceMachina,Pulsating
+Bank E,789,Vox Chopper,Pulsating
+Bank E,790,SlicingSyVox,Pulsating
+Bank E,791,PressureDome,Pulsating
+Bank E,792,Quasar /Aft,Pulsating
+Bank E,793,Ionizer,Pulsating
+Bank E,794,MilleniumStr,Pulsating
+Bank E,795,Bounce Baby!,Pulsating
+Bank E,796,Bounce Daddy,Pulsating
+Bank E,797,Bounce Mama!,Pulsating
+Bank E,798,Bounce Noize,Pulsating
+Bank E,799,What a Gate!,Pulsating
+Bank E,800,Mini Sequenz,Pulsating
+Bank E,801,Slice & Dice,Pulsating
+Bank E,802,BrushingSaw1,Pulsating
+Bank E,803,BrushingSaw2,Pulsating
+Bank E,804,Cultivate,Pulsating
+Bank E,805,5080 Random,Pulsating
+Bank E,806,XV Stepping,Synth Pad/Str
+Bank E,807,India Garden,Synth Pad/Str
+Bank E,808,Belly Pad,Synth Bellpad
+Bank E,809,Spectre,Synth Bellpad
+Bank E,810,SoaringHrns2,Synth Brass
+Bank E,811,Sabbath Day,Synth Pad/Str
+Bank E,812,XV BlowPad,Synth Pad/Str
+Bank E,813,White Arcade,Synth Pad/Str
+Bank E,814,Borealis,Synth Pad/Str
+Bank E,815,OvertoneScan,Synth Pad/Str
+Bank E,816,Whisper Vox,Vox/Choir
+Bank E,817,Jupiter 21,Ensemble Strings
+Bank E,818,Filt Strings,Ensemble Strings
+Bank E,819,HybStringsXV,Ensemble Strings
+Bank E,820,Soft Symphny,Orchestral
+Bank E,821,Wood Symphny,Orchestral
+Bank E,822,HybOrchestra,Orchestral
+Bank E,823,Brassy Symph,Orchestral
+Bank E,824,Biggie Brass,Ensemble Brass
+Bank E,825,BiggieBrass2,Ensemble Brass
+Bank E,826,LA Sax's,Sax
+Bank E,827,Wind Wood,Wind
+Bank E,828,Lonely Oboe,Wind
+Bank E,829,Harmonica XV,Harmonica
+Bank E,830,Tooters Lead,Flute
+Bank E,831,Digi Phased,Synth PolyKey
+Bank E,832,Synth Ethics,Synth PolyKey
+Bank E,833,Harm is Fine,Synth PolyKey
+Bank E,834,D-2000,Synth Bellpad
+Bank E,835,Ackward East,Synth PolyKey
+Bank E,836,Powersoaker,Synth Lead
+Bank E,837,Mean Thing,Synth Lead
+Bank E,838,Jet Sync,Synth Lead
+Bank E,839,Crying Solo,Dist.Guitar
+Bank E,840,Southern Fry,Dist.Guitar
+Bank E,841,Strum Distrt,Dist.Guitar
+Bank E,842,Match Drive,Dist.Guitar
+Bank E,843,Stacked,Dist.Guitar
+Bank E,844,2-Stack Over,Dist.Guitar
+Bank E,845,COSM Searing,Dist.Guitar
+Bank E,846,COSM Loud Gt,Dist.Guitar
+Bank E,847,Blue Mutes,Dist.Guitar
+Bank E,848,Metal 5150,Dist.Guitar
+Bank E,849,Crunch Phase,Dist.Guitar
+Bank E,850,Alt Dist Gtr,Dist.Guitar
+Bank E,851,So nice!,Ac.Guitar
+Bank E,852,Punch Bass,Ac.Bass
+Bank E,853,COSM Bass,E.Bass
+Bank E,854,Stream Bell,Bell
+Bank E,855,Shuffle Bell,Bell
+Bank E,856,Echo Vibe,Mallet
+Bank E,857,Tremolo Vibe,Mallet
+Bank E,858,True Vibe,Mallet
+Bank E,859,Marimbula,Mallet
+Bank E,860,Hit Bitz,Hit
+Bank E,861,80s LoFi Hit,Hit
+Bank E,862,Auto Chord,Hit
+Bank E,863,3rdTeenChord,Hit
+Bank E,864,Bend a Chord,Hit
+Bank E,865,DiscreteChrd,Hit
+Bank E,866,Ambi Voices,Synth Seq/Pop
+Bank E,867,Say Yeah !,Synth PolyKey
+Bank E,868,Xcuse me,Synth FX
+Bank E,869,5ths in 4ths,Synth FX
+Bank E,870,Pretty Ugly,Synth PolyKey
+Bank E,871,Con Sequence,Synth Seq/Pop
+Bank E,872,BermudaShort,Synth Seq/Pop
+Bank E,873,Saw n' 202,Synth PolyKey
+Bank E,874,Technoheadz,Synth PolyKey
+Bank E,875,Boss'd Synth,Synth Lead
+Bank E,876,Cross Fire,Synth Lead
+Bank E,877,Techno Cave,Synth Lead
+Bank E,878,Generator,Synth Lead
+Bank E,879,GenderBender,Synth Lead
+Bank E,880,Xtremities,Synth Lead
+Bank E,881,AM 05:59,Synth Lead
+Bank E,882,Happy Brass,Ensemble Brass
+Bank E,883,Runaway Rez,Synth FX
+Bank E,884,Dropplets,Synth FX
+Bank E,885,Indian Guru,Synth FX
+Bank E,886,Cosmic Rain,Synth FX
+Bank E,887,Trying Winds,Synth FX
+Bank E,888,Space Whiz,Synth FX
+Bank E,889,DigitalDrone,Synth FX
+Bank E,890,Space Race,Synth FX
+Bank E,891,Bowed Bell,Synth FX
+Bank E,892,X-Tension,Synth FX
+Bank E,893,DUB!!!,Synth FX
+Bank E,894,Dream Diver,Synth FX
+Bank E,895,Flashback,Synth FX
+Bank E,896,St.LoFiNoise,E.Piano1
+Bank F,1,Piano 1,Ac.Piano
+Bank F,2,Piano 1 w,Ac.Piano
+Bank F,3,Piano 1 d,Ac.Piano
+Bank F,4,Piano 1 Bright,Ac.Piano
+Bank F,5,Piano 1 Amp,Ac.Piano
+Bank F,6,Piano 1 w 2,Ac.Piano
+Bank F,7,Piano + Str 1,Ac.Piano
+Bank F,8,Piano + Str 2,Ac.Piano
+Bank F,9,Piano + Choir 1,Ac.Piano
+Bank F,10,Piano + Choir 2,Ac.Piano
+Bank F,11,Piano + Pad 1,Ac.Piano
+Bank F,12,Piano + Pad 2,Ac.Piano
+Bank F,13,Healing Piano,Ac.Piano
+Bank F,14,Piano Vib,Ac.Piano
+Bank F,15,Piano Dly,Ac.Piano
+Bank F,16,Piano 2,Ac.Piano
+Bank F,17,Piano 2 w,Ac.Piano
+Bank F,18,JD Piano,Ac.Piano
+Bank F,19,JD Piano w,Ac.Piano
+Bank F,20,Piano 3,E.Grand Piano
+Bank F,21,Piano 3 w,E.Grand Piano
+Bank F,22,Piano 3 w 2,E.Grand Piano
+Bank F,23,Honky-tonk,Pop Piano
+Bank F,24,Honky-tonk w,Pop Piano
+Bank F,25,Honky-tonk w 2,Pop Piano
+Bank F,26,E.Piano 1,E.Piano1
+Bank F,27,E.Piano 1 w,E.Piano1
+Bank F,28,E.Piano 1 Trem,E.Piano1
+Bank F,29,Detuned EP 1,E.Piano1
+Bank F,30,Vintage EP,E.Piano1
+Bank F,31,60s E.Piano,E.Piano1
+Bank F,32,60s E.Piano w,E.Piano1
+Bank F,33,60s E.Piano Trem,E.Piano1
+Bank F,34,Tremolo EP,E.Piano1
+Bank F,35,Tremolo EP w,E.Piano1
+Bank F,36,Curly Wurly,E.Piano1
+Bank F,37,Sinus EP,E.Piano1
+Bank F,38,E.Piano 2,E.Piano2
+Bank F,39,E.Piano 2 w,E.Piano2
+Bank F,40,Detuned EP 2,E.Piano2
+Bank F,41,St.FM EP,E.Piano2
+Bank F,42,St.FM EP w,E.Piano2
+Bank F,43,EP Legend,E.Piano2
+Bank F,44,EP Legend w,E.Piano2
+Bank F,45,EP Phaser 1,E.Piano2
+Bank F,46,EP Phaser 2,E.Piano2
+Bank F,47,EP Phaser 3,E.Piano2
+Bank F,48,EP Belle,E.Piano2
+Bank F,49,Harpsichord,Harpsichord
+Bank F,50,Coupled Harpsi.,Harpsichord
+Bank F,51,Harpsichord w,Harpsichord
+Bank F,52,Harpsichord w 2,Harpsichord
+Bank F,53,Harpsichord o,Harpsichord
+Bank F,54,Clav 1,Clav
+Bank F,55,Clav 1 w,Clav
+Bank F,56,Clav 1 Phaser,Clav
+Bank F,57,Clav 2,Clav
+Bank F,58,Clav 2 w,Clav
+Bank F,59,Pulse Clav 1,Clav
+Bank F,60,Pulse Clav 1 w,Clav
+Bank F,61,Pulse Clav 1 w 2,Clav
+Bank F,62,Pulse Clav 2,Clav
+Bank F,63,Biting Clav,Clav
+Bank F,64,Analog Clav,Clav
+Bank F,65,Celesta,Celesta
+Bank F,66,Celesta w,Celesta
+Bank F,67,Glockenspiel,Mallet
+Bank F,68,Glockenspiel w,Mallet
+Bank F,69,Music Box,Plucked/Stroke
+Bank F,70,Music Box w,Plucked/Stroke
+Bank F,71,Pops Seq 1,Plucked/Stroke
+Bank F,72,Pops Seq 1 Atk,Plucked/Stroke
+Bank F,73,Vibraphone,Mallet
+Bank F,74,Vibraphone w,Mallet
+Bank F,75,Vibraphone w 2,Mallet
+Bank F,76,Vibraphone Trem,Mallet
+Bank F,77,Jazz Vib,Mallet
+Bank F,78,Jazz Vib w,Mallet
+Bank F,79,Marimba,Mallet
+Bank F,80,Marimba w,Mallet
+Bank F,81,Marimba w 2,Mallet
+Bank F,82,Bs Marimba 1,Mallet
+Bank F,83,Bs Marimba 2,Mallet
+Bank F,84,Xylophone 1,Mallet
+Bank F,85,Xylophone 1 w,Mallet
+Bank F,86,Xylophone 1 w 2,Mallet
+Bank F,87,Xylophone 2,Mallet
+Bank F,88,Kalimbells,Mallet
+Bank F,89,Pops Seq 2,Mallet
+Bank F,90,Pops Seq 2 w,Mallet
+Bank F,91,Pops Seq 2 Atk,Mallet
+Bank F,92,Pops Seq 3,Mallet
+Bank F,93,Pops Seq 3 Atk,Mallet
+Bank F,94,Ethno Keys,Mallet
+Bank F,95,Ethno Keys Dly,Mallet
+Bank F,96,Toy Box,Mallet
+Bank F,97,Tubular Bells,Bell
+Bank F,98,Tubular Bells w,Bell
+Bank F,99,Church Bell,Bell
+Bank F,100,Church Bell w,Bell
+Bank F,101,Carillon,Bell
+Bank F,102,Carillon w,Bell
+Bank F,103,Santur,Mallet
+Bank F,104,Santur w,Mallet
+Bank F,105,Organ 1,E.Organ
+Bank F,106,Organ 1 Rtry,E.Organ
+Bank F,107,Tremolo Organ,E.Organ
+Bank F,108,Tremolo Organ w,E.Organ
+Bank F,109,60s Organ,E.Organ
+Bank F,110,60s Organ Cho,E.Organ
+Bank F,111,Organ 2,E.Organ
+Bank F,112,Organ 2 Rtry,E.Organ
+Bank F,113,Ana Organ 1,E.Organ
+Bank F,114,Ana Organ 1 Rtry,E.Organ
+Bank F,115,Ana Organ 2,E.Organ
+Bank F,116,Ana Organ 3,E.Organ
+Bank F,117,Ana Organ 4,E.Organ
+Bank F,118,Perc.Organ 1,E.Organ
+Bank F,119,Perc.Organ 1Rtry,E.Organ
+Bank F,120,Chorus Organ,E.Organ
+Bank F,121,Perc.Organ 2,E.Organ
+Bank F,122,E.Organ 1,E.Organ
+Bank F,123,E.Organ 1 w,E.Organ
+Bank F,124,E.Organ 1 Rtry,E.Organ
+Bank F,125,E.Organ 2,E.Organ
+Bank F,126,E.Organ 2 Trem,E.Organ
+Bank F,127,E.Organ 3,E.Organ
+Bank F,128,Mad Organ,E.Organ
+Bank F,129,Rock Organ 1,E.Organ
+Bank F,130,Rock Organ Amp,E.Organ
+Bank F,131,Rock Organ 2,E.Organ
+Bank F,132,Rock Organ w,E.Organ
+Bank F,133,Full Organ Rtry,E.Organ
+Bank F,134,Full Organ OD,E.Organ
+Bank F,135,Rotary Organ,E.Organ
+Bank F,136,Rotary Organ Cho,E.Organ
+Bank F,137,Church Organ 1,Pipe Organ
+Bank F,138,Church Organ 1 w,Pipe Organ
+Bank F,139,Church Organ 2,Pipe Organ
+Bank F,140,Church Organ 2 w,Pipe Organ
+Bank F,141,Church Organ 3,Pipe Organ
+Bank F,142,Church Organ 3 w,Pipe Organ
+Bank F,143,Reed Organ,Reed Organ
+Bank F,144,Reed Organ w,Reed Organ
+Bank F,145,Puff Organ,Pipe Organ
+Bank F,146,Puff Organ w,Pipe Organ
+Bank F,147,Accordion 1,Accordion
+Bank F,148,Accordion 1 w,Accordion
+Bank F,149,Accordion 2,Accordion
+Bank F,150,Accordion It,Accordion
+Bank F,151,Vodkakordion,Accordion
+Bank F,152,Harmonica,Harmonica
+Bank F,153,Harmonica w,Harmonica
+Bank F,154,Bandoneon,Accordion
+Bank F,155,Bandoneon w,Accordion
+Bank F,156,Nylon Gtr 1,Ac.Guitar
+Bank F,157,Ukulele,Ac.Guitar
+Bank F,158,Nylon Gtr o,Ac.Guitar
+Bank F,159,Nylon Gtr 2,Ac.Guitar
+Bank F,160,Nylon Gtr w,Ac.Guitar
+Bank F,161,Nylon Gtr Amp,Ac.Guitar
+Bank F,162,Steel-str.Gtr,Ac.Guitar
+Bank F,163,Steel-str.Gtr w,Ac.Guitar
+Bank F,164,Steel-str.GtrAmp,Ac.Guitar
+Bank F,165,Steel-str.GtrDst,Ac.Guitar
+Bank F,166,Stl Gtr Trem,Ac.Guitar
+Bank F,167,12-str.Guitar,Ac.Guitar
+Bank F,168,12-str.Guitar w,Ac.Guitar
+Bank F,169,Mandolin,Ac.Guitar
+Bank F,170,Steel+Body,Ac.Guitar
+Bank F,171,Reso Guitar w,Ac.Guitar
+Bank F,172,Reso Guitar Amp,Ac.Guitar
+Bank F,173,Jazz Guitar,E.Guitar
+Bank F,174,Jazz Guitar w,E.Guitar
+Bank F,175,Jazz Guitar Atk,E.Guitar
+Bank F,176,Hawaiian Gtr,E.Guitar
+Bank F,177,Clean Guitar,E.Guitar
+Bank F,178,Clean Guitar w,E.Guitar
+Bank F,179,Clean Gtr Chorus,E.Guitar
+Bank F,180,Chorus Gtr 1,E.Guitar
+Bank F,181,Soft Clean Gtr,E.Guitar
+Bank F,182,Soft Clean Gtr w,E.Guitar
+Bank F,183,Soft Clean Atk,E.Guitar
+Bank F,184,Soft Dist Gtr,E.Guitar
+Bank F,185,Mid Tone Gtr,E.Guitar
+Bank F,186,Mid Tone Gtr Dly,E.Guitar
+Bank F,187,Mid Tone GtrTrem,E.Guitar
+Bank F,188,Muted Guitar,E.Guitar
+Bank F,189,Muted Guitar w,E.Guitar
+Bank F,190,Muted Guitar Atk,E.Guitar
+Bank F,191,Muted Guitar Dst,E.Guitar
+Bank F,192,Funk Guitar 1,E.Guitar
+Bank F,193,Funk Guitar 2,E.Guitar
+Bank F,194,Chorus Gtr 2,E.Guitar
+Bank F,195,Chorus Gtr2 Echo,E.Guitar
+Bank F,196,Chorus Gtr2 Step,E.Guitar
+Bank F,197,Overdrive Gtr 1,Dist.Guitar
+Bank F,198,Overdrive Gtr 2,Dist.Guitar
+Bank F,199,Overdrive Chorus,Dist.Guitar
+Bank F,200,Guitar Pinch,Dist.Guitar
+Bank F,201,Distortion Gtr 1,Dist.Guitar
+Bank F,202,Distortion Gtr 2,Dist.Guitar
+Bank F,203,Distortion Gtr 3,Dist.Guitar
+Bank F,204,Distortion Gtr 4,Dist.Guitar
+Bank F,205,Distortion Gtr 5,Dist.Guitar
+Bank F,206,Gtr Feedback 1,Dist.Guitar
+Bank F,207,Dist.Rhy Gtr,Dist.Guitar
+Bank F,208,Dist.Rhy Gtr Amp,Dist.Guitar
+Bank F,209,Gtr Harmonics,Dist.Guitar
+Bank F,210,Gtr Harmonics w,Dist.Guitar
+Bank F,211,Gtr Feedback 2,Dist.Guitar
+Bank F,212,Gtr Feedback 2 w,Dist.Guitar
+Bank F,213,Acoustic Bass,Ac.Bass
+Bank F,214,Acoustic Bass w,Ac.Bass
+Bank F,215,Fingered Bass,E.Bass
+Bank F,216,FingeredBass Atk,E.Bass
+Bank F,217,Finger Slap,E.Bass
+Bank F,218,Finger Slap Atk,E.Bass
+Bank F,219,Picked Bass,E.Bass
+Bank F,220,Picked Bass Atk1,E.Bass
+Bank F,221,Picked Bass Atk2,E.Bass
+Bank F,222,Fretless Bass,E.Bass
+Bank F,223,Fretless Bass w,E.Bass
+Bank F,224,Slap Bass 1,E.Bass
+Bank F,225,Slap Bass 1 Atk,E.Bass
+Bank F,226,Slap Bass 2,E.Bass
+Bank F,227,Slap Bass 2 Amp,E.Bass
+Bank F,228,Synth Bass 1,Synth Bass
+Bank F,229,Synth Bass 1 w,Synth Bass
+Bank F,230,Warm Syn Bass,Synth Bass
+Bank F,231,Synth Bass 3,Synth Bass
+Bank F,232,Clav.Bass,Synth Bass
+Bank F,233,Clav.Bass w,Synth Bass
+Bank F,234,Hammer Bass,Synth Bass
+Bank F,235,Hammer Bass Atk,Synth Bass
+Bank F,236,Juno Sqr Bass,Synth Bass
+Bank F,237,MKS-50 Bass,Synth Bass
+Bank F,238,R&B Bass 1,Synth Bass
+Bank F,239,R&B Bass 1 w,Synth Bass
+Bank F,240,R&B Bass 1 Atk,Synth Bass
+Bank F,241,MC202 Bass,Synth Bass
+Bank F,242,Compu Bass 1,Synth Bass
+Bank F,243,Compu Bass 1 Atk,Synth Bass
+Bank F,244,Muffled Bass,Synth Bass
+Bank F,245,R&B Bass 2,Synth Bass
+Bank F,246,R&B Bass 2 w,Synth Bass
+Bank F,247,R&B Bass 2 Atk,Synth Bass
+Bank F,248,R&B Bass 3,Synth Bass
+Bank F,249,R&B Bass 3 w,Synth Bass
+Bank F,250,R&B Bass 4,Synth Bass
+Bank F,251,MG Bass 1,Synth Bass
+Bank F,252,MG Bass 1 w,Synth Bass
+Bank F,253,MG Bass 1 Atk,Synth Bass
+Bank F,254,MG Bass 2,Synth Bass
+Bank F,255,MG Bass 2 w,Synth Bass
+Bank F,256,MG Bass 3,Synth Bass
+Bank F,257,MG Bass 4,Synth Bass
+Bank F,258,MG Bass 5,Synth Bass
+Bank F,259,New Reso Bs 1,Synth Bass
+Bank F,260,New Reso Bs 1 w,Synth Bass
+Bank F,261,New Reso Bs 2,Synth Bass
+Bank F,262,Reso Bass 1,Synth Bass
+Bank F,263,Rubber Bass,Synth Bass
+Bank F,264,Reso Bass 2,Synth Bass
+Bank F,265,Reso Bass 3,Synth Bass
+Bank F,266,Reso Bass 4,Synth Bass
+Bank F,267,Acid Bass 1,Synth Bass
+Bank F,268,Acid Bass 2,Synth Bass
+Bank F,269,Acid Bass 3,Synth Bass
+Bank F,270,TB Bass 1,Synth Bass
+Bank F,271,TB Bass 2,Synth Bass
+Bank F,272,Flat Bass,Synth Bass
+Bank F,273,Sub Bass,Synth Bass
+Bank F,274,Sub Bass Atk,Synth Bass
+Bank F,275,Garage Bass,Synth Bass
+Bank F,276,Synth Bass 2,Synth Bass
+Bank F,277,Synth Bass 5,Synth Bass
+Bank F,278,Synth Bass 4,Synth Bass
+Bank F,279,Synth Bass 6,Synth Bass
+Bank F,280,Rubber Syn Bs,Synth Bass
+Bank F,281,Attack Pulse,Synth Bass
+Bank F,282,Seq Bass,Synth Bass
+Bank F,283,106 Bass 1,Synth Bass
+Bank F,284,106 Bass 2,Synth Bass
+Bank F,285,Juno Bass,Synth Bass
+Bank F,286,Filter Env Bs,Synth Bass
+Bank F,287,Unison Syn Bs,Synth Bass
+Bank F,288,Unison Syn Bs w,Synth Bass
+Bank F,289,Alpha Bass,Synth Bass
+Bank F,290,Alpha Bass w,Synth Bass
+Bank F,291,Detune Bs,Synth Bass
+Bank F,292,Detune Bs w,Synth Bass
+Bank F,293,Ramp Bass,Synth Bass
+Bank F,294,Ramp Bass Atk,Synth Bass
+Bank F,295,Pedal Bass 1,Synth Bass
+Bank F,296,Pedal Bass 2,Synth Bass
+Bank F,297,Compu Bass 2,Synth Bass
+Bank F,298,Sqr Bass w,Synth Bass
+Bank F,299,Modular Bs 1,Synth Bass
+Bank F,300,Modular Bs 2,Synth Bass
+Bank F,301,Synth Bass 7,Synth Bass
+Bank F,302,Pedal Bass 3,Synth Bass
+Bank F,303,Monster Bass 1,Synth Bass
+Bank F,304,Monster Bass 2,Synth Bass
+Bank F,305,Growl Bass 1,Synth Bass
+Bank F,306,Growl Bass 2,Synth Bass
+Bank F,307,Violin,Solo Strings
+Bank F,308,Slow Violin,Solo Strings
+Bank F,309,Violin w,Solo Strings
+Bank F,310,Violin Amp,Solo Strings
+Bank F,311,Viola,Solo Strings
+Bank F,312,Viola Amp,Solo Strings
+Bank F,313,Cello,Solo Strings
+Bank F,314,Cello Amp,Solo Strings
+Bank F,315,Contrabass,Solo Strings
+Bank F,316,Contrabass Amp,Solo Strings
+Bank F,317,Tremolo Str,Ensemble Strings
+Bank F,318,Pizzicato Str,Ensemble Strings
+Bank F,319,Pizzicato Str w,Ensemble Strings
+Bank F,320,Pizz,Ensemble Strings
+Bank F,321,Pops Seq 4,Ensemble Strings
+Bank F,322,Pops Seq 4 w,Ensemble Strings
+Bank F,323,Harp,Plucked/Stroke
+Bank F,324,Aerial Harp,Plucked/Stroke
+Bank F,325,Yang Qin,Mallet
+Bank F,326,Yang Qin w,Mallet
+Bank F,327,Timpani,Percussion
+Bank F,328,Timpani w,Percussion
+Bank F,329,Timpani Low,Percussion
+Bank F,330,Timpani Atk,Percussion
+Bank F,331,Strings,Ensemble Strings
+Bank F,332,Orchestra,Ensemble Strings
+Bank F,333,60s Strings,Ensemble Strings
+Bank F,334,Small Strings,Ensemble Strings
+Bank F,335,Hybrid Strings,Ensemble Strings
+Bank F,336,Small Str Stacc,Ensemble Strings
+Bank F,337,Strings Stacc,Ensemble Strings
+Bank F,338,Strings Stacc w,Ensemble Strings
+Bank F,339,Strings Amp,Ensemble Strings
+Bank F,340,Slow Strings,Ensemble Strings
+Bank F,341,Mood Strings,Ensemble Strings
+Bank F,342,Syn Strings 1,Synth Pad/Str
+Bank F,343,Syn Strings 1 w,Synth Pad/Str
+Bank F,344,Syn Strings 3,Synth Pad/Str
+Bank F,345,Syn Strings 3 w,Synth Pad/Str
+Bank F,346,Syn Strings 2,Synth Pad/Str
+Bank F,347,Syn Strings 2 w,Synth Pad/Str
+Bank F,348,Choir 1,Vox/Choir
+Bank F,349,Choir 2,Vox/Choir
+Bank F,350,Choir 3,Vox/Choir
+Bank F,351,Voice Doos,Scat
+Bank F,352,Humming,Vox/Choir
+Bank F,353,Synth Voice,Vox/Choir
+Bank F,354,Analog Voice 1,Vox/Choir
+Bank F,355,Analog Voice 2,Vox/Choir
+Bank F,356,Jazz Scat,Scat
+Bank F,357,Jazz Scat w,Scat
+Bank F,358,Aerial Choir,Vox/Choir
+Bank F,359,Aerial Choir w,Vox/Choir
+Bank F,360,DJ Soft Vox,Vox/Choir
+Bank F,361,DJ Soft Vox w,Vox/Choir
+Bank F,362,Syn Vox,Vox/Choir
+Bank F,363,Syn Vox w,Vox/Choir
+Bank F,364,VP-330 Choir,Vox/Choir
+Bank F,365,VP-330 Choir w,Vox/Choir
+Bank F,366,FXM Voice,Vox/Choir
+Bank F,367,Cat Voice,Vox/Choir
+Bank F,368,Cat Voice Wah,Vox/Choir
+Bank F,369,Orchestra Hit,Hit
+Bank F,370,Bass Hit,Hit
+Bank F,371,Bass Hit w,Hit
+Bank F,372,6th Hit,Hit
+Bank F,373,6th Hit w,Hit
+Bank F,374,Euro Hit,Hit
+Bank F,375,Euro Hit w,Hit
+Bank F,376,Cheezy Movie,Hit
+Bank F,377,Cheezy Movie w,Hit
+Bank F,378,Tao Hit,Hit
+Bank F,379,Tao Hit w,Hit
+Bank F,380,House Hit,Hit
+Bank F,381,House Hit w,Hit
+Bank F,382,Trumpet,Solo Brass
+Bank F,383,Trumpet Echo,Solo Brass
+Bank F,384,Dark Trumpet,Solo Brass
+Bank F,385,Dark Trumpet w,Solo Brass
+Bank F,386,Romantic Tp,Solo Brass
+Bank F,387,Romantic Tp Echo,Solo Brass
+Bank F,388,Trombone 1,Solo Brass
+Bank F,389,Trombone 1 w,Solo Brass
+Bank F,390,Trombone 2,Solo Brass
+Bank F,391,Bright Tb,Solo Brass
+Bank F,392,Bright Tb w,Solo Brass
+Bank F,393,Tuba,Solo Brass
+Bank F,394,Tuba Atk,Solo Brass
+Bank F,395,Mute Trumpet 1,Solo Brass
+Bank F,396,Mute Trumpet 1 w,Solo Brass
+Bank F,397,Mute Trumpet 2,Solo Brass
+Bank F,398,Mute Trumpet 2 w,Solo Brass
+Bank F,399,French Horn 1,Ensemble Brass
+Bank F,400,French Horn 1 w,Ensemble Brass
+Bank F,401,French Horn 2,Solo Brass
+Bank F,402,FrenchHorn2 Echo,Solo Brass
+Bank F,403,Brass 1,Ensemble Brass
+Bank F,404,Brass 1 w,Ensemble Brass
+Bank F,405,Brass 2,Ensemble Brass
+Bank F,406,Brass Atk,Ensemble Brass
+Bank F,407,Brass Atk w,Ensemble Brass
+Bank F,408,Synth Brass 1,Synth Brass
+Bank F,409,Synth Brass 3,Synth Brass
+Bank F,410,Synth Brass 3 w,Synth Brass
+Bank F,411,Analog Brass 1,Synth Brass
+Bank F,412,Analog Brass 1 w,Synth Brass
+Bank F,413,Analog Brs 1 w 2,Synth Brass
+Bank F,414,Jump Brass,Synth Brass
+Bank F,415,Jump Brass Amp,Synth Brass
+Bank F,416,JP8 Brass 1,Synth Brass
+Bank F,417,JP8 Brass 1 w,Synth Brass
+Bank F,418,Syn Brass,Synth Brass
+Bank F,419,Syn Brass w,Synth Brass
+Bank F,420,JP8 Brass 2,Synth Brass
+Bank F,421,80's Brass 1,Synth Brass
+Bank F,422,80's Brass 2,Synth Brass
+Bank F,423,Synth Brass 2,Synth Brass
+Bank F,424,Synth Brass 4,Synth Brass
+Bank F,425,Analog Brass 2,Synth Brass
+Bank F,426,Analog Brass 3,Synth Brass
+Bank F,427,Analog Brass 3 w,Synth Brass
+Bank F,428,Reso Brass,Synth Brass
+Bank F,429,Poly Brass,Synth Brass
+Bank F,430,Soft Brass,Synth Brass
+Bank F,431,FM Brass,Synth Brass
+Bank F,432,Warm Syn Brass,Synth Brass
+Bank F,433,Dual Saw Brass,Synth Brass
+Bank F,434,Soft Syn Brass,Synth Brass
+Bank F,435,Vintage Brass,Synth Brass
+Bank F,436,Vintage Brass w,Synth Brass
+Bank F,437,Euro Express,Synth Brass
+Bank F,438,Mix Brass,Synth Brass
+Bank F,439,Brite Syn Brass,Synth Brass
+Bank F,440,JP8 Brass 3,Synth Brass
+Bank F,441,Synth Brass 5,Synth Brass
+Bank F,442,80's Brass 3,Synth Brass
+Bank F,443,80's Brass 4,Synth Brass
+Bank F,444,Soprano Sax,Sax
+Bank F,445,Soprano Sax Amp,Sax
+Bank F,446,Alto Sax,Sax
+Bank F,447,Alto Sax Amp,Sax
+Bank F,448,Tenor Sax,Sax
+Bank F,449,Tenor Sax Amp,Sax
+Bank F,450,Baritone Sax,Sax
+Bank F,451,Baritone Sax Atk,Sax
+Bank F,452,Oboe,Wind
+Bank F,453,Oboe w,Wind
+Bank F,454,English Horn,Wind
+Bank F,455,Bassoon,Wind
+Bank F,456,Clarinet,Wind
+Bank F,457,Piccolo,Flute
+Bank F,458,Flute,Flute
+Bank F,459,Flute w,Flute
+Bank F,460,Flute Echo,Flute
+Bank F,461,Recorder,Recorder
+Bank F,462,Pan Flute,Flute
+Bank F,463,Pan Flute w,Flute
+Bank F,464,Pan Flute Dly,Flute
+Bank F,465,Bottle Blow,Flute
+Bank F,466,Bottle Blow w,Flute
+Bank F,467,Bottle Blow Dly,Flute
+Bank F,468,Shakuhachi,Flute
+Bank F,469,Shakuhachi w,Flute
+Bank F,470,Shakuhachi Amp,Flute
+Bank F,471,Whistle,Recorder
+Bank F,472,Whistle Dly,Recorder
+Bank F,473,Ocarina,Recorder
+Bank F,474,Ocarina Echo,Recorder
+Bank F,475,Square Lead 1,Synth Lead
+Bank F,476,Square Lead 2,Synth Lead
+Bank F,477,Sine Lead,Synth Lead
+Bank F,478,Porta Sine Lead,Synth Lead
+Bank F,479,Pure Lead Dly,Synth Lead
+Bank F,480,Dist Flt TB 2,Synth Lead
+Bank F,481,Dist Flt TB 1,Synth Lead
+Bank F,482,DistFlt TB 1 Dly,Synth Lead
+Bank F,483,80's Tech Lead,Synth Lead
+Bank F,484,Sqr Buzz Lead,Synth Lead
+Bank F,485,Ana Vox Lead,Synth Lead
+Bank F,486,CS Lead,Synth Lead
+Bank F,487,Classic GR,Synth Lead
+Bank F,488,Therasaw,Synth Lead
+Bank F,489,Bell Lead,Synth Lead
+Bank F,490,Bell Lead w,Synth Lead
+Bank F,491,Simple Tri,Synth Lead
+Bank F,492,Spooky Lead,Synth Lead
+Bank F,493,Soft Lead,Synth Lead
+Bank F,494,Sqr Lead 1,Synth Lead
+Bank F,495,Sqr Lead 2,Synth Lead
+Bank F,496,Sqr Lead 3,Synth Lead
+Bank F,497,Saw Lead 1,Synth Lead
+Bank F,498,Saw Lead 1 w,Synth Lead
+Bank F,499,Saw Lead 2,Synth Lead
+Bank F,500,Doctor Solo,Synth Lead
+Bank F,501,Natural Lead,Synth Lead
+Bank F,502,Sequenced Saw,Synth Lead
+Bank F,503,Sequenced Saw w,Synth Lead
+Bank F,504,Ah Super Saw,Synth Lead
+Bank F,505,Ah SuperSaw Dst1,Synth Lead
+Bank F,506,Ah SuperSaw Dst2,Synth Lead
+Bank F,507,Porta Super Saw,Synth Lead
+Bank F,508,S-Saw Stac Ld,Synth Lead
+Bank F,509,S-Saw Stac Ld w,Synth Lead
+Bank F,510,Tekno Lead 1 Atk,Synth Lead
+Bank F,511,Tekno Lead 1 Bit,Synth Lead
+Bank F,512,OSC-Sync Ld 1,Synth Lead
+Bank F,513,Wave Shape Ld,Synth Lead
+Bank F,514,Wave Shape Ld w,Synth Lead
+Bank F,515,Legato Tkno,Synth Lead
+Bank F,516,Legato Tkno w,Synth Lead
+Bank F,517,Tekno Lead 2,Synth Lead
+Bank F,518,Buzz Lead,Synth Lead
+Bank F,519,Buzz Lead Dist,Synth Lead
+Bank F,520,Saw Buzz Ld,Synth Lead
+Bank F,521,Saw Buzz Ld w,Synth Lead
+Bank F,522,Saw Lead 3,Synth Lead
+Bank F,523,Saw Lead 4,Synth Lead
+Bank F,524,Classic Lead,Synth Lead
+Bank F,525,Ramp Lead,Synth Lead
+Bank F,526,Saw Lead 5,Synth Lead
+Bank F,527,Jupiter Lead 1,Synth Lead
+Bank F,528,JupiterLead1 Atk,Synth Lead
+Bank F,529,Jupiter Lead 2,Synth Lead
+Bank F,530,Saw Lead 6,Synth Lead
+Bank F,531,On Air,Synth Lead
+Bank F,532,Saw Lead 7,Synth Lead
+Bank F,533,Saw Lead 8,Synth Lead
+Bank F,534,Warm Lead,Synth Lead
+Bank F,535,Saw Lead 9,Synth Lead
+Bank F,536,Saw Lead 10,Synth Lead
+Bank F,537,EQ Lead,Synth Lead
+Bank F,538,Saw Lead 11,Synth Lead
+Bank F,539,Saw Lead 12,Synth Lead
+Bank F,540,Waspy Lead,Synth Lead
+Bank F,541,Octa Square,Synth Lead
+Bank F,542,Octa Juice,Synth Lead
+Bank F,543,Fat GR Lead,Synth Lead
+Bank F,544,Octa Saw,Synth Lead
+Bank F,545,Juicy Lead,Synth Lead
+Bank F,546,OSC-Sync Ld 2,Synth Lead
+Bank F,547,OSC-Sync Ld 3,Synth Lead
+Bank F,548,Syn.Calliope,Synth Lead
+Bank F,549,Syn.Calliope w,Synth Lead
+Bank F,550,Syn.Calliope Dly,Synth Lead
+Bank F,551,Chiffer Lead,Synth Lead
+Bank F,552,Chiffer Lead w,Synth Lead
+Bank F,553,Charang,Synth Lead
+Bank F,554,Wire Lead,Synth Lead
+Bank F,555,Wire Lead Cho,Synth Lead
+Bank F,556,Solo Vox,Synth Lead
+Bank F,557,Solo Vox w,Synth Lead
+Bank F,558,Solo Vox Cho,Synth Lead
+Bank F,559,OB Lead,Synth Lead
+Bank F,560,5th Saw Lead,Synth Lead
+Bank F,561,5th Saw Lead Dly,Synth Lead
+Bank F,562,Housechord,Synth Lead
+Bank F,563,Ju-D Fifths,Synth Lead
+Bank F,564,Major 7,Synth Lead
+Bank F,565,Dance Saws 1,Synth Lead
+Bank F,566,Bass+Lead,Synth Lead
+Bank F,567,Bass+Lead w,Synth Lead
+Bank F,568,Delayed Lead,Synth Lead
+Bank F,569,Delayed Lead w,Synth Lead
+Bank F,570,Delayed Lead Cho,Synth Lead
+Bank F,571,Fantasia,Synth Bellpad
+Bank F,572,D50 Bell,Synth Bellpad
+Bank F,573,D50 Bell w,Synth Bellpad
+Bank F,574,Fantasy 1,Synth Bellpad
+Bank F,575,D50 Fantasy,Synth Bellpad
+Bank F,576,D50 Fantasy w,Synth Bellpad
+Bank F,577,Soft Bell,Synth Bellpad
+Bank F,578,Dreambell,Synth Bellpad
+Bank F,579,Dreambell w,Synth Bellpad
+Bank F,580,Dreaming Box,Synth Bellpad
+Bank F,581,Dreaming Box w,Synth Bellpad
+Bank F,582,Fantasy 2,Synth Bellpad
+Bank F,583,Fantasy 2 w,Synth Bellpad
+Bank F,584,Stacc Heaven,Synth Bellpad
+Bank F,585,Stacc Heaven w,Synth Bellpad
+Bank F,586,Warm Pad,Synth Pad/Str
+Bank F,587,Warm Pad Dly,Synth Pad/Str
+Bank F,588,Sine Pad,Synth Pad/Str
+Bank F,589,JP8 Strings 1,Synth Pad/Str
+Bank F,590,Soft Pad,Synth Pad/Str
+Bank F,591,JP8 Strings 2,Synth Pad/Str
+Bank F,592,JUNO Str,Synth Pad/Str
+Bank F,593,JUNO Str w,Synth Pad/Str
+Bank F,594,Oct Strings,Synth Pad/Str
+Bank F,595,Brite Str,Synth Pad/Str
+Bank F,596,Voyager,Synth Pad/Str
+Bank F,597,Voyager w,Synth Pad/Str
+Bank F,598,JP8 Strings 3,Synth Pad/Str
+Bank F,599,PWM Str 1,Synth Pad/Str
+Bank F,600,PWM Str 2,Synth Pad/Str
+Bank F,601,Fading Str,Synth Pad/Str
+Bank F,602,Vintage Str,Synth Pad/Str
+Bank F,603,Vintage Str Amp,Synth Pad/Str
+Bank F,604,Analog Str,Synth Pad/Str
+Bank F,605,Polysynth,Synth PolyKey
+Bank F,606,Polysynth Dly,Synth PolyKey
+Bank F,607,Digitaless,Synth PolyKey
+Bank F,608,Analog Saws,Synth PolyKey
+Bank F,609,Super Saws,Synth PolyKey
+Bank F,610,Super Saws Atk,Synth PolyKey
+Bank F,611,Dance Saws 2,Synth PolyKey
+Bank F,612,S-Saw Pad,Synth PolyKey
+Bank F,613,S-Saw Pad w,Synth PolyKey
+Bank F,614,DOC Stack,Synth PolyKey
+Bank F,615,Trance Saws,Synth PolyKey
+Bank F,616,Trance Saws w,Synth PolyKey
+Bank F,617,PWM Pad,Synth PolyKey
+Bank F,618,Space Voice,Synth Pad/Str
+Bank F,619,Space Voice Dly,Synth Pad/Str
+Bank F,620,Itopia,Synth Pad/Str
+Bank F,621,Itopia Dly,Synth Pad/Str
+Bank F,622,JP8 Hollow 1,Synth Pad/Str
+Bank F,623,JP8 Hollow 2,Synth Pad/Str
+Bank F,624,Hollow Pad,Synth Pad/Str
+Bank F,625,Strobe Pad,Synth Pad/Str
+Bank F,626,Heaven Pad,Synth Pad/Str
+Bank F,627,Itopia w,Synth Pad/Str
+Bank F,628,Bowed Glass,Synth Pad/Str
+Bank F,629,Bowed Glass Dly,Synth Pad/Str
+Bank F,630,Brite Wine,Synth Pad/Str
+Bank F,631,Bell Pad,Synth Pad/Str
+Bank F,632,Wine Pad,Synth Pad/Str
+Bank F,633,Fine Wine Pad,Synth Pad/Str
+Bank F,634,Organ Pad,Synth Pad/Str
+Bank F,635,Brite Wine w,Synth Pad/Str
+Bank F,636,Metallic Pad,Synth Pad/Str
+Bank F,637,Metallic Pad Dly,Synth Pad/Str
+Bank F,638,Chime Pad,Synth Pad/Str
+Bank F,639,Halo Pad,Synth Pad/Str
+Bank F,640,Halo Pad w,Synth Pad/Str
+Bank F,641,Halo Pad Dly,Synth Pad/Str
+Bank F,642,Sweep Pad 1,Synth Pad/Str
+Bank F,643,Sweep Pad 1 Dly,Synth Pad/Str
+Bank F,644,Trns Sweep Pad w,Synth Pad/Str
+Bank F,645,Trns Sweep Pad,Synth Pad/Str
+Bank F,646,Giant Sweep,Synth Pad/Str
+Bank F,647,Sweep Pad 2 w,Synth Pad/Str
+Bank F,648,Sweep Pad 2,Synth Pad/Str
+Bank F,649,Reso Pad,Synth Pad/Str
+Bank F,650,Ice Rain,Synth Pad/Str
+Bank F,651,Ice Rain Dly,Synth Pad/Str
+Bank F,652,Healing Pad,Synth Pad/Str
+Bank F,653,Healing Pad w,Synth Pad/Str
+Bank F,654,Soundtrack,Synth Pad/Str
+Bank F,655,Soundtrack Dly,Synth Pad/Str
+Bank F,656,Random Str,Synth Pad/Str
+Bank F,657,Fairy's Song,Synth Pad/Str
+Bank F,658,Crystal,Synth Seq/Pop
+Bank F,659,Crystal w,Synth Seq/Pop
+Bank F,660,Synth Mallet,Synth Seq/Pop
+Bank F,661,Synth Mallet w,Synth Seq/Pop
+Bank F,662,Synth Mallet Dly,Synth Seq/Pop
+Bank F,663,Sine Mallet,Synth Seq/Pop
+Bank F,664,Seq Saw,Synth Seq/Pop
+Bank F,665,Seq 1,Synth Seq/Pop
+Bank F,666,Seq 1 w,Synth Seq/Pop
+Bank F,667,Seq 2,Synth Seq/Pop
+Bank F,668,Seq 3,Synth Seq/Pop
+Bank F,669,Seq Sqr 1,Synth Seq/Pop
+Bank F,670,Seq Sqr 1 Atk,Synth Seq/Pop
+Bank F,671,Seq Sqr 2,Synth Seq/Pop
+Bank F,672,Seq Tri,Synth Seq/Pop
+Bank F,673,Seq Tri w,Synth Seq/Pop
+Bank F,674,Synth Seq 1,Synth Seq/Pop
+Bank F,675,Synth Seq 2,Synth Seq/Pop
+Bank F,676,Synth Seq 3,Synth Seq/Pop
+Bank F,677,Analog Seq,Synth Seq/Pop
+Bank F,678,Detune Seq,Synth Seq/Pop
+Bank F,679,Uni-G,Synth Seq/Pop
+Bank F,680,Seq 4,Synth Seq/Pop
+Bank F,681,Analog Poly,Synth Seq/Pop
+Bank F,682,Analog Poly Dly,Synth Seq/Pop
+Bank F,683,Saws Key,Synth Seq/Pop
+Bank F,684,Vintage Key,Synth Seq/Pop
+Bank F,685,Analog Key w,Synth Seq/Pop
+Bank F,686,Analog Key,Synth Seq/Pop
+Bank F,687,Bell 1,Synth Seq/Pop
+Bank F,688,Bell 1 Atk,Synth Seq/Pop
+Bank F,689,Bell 2,Synth Seq/Pop
+Bank F,690,Bell 3,Synth Seq/Pop
+Bank F,691,Bell 3 Amp,Synth Seq/Pop
+Bank F,692,MusicBox Key w,Synth Seq/Pop
+Bank F,693,MusicBox Key,Synth Seq/Pop
+Bank F,694,Music Bells,Synth Seq/Pop
+Bank F,695,Music Bells w,Synth Seq/Pop
+Bank F,696,Dreaming Bell,Synth Seq/Pop
+Bank F,697,FingBell Key,Synth Seq/Pop
+Bank F,698,FingBell Key w,Synth Seq/Pop
+Bank F,699,Org Bell,Synth Seq/Pop
+Bank F,700,Pluck Synth,Synth Seq/Pop
+Bank F,701,Atmosphere,Synth PolyKey
+Bank F,702,Atmosphere Cho,Synth PolyKey
+Bank F,703,Analog Dream,Synth PolyKey
+Bank F,704,Analog Dream Atk,Synth PolyKey
+Bank F,705,Choir Key,Synth PolyKey
+Bank F,706,Choir Key Echo,Synth PolyKey
+Bank F,707,Brass Key,Synth PolyKey
+Bank F,708,Harpsi Key,Synth PolyKey
+Bank F,709,Harpsi Key w,Synth PolyKey
+Bank F,710,Brightness,Synth PolyKey
+Bank F,711,Brightness Cho,Synth PolyKey
+Bank F,712,Vox Key,Synth PolyKey
+Bank F,713,Air Key 1,Synth PolyKey
+Bank F,714,Air Key 2,Synth PolyKey
+Bank F,715,Digital Key,Synth PolyKey
+Bank F,716,Dreamheaven 1,Synth PolyKey
+Bank F,717,Dreamheaven 2,Synth PolyKey
+Bank F,718,Goblins,Synth FX
+Bank F,719,Cosmic Drops,Synth FX
+Bank F,720,Echo Drops,Synth FX
+Bank F,721,Echo Drops Cho,Synth FX
+Bank F,722,Echo Bell,Synth FX
+Bank F,723,Echo Bell Cho,Synth FX
+Bank F,724,Echo Bell Dly,Synth FX
+Bank F,725,Echo Pan,Synth FX
+Bank F,726,Echo Pan Cho,Synth FX
+Bank F,727,LFO Saw,Synth FX
+Bank F,728,Keep Going,Synth FX
+Bank F,729,Electrostar,Synth FX
+Bank F,730,Scream at me,Synth FX
+Bank F,731,Scream at me w,Synth FX
+Bank F,732,Star Theme,Synth Pad/Str
+Bank F,733,Star Theme Dly,Synth Pad/Str
+Bank F,734,Sitar 1,Plucked/Stroke
+Bank F,735,Sitar 1 w,Plucked/Stroke
+Bank F,736,Sitar 2,Plucked/Stroke
+Bank F,737,Sitar 2 w,Plucked/Stroke
+Bank F,738,Banjo,Plucked/Stroke
+Bank F,739,Banjo w,Plucked/Stroke
+Bank F,740,Shamisen,Plucked/Stroke
+Bank F,741,Shamisen w,Plucked/Stroke
+Bank F,742,Koto,Plucked/Stroke
+Bank F,743,Koto w,Plucked/Stroke
+Bank F,744,Taisho Koto,Plucked/Stroke
+Bank F,745,Taisho Koto w,Plucked/Stroke
+Bank F,746,Kalimba,Plucked/Stroke
+Bank F,747,Kalimba w,Plucked/Stroke
+Bank F,748,Bagpipe,Wind
+Bank F,749,Bagpipe w,Wind
+Bank F,750,Fiddle,Solo Strings
+Bank F,751,Fiddle w,Solo Strings
+Bank F,752,Shanai,Wind
+Bank F,753,Shanai w,Wind
+Bank F,754,Tinkle Bell,Bell
+Bank F,755,Tinkle Bell w,Bell
+Bank F,756,Agogo,Bell
+Bank F,757,Agogo w,Bell
+Bank F,758,Steel Drums,Percussion
+Bank F,759,Steel Drums w,Percussion
+Bank F,760,Steel Drums w 2,Percussion
+Bank F,761,Woodblock,Percussion
+Bank F,762,Castanets,Percussion
+Bank F,763,Taiko,Percussion
+Bank F,764,Concert BD,Percussion
+Bank F,765,Concert BD w,Percussion
+Bank F,766,Melodic Tom 1,Percussion
+Bank F,767,Melodic Tom 2,Percussion
+Bank F,768,Synth Drum,Percussion
+Bank F,769,Synth Drum w,Percussion
+Bank F,770,TR-808 Tom,Percussion
+Bank F,771,Elec.Perc.,Percussion
+Bank F,772,Reverse Cym,Percussion
+Bank F,773,Reverse Cym Atk,Percussion
+Bank F,774,Gtr Fret Noise,Sound FX
+Bank F,775,Gtr Cut Noise,Sound FX
+Bank F,776,Bass String Slap,Sound FX
+Bank F,777,Breath Noise,Sound FX
+Bank F,778,Flute Key Click,Sound FX
+Bank F,779,Seashore,Sound FX
+Bank F,780,Rain,Sound FX
+Bank F,781,Thunder,Sound FX
+Bank F,782,Thunder Dly,Sound FX
+Bank F,783,Wind,Sound FX
+Bank F,784,Stream,Sound FX
+Bank F,785,Stream w,Sound FX
+Bank F,786,Bubble 1,Sound FX
+Bank F,787,Bubble 1 w,Sound FX
+Bank F,788,Bubble 2,Sound FX
+Bank F,789,FX Scene,Sound FX
+Bank F,790,Tuned Winds,Sound FX
+Bank F,791,Tuned Winds w,Sound FX
+Bank F,792,Sand Noise,Sound FX
+Bank F,793,Bird 1,Sound FX
+Bank F,794,Dog,Sound FX
+Bank F,795,Horse Gallop,Sound FX
+Bank F,796,Bird 2,Sound FX
+Bank F,797,Telephone 1,Sound FX
+Bank F,798,Telephone 2,Sound FX
+Bank F,799,Door Creaking,Sound FX
+Bank F,800,Door,Sound FX
+Bank F,801,Scratch,Sound FX
+Bank F,802,Wind Chimes,Sound FX
+Bank F,803,FX Close,Sound FX
+Bank F,804,Helicopter,Sound FX
+Bank F,805,Car Engine,Sound FX
+Bank F,806,Car Stop,Sound FX
+Bank F,807,Car Pass,Sound FX
+Bank F,808,Car Crash,Sound FX
+Bank F,809,Siren,Sound FX
+Bank F,810,Train,Sound FX
+Bank F,811,Jetplane,Sound FX
+Bank F,812,Jetplane Dly,Sound FX
+Bank F,813,Starship,Sound FX
+Bank F,814,Starship Dly,Sound FX
+Bank F,815,Burst Noise,Sound FX
+Bank F,816,Passing By,Sound FX
+Bank F,817,FX Pass 1,Sound FX
+Bank F,818,FX Pass 2,Sound FX
+Bank F,819,FX Pass 3,Sound FX
+Bank F,820,FX Pass 4,Sound FX
+Bank F,821,FX Pass 5,Sound FX
+Bank F,822,Poly Sweep Nz,Sound FX
+Bank F,823,Reso Sweep Dn,Sound FX
+Bank F,824,Applause,Sound FX
+Bank F,825,Applause w,Sound FX
+Bank F,826,Laughing,Sound FX
+Bank F,827,Screaming,Sound FX
+Bank F,828,Punch,Sound FX
+Bank F,829,Heart Beat,Sound FX
+Bank F,830,Footsteps,Sound FX
+Bank F,831,Gun Shot,Sound FX
+Bank F,832,Machine Gun,Sound FX
+Bank F,833,Laser Gun,Sound FX
+Bank F,834,Explosion,Sound FX
+Bank F,835,Explosion Dly,Sound FX
+Bank F,836,Explosion Dist,Sound FX
+Bank F,837,FX Hit w,Sound FX

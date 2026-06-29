@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>MC-101 Presets</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  --bg:#111;--surface:#1c1c1c;--card:#242424;--border:#2e2e2e;
+  --accent:#f90;--accent2:#c70;--star:#f90;
+  --text:#e8e8e8;--muted:#777;--tag-bg:#2a2a2a;--tag-text:#999;
+  --ref:#7cf;--danger:#f55;
+}
+html,body{height:100%;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15px;overscroll-behavior:none}
+
+/* ── layout ── */
+#app{display:flex;flex-direction:column;height:100vh}
+#topbar{background:var(--surface);border-bottom:1px solid var(--border);padding:0 12px;flex-shrink:0}
+#genres{display:flex;overflow-x:auto;scrollbar-width:none;padding:10px 0 0}
+#genres::-webkit-scrollbar{display:none}
+.gtab{flex-shrink:0;padding:8px 18px;font-size:14px;font-weight:600;color:var(--muted);border:none;background:none;cursor:pointer;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+.gtab.active{color:var(--accent);border-bottom-color:var(--accent)}
+
+#cats{display:flex;overflow-x:auto;scrollbar-width:none;padding:8px 0;gap:6px}
+#cats::-webkit-scrollbar{display:none}
+.cpill{flex-shrink:0;padding:5px 12px;font-size:13px;border-radius:16px;border:1px solid var(--border);background:var(--card);color:var(--muted);cursor:pointer;transition:all .15s}
+.cpill.active{background:var(--accent);border-color:var(--accent);color:#000;font-weight:600}
+
+/* search bar */
+#searchbar{display:none;padding:8px 0;gap:8px;align-items:center}
+#searchbar.open{display:flex}
+#searchinput{flex:1;background:var(--card);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:8px 12px;font-size:15px;outline:none}
+#searchinput:focus{border-color:var(--accent)}
+#searchcancel{color:var(--accent);font-size:14px;background:none;border:none;cursor:pointer;white-space:nowrap;padding:4px}
+
+/* search icon */
+#searchbtn{margin-left:auto;background:none;border:none;color:var(--muted);cursor:pointer;padding:8px 0 0;font-size:18px;line-height:1}
+
+/* ── content ── */
+#content{flex:1;overflow-y:auto;padding:12px}
+
+/* section headers */
+.sec-header{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;padding:4px 0 8px;margin-top:4px}
+
+/* curated grid */
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:4px}
+@media(min-width:600px){.cgrid{grid-template-columns:1fr 1fr 1fr}}
+.ccard{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px}
+.ccard-top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.star{color:var(--star);font-size:12px;flex-shrink:0}
+.ref{font-family:"SF Mono",monospace;font-size:12px;color:var(--ref);flex-shrink:0}
+.cname{font-weight:600;font-size:13px;color:var(--text)}
+.cnote{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.4}
+.tags{display:flex;flex-wrap:wrap;gap:3px;margin-top:6px}
+.tag{font-size:10px;padding:2px 6px;border-radius:8px;background:var(--tag-bg);color:var(--tag-text)}
+
+/* non-curated list */
+.tone-list{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:4px 12px;margin-bottom:12px;columns:2;column-gap:0}
+@media(min-width:600px){.tone-list{columns:3}}
+.tone-row{display:flex;align-items:center;gap:6px;padding:8px 0;border-bottom:1px solid var(--border);break-inside:avoid}
+.tone-row:last-child{border-bottom:none}
+.tone-ref{font-family:"SF Mono",monospace;font-size:11px;color:var(--muted);min-width:46px;flex-shrink:0}
+.tone-name{font-size:13px;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* show-more */
+.showmore{display:block;width:100%;padding:10px;background:none;border:1px solid var(--border);border-radius:8px;color:var(--accent);font-size:13px;cursor:pointer;margin-top:4px;margin-bottom:12px}
+
+/* search results */
+.sresult-genre{font-size:11px;color:var(--muted);margin-top:2px}
+.empty{text-align:center;padding:48px 24px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="topbar">
+    <div style="display:flex;align-items:center">
+      <div id="genres"></div>
+      <button id="searchbtn" title="Search">⌕</button>
+    </div>
+    <div id="searchbar">
+      <input id="searchinput" type="search" placeholder="Search tones, notes, tags…" autocomplete="off" autocorrect="off">
+      <button id="searchcancel">Cancel</button>
+    </div>
+    <div id="cats"></div>
+  </div>
+  <div id="content"></div>
+</div>
+
+<script>
+const D = __DATA__;
+const GENRES = D.genres;
+const GL = D.genreLabels;
+const CATS = D.cats;
+const CL = D.catLabels;
+const TONES = D.tones;     // cat_key -> [{ref,name}]
+const CUR = D.curated;     // genre -> cat_key -> [{ref,name,note,top,tags}]
+
+let activeGenre = GENRES[0];
+let activeCat   = CATS[0];
+let searchMode  = false;
+let showAllMap  = {};      // cat_key -> bool
+
+// ── sort by bank+number ──
+function refKey(r){const p=r.split("-");return[p[0],+p[1]||0]}
+function cmpRef(a,b){const[al,an]=refKey(a.ref||a),[bl,bn]=refKey(b.ref||b);return al<bl?-1:al>bl?1:an-bn}
+
+// ── render genre tabs ──
+function renderGenres(){
+  const el=document.getElementById("genres");
+  el.innerHTML=GENRES.map(g=>`<button class="gtab${g===activeGenre?" active":""}" data-g="${g}">${GL[g]}</button>`).join("");
+  el.querySelectorAll(".gtab").forEach(b=>b.addEventListener("click",()=>{activeGenre=b.dataset.g;showAllMap={};renderGenres();renderCats();renderContent()}));
+}
+
+// ── render category pills ──
+function renderCats(){
+  const el=document.getElementById("cats");
+  el.innerHTML=CATS.map(c=>`<button class="cpill${c===activeCat?" active":""}" data-c="${c}">${CL[c]}</button>`).join("");
+  el.querySelectorAll(".cpill").forEach(b=>b.addEventListener("click",()=>{activeCat=b.dataset.c;showAllMap={};renderCats();renderContent()}));
+}
+
+// ── render main content ──
+const SHOW_LIMIT=20;
+
+function renderContent(){
+  const el=document.getElementById("content");
+  if(searchMode)return;
+
+  const curated=((CUR[activeGenre]||{})[activeCat]||[]).slice().sort(cmpRef);
+  const allTones=(TONES[activeCat]||[]).slice().sort(cmpRef);
+  const curRefs=new Set(curated.map(e=>e.ref));
+  const others=allTones.filter(t=>!curRefs.has(t.ref));
+
+  let html="";
+
+  // curated section
+  if(curated.length){
+    html+=`<div class="sec-header">★ Curated for ${GL[activeGenre]} — ${curated.length} picks</div>`;
+    html+=`<div class="cgrid">`;
+    curated.forEach(e=>{
+      const tags=e.tags&&e.tags.length?`<div class="tags">${e.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>`:"";
+      html+=`<div class="ccard">
+        <div class="ccard-top"><span class="star">★</span><span class="ref">${e.ref}</span><span class="cname">${e.name}</span></div>
+        ${e.note&&e.note!==e.name?`<div class="cnote">${e.note}</div>`:""}
+        ${tags}
+      </div>`;
+    });
+    html+=`</div>`;
+  }
+
+  // non-curated section
+  const showAll=showAllMap[activeCat];
+  const visible=showAll?others:others.slice(0,SHOW_LIMIT);
+  if(others.length){
+    html+=`<div class="sec-header">All tones — ${others.length} in category</div>`;
+    html+=`<div class="tone-list">`;
+    visible.forEach(t=>{
+      html+=`<div class="tone-row"><span class="tone-ref">${t.ref}</span><span class="tone-name">${t.name}</span></div>`;
+    });
+    html+=`</div>`;
+    if(!showAll&&others.length>SHOW_LIMIT){
+      html+=`<button class="showmore" id="showmore-btn">Show all ${others.length} tones ▾</button>`;
+    }
+  }
+
+  if(!curated.length&&!others.length){
+    html=`<div class="empty">No tones in this category</div>`;
+  }
+
+  el.innerHTML=html;
+
+  const sm=document.getElementById("showmore-btn");
+  if(sm)sm.addEventListener("click",()=>{showAllMap[activeCat]=true;renderContent()});
+}
+
+// ── search ──
+function renderSearch(term){
+  const el=document.getElementById("content");
+  if(!term){el.innerHTML=`<div class="empty">Type to search…</div>`;return}
+  const q=term.toLowerCase();
+  const results=[];
+
+  GENRES.forEach(g=>{
+    CATS.forEach(c=>{
+      const entries=(CUR[g]||{})[c]||[];
+      entries.forEach(e=>{
+        if(e.ref.toLowerCase().includes(q)||
+           e.name.toLowerCase().includes(q)||
+           (e.note||"").toLowerCase().includes(q)||
+           (e.tags||[]).some(t=>t.includes(q))){
+          results.push({...e,_genre:g,_cat:c});
+        }
+      });
+    });
+  });
+
+  // dedupe refs (keep first occurrence per genre)
+  const seen=new Map();
+  results.forEach(r=>{
+    const k=`${r._genre}:${r.ref}`;
+    if(!seen.has(k))seen.set(k,r);
+  });
+  const deduped=[...seen.values()].sort(cmpRef);
+
+  // also search CSV tones by name (non-curated)
+  const csvHits=[];
+  const curatedRefs=new Set(results.map(r=>r.ref));
+  CATS.forEach(c=>{
+    (TONES[c]||[]).forEach(t=>{
+      if(!curatedRefs.has(t.ref)&&t.name.toLowerCase().includes(q)){
+        csvHits.push({...t,_cat:c});
+      }
+    });
+  });
+
+  let html="";
+  if(deduped.length){
+    html+=`<div class="sec-header">★ Curated matches — ${deduped.length}</div>`;
+    html+=`<div class="cgrid">`;
+    deduped.forEach(e=>{
+      const tags=e.tags&&e.tags.length?`<div class="tags">${e.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>`:"";
+      html+=`<div class="ccard">
+        <div class="ccard-top"><span class="star">★</span><span class="ref">${e.ref}</span><span class="cname">${e.name}</span></div>
+        <div class="sresult-genre">${GL[e._genre]} / ${CL[e._cat]}</div>
+        ${e.note&&e.note!==e.name?`<div class="cnote">${e.note}</div>`:""}
+        ${tags}
+      </div>`;
+    });
+    html+=`</div>`;
+  }
+
+  if(csvHits.length){
+    const lim=csvHits.slice(0,30);
+    html+=`<div class="sec-header">All tones matching "${term}" — ${csvHits.length}</div>`;
+    html+=`<div class="tone-list">`;
+    lim.forEach(t=>{html+=`<div class="tone-row"><span class="tone-ref">${t.ref}</span><span class="tone-name">${t.name}</span><span class="tag" style="margin-left:auto">${CL[t._cat]}</span></div>`});
+    html+=`</div>`;
+    if(csvHits.length>30)html+=`<div class="empty" style="padding:8px">${csvHits.length-30} more…</div>`;
+  }
+
+  if(!deduped.length&&!csvHits.length){
+    html=`<div class="empty">No results for "${term}"</div>`;
+  }
+  el.innerHTML=html;
+}
+
+// ── search UI ──
+const searchBtn=document.getElementById("searchbtn");
+const searchBar=document.getElementById("searchbar");
+const searchInput=document.getElementById("searchinput");
+const searchCancel=document.getElementById("searchcancel");
+const genreEl=document.getElementById("genres");
+const catsEl=document.getElementById("cats");
+
+function openSearch(){
+  searchMode=true;
+  searchBar.classList.add("open");
+  genreEl.style.display="none";
+  searchBtn.style.display="none";
+  catsEl.style.display="none";
+  searchInput.focus();
+  renderSearch("");
+}
+function closeSearch(){
+  searchMode=false;
+  searchBar.classList.remove("open");
+  genreEl.style.display="";
+  searchBtn.style.display="";
+  catsEl.style.display="";
+  searchInput.value="";
+  renderContent();
+}
+searchBtn.addEventListener("click",openSearch);
+searchCancel.addEventListener("click",closeSearch);
+searchInput.addEventListener("input",()=>renderSearch(searchInput.value.trim()));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&searchMode)closeSearch()});
+
+// ── init ──
+renderGenres();
+renderCats();
+renderContent();
+</script>
+</body>
+</html>
